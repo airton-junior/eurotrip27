@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOINDEX: pede aos buscadores que não mostrem esta página. -->
+  <meta name="robots" content="noindex">
+  <title>Lisboa | EuroTrip27</title>
+
+  <!-- Esta página está DENTRO da pasta "roteiros": os caminhos
+       começam com "../" (= "volte uma pasta"). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="../css/estilo.css?v=1">
+</head>
+<!-- class="cidade-lisboa": cores da cidade. data-cidade: avisa o cidade.js. -->
+<body class="cidade-lisboa" data-cidade="Lisboa">
+
+<header class="cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="../index.html">✈ EuroTrip27 <small>Nosso guia de viagem · Dez 2026 / Jan 2027</small></a>
+    <span class="selo">5 viajantes</span>
+  </div>
+</header>
+
+<nav class="menu-cidades" aria-label="Cidades">
+  <div class="conteudo">
+    <a class="tom-inicio" href="../index.html">Início</a>
+    <a class="tom-roma" href="roma.html">Roma</a>
+    <a class="tom-assis" href="assis.html">Assis</a>
+    <a class="tom-florenca" href="florenca.html">Florença</a>
+    <a class="tom-veneza" href="veneza.html">Veneza</a>
+    <a class="tom-paris" href="paris.html">Paris</a>
+    <a class="tom-lisboa" href="lisboa.html" aria-current="page">Lisboa</a>
+    <a class="tom-diario" href="../diario.html">📔 Diário</a>
+  </div>
+</nav>
+
+<main class="conteudo">
+
+  <!-- ===================== CAPA ===================== -->
+  <section class="capa capa-foto" style="--foto:url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Torre_Bel%C3%A9m_April_2009-4a.jpg/1280px-Torre_Bel%C3%A9m_April_2009-4a.jpg')">
+    <span class="sobretitulo">Portugal · 11 a 16/01/2027</span>
+    <h1>Lisboa</h1>
+    <p>Lisboa, Fátima e Óbidos: história, fé, gastronomia e despedida da Europa.</p>
+    <div class="etiquetas">
+      <span class="etiqueta">5 noites</span>
+      <span class="etiqueta">🏨 Eurostars Lisboa Parque</span>
+      <span class="etiqueta">🙏 Fátima</span>
+    </div>
+    <div class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Torre_Belém_April_2009-4a.jpg" target="_blank" rel="noopener">Torre de Belém</a>, Alvesgaspar, Wikimedia Commons, CC BY-SA 3.0</div>
+  </section>
+
+  <!-- ===================== ATALHOS ===================== -->
+  <nav class="atalhos" aria-label="Dias em Lisboa">
+    <a href="#dia-2027-01-11">Seg 11/01</a>
+    <a href="#dia-2027-01-12">Ter 12/01</a>
+    <a href="#dia-2027-01-13">Qua 13/01</a>
+    <a href="#dia-2027-01-14">Qui 14/01</a>
+    <a href="#dia-2027-01-15">Sex 15/01</a>
+    <a href="#dia-2027-01-16">Sáb 16/01</a>
+    <a href="#radar">📡 Radar</a>
+    <a href="#checklist">✅ Checklist</a>
+  </nav>
+
+  <!-- ===================== RADAR =====================
+     data-busca: assunto que o Apps Script vai procurar nas notícias. -->
+  <section class="bloco" id="radar">
+    <div class="radar-topo">
+      <div>
+        <div class="rotulo">Informação útil · 11/01 a 16/01</div>
+        <h2>Radar Lisboa</h2>
+      </div>
+      <div class="radar-controles">
+        <button class="botao" data-radar="-1" aria-label="Anterior">‹</button>
+        <button class="botao" data-radar="1" aria-label="Próximo">›</button>
+      </div>
+    </div>
+    <div class="radar-faixa" tabindex="0" aria-label="Alertas de Lisboa">
+      <article class="radar-cartao" data-busca="intitle:Fátima santuário">
+        <div class="rotulo">🙏 Fé</div>
+        <h3>Santuário de Fátima</h3>
+        <p class="radar-texto">Confirmar missas, rosário e celebrações.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.fatima.pt/pt" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3AF%C3%A1tima+santu%C3%A1rio&amp;hl=pt-PT&amp;gl=PT&amp;ceid=PT%3Apt-150" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" id="radar-tempo">
+        <div class="rotulo">☁ Clima</div>
+        <h3>Previsão em Lisboa</h3>
+        <p class="radar-texto" style="white-space:pre-line">Consultando…</p>
+        <small class="radar-estado"></small>
+        <div class="radar-links"><a class="" href="https://www.ipma.pt/pt/" target="_blank" rel="noopener">Fonte</a> </div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Lisboa metro OR Carris OR greve">
+        <div class="rotulo">🚇 Mobilidade</div>
+        <h3>Metrô, elétricos e estradas</h3>
+        <p class="radar-texto">Conferir alterações de serviço, obras e trânsito.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.metrolisboa.pt/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3ALisboa+metro+OR+Carris+OR+greve&amp;hl=pt-PT&amp;gl=PT&amp;ceid=PT%3Apt-150" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Lisboa museus OR monumentos">
+        <div class="rotulo">🏛 Visitas</div>
+        <h3>Belém e Óbidos</h3>
+        <p class="radar-texto">Conferir funcionamento das atrações.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.museusemonumentos.pt/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3ALisboa+museus+OR+monumentos&amp;hl=pt-PT&amp;gl=PT&amp;ceid=PT%3Apt-150" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Lisboa compras OR lojas">
+        <div class="rotulo">🛍 Compras</div>
+        <h3>Lojas e oportunidades</h3>
+        <p class="radar-texto">Conferir horários e promoções.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.colombo.pt/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3ALisboa+compras+OR+lojas&amp;hl=pt-PT&amp;gl=PT&amp;ceid=PT%3Apt-150" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Lisboa eventos">
+        <div class="rotulo">📰 Notícias</div>
+        <h3>Eventos em Lisboa</h3>
+        <p class="radar-texto">Consultar notícias e eventos locais.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.visitlisboa.com/pt-pt" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3ALisboa+eventos&amp;hl=pt-PT&amp;gl=PT&amp;ceid=PT%3Apt-150" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== A PARTIR DAQUI: conteúdo convertido da versão antiga ===== -->
+
+<section class="bloco" id="panorama">
+<h2>🗓️ Visão geral da programação</h2>
+<div class="tabela-rolagem"><table>
+<tr>
+<th>Data</th>
+<th>Manhã</th>
+<th>Tarde</th>
+<th>Noite</th>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-11">11/01 – Seg.</a></td>
+<td>Paris</td>
+<td>Chegada a Lisboa</td>
+<td>Jantar português</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-12">12/01 – Ter.</a></td>
+<td>Belém</td>
+<td>Baixa e Chiado</td>
+<td>Time Out Market</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-13">13/01 – Qua.</a></td>
+<td>Fátima</td>
+<td>Aljustrel e Valinhos</td>
+<td>Missa, Rosário e pernoite</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-14">14/01 – Qui.</a></td>
+<td>Óbidos</td>
+<td>Parque das Nações</td>
+<td>Piquenique</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-15">15/01 – Sex.</a></td>
+<td>Primark</td>
+<td>Alfama e street food</td>
+<td>Jantar de despedida</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-16">16/01 – Sáb.</a></td>
+<td>Aeroporto</td>
+<td>Voo para Natal</td>
+<td>Brasil</td>
+</tr>
+</table></div>
+</section>
+<section class="bloco" id="hotel">
+<h2>🏨 Nossa hospedagem</h2>
+<div class="grade">
+<div class="cartao">
+<h3>Eurostars Lisboa Parque</h3>
+<p>
+    Largo Andaluz, 13B<br/>
+    Lisboa, Portugal
+  </p>
+<p>
+<strong>Check-in:</strong> 11/01/2027<br/>
+<strong>Check-out:</strong> 16/01/2027<br/>
+<strong>Café da manhã:</strong> incluído.
+  </p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Eurostars+Lisboa+Parque" target="_blank" rel="noopener">📍 Localização do hotel</a>
+</div>
+<div class="cartao">
+<h3>🚇 Transporte próximo</h3>
+<p><strong>Picoas:</strong> linha amarela.</p>
+<p><strong>Marquês de Pombal:</strong> linhas azul e amarela.</p>
+<p><strong>Saldanha:</strong> linhas amarela e vermelha.</p>
+<a class="botao-mapa" href="https://www.metrolisboa.pt/" target="_blank" rel="noopener">Mapa do metrô</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Metro+Picoas+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Picoas</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Metro+Marqu%C3%AAs+de+Pombal+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Marquês de Pombal</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Metro+Saldanha+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Saldanha</a></div>
+<div class="cartao">
+<h3>✈️ Nossos voos</h3>
+<p>
+<strong>11/01 – Paris → Lisboa</strong><br/>
+    Saída: 15h20<br/>
+    Chegada: 16h55
+  </p>
+<p>
+<strong>16/01 – Lisboa → Natal</strong><br/>
+    Saída: 12h30<br/>
+    Chegada: 17h15
+  </p>
+</div>
+<div class="cartao">
+<h3>🙏 Pernoite em Fátima</h3>
+<p>Hospedagem de 13 para 14 de janeiro.</p>
+<p>Hotel Coração de Fátima · Rua Cónego Formigão, 14, Fátima.</p>
+<p>Levar apenas uma mochila com roupas para o pernoite, se pudermos manter as malas maiores no hotel em Lisboa.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Cora%C3%A7%C3%A3o+de+F%C3%A1tima%2C+Rua+C%C3%B3nego+Formig%C3%A3o+14%2C+F%C3%A1tima&amp;destination=Santu%C3%A1rio+de+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Santuário</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Santu%C3%A1rio+de+F%C3%A1tima&amp;destination=Hotel+Cora%C3%A7%C3%A3o+de+F%C3%A1tima%2C+Rua+C%C3%B3nego+Formig%C3%A3o+14%2C+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Santuário → Hotel</a></div>
+</div>
+</section>
+<section class="bloco checklist" id="dia-2027-01-11">
+<div>
+<h2>11/01 · Segunda-feira</h2>
+<p>Chegada a Lisboa e primeiro jantar português</p>
+</div>
+<div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="16:55" data-fim="18:00">
+    <div class="momento-hora">16h55</div>
+    <div class="momento-texto">
+      <strong>Chegada ao aeroporto de Lisboa.</strong>
+      <p>✈️ Paris → Lisboa</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:00" data-fim="18:30">
+    <div class="momento-hora">18h</div>
+    <div class="momento-texto">
+      <strong>Transfer para o hotel.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Aeroporto+Humberto+Delgado%2C+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Aeroporto → Hotel · táxi Van</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:30" data-fim="19:15">
+    <div class="momento-hora">18h30</div>
+    <div class="momento-texto">
+      <strong>Check-in e organização das malas.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:15" data-fim="20:00">
+    <div class="momento-hora">19h15</div>
+    <div class="momento-texto">
+      <strong>Compras básicas no supermercado.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Continente+Bom+Dia+Duque+de+Loul%C3%A9%2C+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Continente</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento opcional" data-inicio="20:00" data-fim="21:30">
+    <div class="momento-hora">20h</div>
+    <div class="momento-texto">
+      <strong>Jantar tradicional português.<p><strong>Alternativas:</strong> Cacho Dourado, Nova Churrasqueira ou Laurentina (opcional).</p></strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Continente+Bom+Dia+Duque+de+Loul%C3%A9%2C+Lisboa&amp;destination=O+Cacho+Dourado%2C+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Supermercado → Cacho Dourado</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Continente+Bom+Dia+Duque+de+Loul%C3%A9%2C+Lisboa&amp;destination=Nova+Churrasqueira+de+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Supermercado → Nova Churrasqueira</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Continente+Bom+Dia+Duque+de+Loul%C3%A9%2C+Lisboa&amp;destination=Laurentina+O+Rei+do+Bacalhau%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Supermercado → Laurentina · carro opcional</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="21:30" data-fim="24:00">
+    <div class="momento-hora">21h30</div>
+    <div class="momento-texto">
+      <strong>Caminhada opcional pela Avenida da Liberdade.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=O+Cacho+Dourado%2C+Lisboa&amp;destination=Avenida+da+Liberdade%2C+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Cacho → Avenida</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Nova+Churrasqueira+de+Lisboa&amp;destination=Avenida+da+Liberdade%2C+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Churrasqueira → Avenida</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Laurentina+O+Rei+do+Bacalhau%2C+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Laurentina → Hotel · descanso</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota"><strong>Flexibilidade:</strong> Se houver cansaço, priorizar jantar perto do hotel; Laurentina e caminhada são opcionais.</div><details>
+<summary>Detalhes do dia · atrações, gastronomia e logística</summary>
+<h3>🍽️ Onde jantar</h3>
+<div class="grade">
+<div class="cartao">
+<span class="etiqueta">1ª opção</span>
+<h3>O Cacho Dourado</h3>
+<p>Restaurante tradicional português, muito próximo ao hotel.</p>
+<p><strong>Especialidades:</strong> bacalhau, arroz de marisco, açorda, peixes frescos e amêijoas à Bulhão Pato.</p>
+<p>Verificar disponibilidade do bacalhau à lagareiro.</p>
+<p>Caminhada estimada: 3 a 5 minutos.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=O+Cacho+Dourado+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://ocachodourado.eatbu.com/" target="_blank" rel="noopener">Site</a>
+</div>
+<div class="cartao">
+<span class="etiqueta">2ª opção</span>
+<h3>Nova Churrasqueira de Lisboa</h3>
+<p>Ambiente simples, informal e familiar.</p>
+<p><strong>Especialidades:</strong> frango assado, carnes e peixes grelhados, bacalhau e arroz de marisco.</p>
+<p>Boa alternativa para os jovens.</p>
+<p>Caminhada estimada: 8 a 12 minutos.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Nova+Churrasqueira+de+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+</div>
+<div class="nota">
+<strong>🚕 Transporte do dia</strong>
+<p>Aeroporto → hotel: Uber XL, Bolt XL ou dois carros convencionais, conforme a quantidade de malas.</p>
+<p>Supermercado e restaurantes: a pé.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Lisbon+Airport&amp;destination=Eurostars+Lisboa+Parque&amp;travelmode=driving" target="_blank" rel="noopener">Trajeto aeroporto – hotel</a>
+</div>
+<div class="nota">
+A caminhada após o jantar será opcional, dependendo do frio e do cansaço do grupo. O restaurante será escolhido no dia.
+</div>
+<div class="cartao"><span class="etiqueta">Opcional</span><h3>Laurentina — O Rei do Bacalhau</h3><p>Terceira opção de jantar. Especialidade: bacalhau à lagareiro ou preparação da casa. Confirmar funcionamento e disponibilidade.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Laurentina+O+Rei+do+Bacalhau%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Hotel → Restaurante</a><a class="botao-mapa" href="https://www.restaurantelaurentina.com/" target="_blank" rel="noopener">Site oficial</a></div></details>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>16h55 · Chegada ao aeroporto de Lisboa.</span></label>
+<label><input type="checkbox"><span>18h00 · Transfer para o hotel.</span></label>
+<label><input type="checkbox"><span>18h30 · Check-in e organização das malas.</span></label>
+<label><input type="checkbox"><span>19h15 · Compras básicas no supermercado.</span></label>
+<label><input type="checkbox"><span>20h00 · Jantar tradicional português. Alternativas: Cacho Dourado, Nova Churrasqueira ou Laurentina (opcional).</span></label>
+<label><input type="checkbox"><span>21h30 · Caminhada opcional pela Avenida da Liberdade.</span></label></details></div>
+<p data-contador></p><progress></progress></section>
+<section class="bloco checklist" id="dia-2027-01-12">
+<div>
+<h2>12/01 · Terça-feira</h2>
+<p>Belém, Baixa, Chiado e gastronomia portuguesa</p>
+</div>
+<div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="08:00" data-fim="09:00">
+    <div class="momento-hora">8h</div>
+    <div class="momento-texto">
+      <strong>Café da manhã no hotel.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:00" data-fim="09:45">
+    <div class="momento-hora">9h</div>
+    <div class="momento-texto">
+      <strong>Uber para Belém.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Mosteiro+dos+Jer%C3%B3nimos%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Hotel → Belém · Uber/Bolt XL</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:45" data-fim="11:00">
+    <div class="momento-hora">9h45</div>
+    <div class="momento-texto">
+      <strong>Mosteiro dos Jerónimos.</strong>
+      <p>Chegada a Jerónimos</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:00" data-fim="11:30">
+    <div class="momento-hora">11h</div>
+    <div class="momento-texto">
+      <strong>Pastéis de Belém.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mosteiro+dos+Jer%C3%B3nimos%2C+Lisboa&amp;destination=Past%C3%A9is+de+Bel%C3%A9m&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Jerónimos → Pastéis</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:30" data-fim="12:00">
+    <div class="momento-hora">11h30</div>
+    <div class="momento-texto">
+      <strong>Padrão dos Descobrimentos.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Past%C3%A9is+de+Bel%C3%A9m&amp;destination=Padr%C3%A3o+dos+Descobrimentos&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pastéis → Padrão</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:00" data-fim="13:00">
+    <div class="momento-hora">12h</div>
+    <div class="momento-texto">
+      <strong>Torre de Belém.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Padr%C3%A3o+dos+Descobrimentos&amp;destination=Torre+de+Bel%C3%A9m&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Padrão → Torre</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:00" data-fim="14:30">
+    <div class="momento-hora">13h</div>
+    <div class="momento-texto">
+      <strong>Almoço na região de Belém.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Torre+de+Bel%C3%A9m&amp;destination=Taberna+dos+Ferreiros%2C+Bel%C3%A9m&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Torre → Taberna</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Torre+de+Bel%C3%A9m&amp;destination=O+Rolhas%2C+Bel%C3%A9m&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Torre → O Rolhas</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:30" data-fim="15:00">
+    <div class="momento-hora">14h30</div>
+    <div class="momento-texto">
+      <strong>Praça do Comércio.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Taberna+dos+Ferreiros%2C+Bel%C3%A9m&amp;destination=Pra%C3%A7a+do+Com%C3%A9rcio%2C+Lisboa&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Taberna → Baixa · 15E</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=O+Rolhas%2C+Bel%C3%A9m&amp;destination=Pra%C3%A7a+do+Com%C3%A9rcio%2C+Lisboa&amp;travelmode=transit" target="_blank" rel="noopener">🚇 O Rolhas → Baixa · 15E</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:00" data-fim="15:30">
+    <div class="momento-hora">15h</div>
+    <div class="momento-texto">
+      <strong>Rua Augusta e pastel de bacalhau.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pra%C3%A7a+do+Com%C3%A9rcio%2C+Lisboa&amp;destination=Casa+Portuguesa+do+Pastel+de+Bacalhau+Rua+Augusta+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Comércio → Rua Augusta</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:30" data-fim="16:00">
+    <div class="momento-hora">15h30</div>
+    <div class="momento-texto">
+      <strong>Manteigaria.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Casa+Portuguesa+do+Pastel+de+Bacalhau+Rua+Augusta+Lisboa&amp;destination=Manteigaria+Rua+Augusta+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pastel → Manteigaria</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento opcional" data-inicio="16:00" data-fim="16:30">
+    <div class="momento-hora">16h</div>
+    <div class="momento-texto">
+      <strong>Rossio e degustação de ginjinha.<p>NORMAL na Rua do Ouro, se houver tempo.</p></strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Manteigaria+Rua+Augusta+Lisboa&amp;destination=A+Ginjinha+Rossio+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Manteigaria → Rossio</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Manteigaria+Rua+Augusta+Lisboa&amp;destination=NORMAL+Rua+do+Ouro+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Desvio opcional → NORMAL</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=NORMAL+Rua+do+Ouro+Lisboa&amp;destination=A+Ginjinha+Rossio+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 NORMAL → Rossio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:30" data-fim="17:00">
+    <div class="momento-hora">16h30</div>
+    <div class="momento-texto">
+      <strong>Elevador de Santa Justa e Convento do Carmo.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=A+Ginjinha+Rossio+Lisboa&amp;destination=Convento+do+Carmo+Lisboa&amp;travelmode=walking&amp;waypoints=Elevador+de+Santa+Justa+Lisboa" target="_blank" rel="noopener">🚶 Rossio → Carmo</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:00" data-fim="17:30">
+    <div class="momento-hora">17h</div>
+    <div class="momento-texto">
+      <strong>Chiado e Livraria Bertrand.<p>Primor no Chiado, opcional.</p></strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Convento+do+Carmo+Lisboa&amp;destination=Livraria+Bertrand+Chiado+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Carmo → Bertrand</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Livraria+Bertrand+Chiado+Lisboa&amp;destination=Primor+Rua+Garrett+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Bertrand → Primor (opcional)</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:30" data-fim="18:00">
+    <div class="momento-hora">17h30</div>
+    <div class="momento-texto">
+      <strong>Delirium Café – opcional.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Livraria+Bertrand+Chiado+Lisboa&amp;destination=Delirium+Caf%C3%A9+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Bertrand → Delirium</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Primor+Rua+Garrett+Lisboa&amp;destination=Delirium+Caf%C3%A9+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Primor → Delirium</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:00" data-fim="19:00">
+    <div class="momento-hora">18h</div>
+    <div class="momento-texto">
+      <strong>Bica e Miradouro de Santa Catarina.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Delirium+Caf%C3%A9+Lisboa&amp;destination=Miradouro+de+Santa+Catarina+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Delirium → Bica</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Livraria+Bertrand+Chiado+Lisboa&amp;destination=Miradouro+de+Santa+Catarina+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Direto sem Delirium</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Primor+Rua+Garrett+Lisboa&amp;destination=Miradouro+de+Santa+Catarina+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Primor → Bica</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:00" data-fim="21:00">
+    <div class="momento-hora">19h</div>
+    <div class="momento-texto">
+      <strong>Jantar no Time Out Market.<p>Alternativa: Cervejaria Ramiro, conforme disponibilidade.</p></strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Miradouro+de+Santa+Catarina+Lisboa&amp;destination=Time+Out+Market+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Bica → Time Out</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Miradouro+de+Santa+Catarina+Lisboa&amp;destination=Cervejaria+Ramiro%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Bica → Ramiro · opcional</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="21:00" data-fim="24:00">
+    <div class="momento-hora">21h</div>
+    <div class="momento-texto">
+      <strong>Uber para o hotel.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Time+Out+Market+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Time Out → Hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Cervejaria+Ramiro%2C+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Ramiro → Hotel</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota"><strong>Flexibilidade:</strong> NORMAL e Primor são oportunidades no trajeto. Cortar lojas, Delirium ou Ramiro se comprometerem as atrações e o descanso.</div><details>
+<summary>Detalhes do dia · atrações, gastronomia e logística</summary>
+<h3>🏛️ Principais atrações</h3>
+<div class="grade">
+<div class="cartao">
+<h3>Mosteiro dos Jerónimos</h3>
+<p>Um dos grandes símbolos da arquitetura manuelina portuguesa.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Mosteiro+dos+Jeronimos" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Padrão dos Descobrimentos</h3>
+<p>Monumento dedicado à expansão marítima portuguesa.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Padrao+dos+Descobrimentos" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Torre de Belém</h3>
+<p>Cartão-postal de Lisboa às margens do Rio Tejo. Visita exterior ou interior, conforme funcionamento.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Torre+de+Belem" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Praça do Comércio</h3>
+<p>Arco da Rua Augusta, Baixa Pombalina e vista para o Tejo.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Praca+do+Comercio+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+</div>
+<h3>🍽️ Almoço em Belém</h3>
+<div class="grade">
+<div class="cartao">
+<span class="etiqueta">1ª opção</span>
+<h3>Taberna dos Ferreiros</h3>
+<p>Indicação do roteiro familiar. Cozinha portuguesa tradicional com toques contemporâneos.</p>
+<p><strong>Experimentar:</strong> bacalhau à Taberna, barriga de leitão, polvo e alheira.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Taberna+dos+Ferreiros+Belem" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<span class="etiqueta">2ª opção</span>
+<h3>O Rolhas</h3>
+<p>Restaurante tradicional na região dos Jerónimos.</p>
+<p><strong>Destaque:</strong> bacalhau à lagareiro com amêijoas.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+O+Rolhas+Belem" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://restauranteorolhasbelem.pt/" target="_blank" rel="noopener">Site</a>
+</div>
+</div>
+<h3>🥐 Circuito gastronômico</h3>
+<div class="grade">
+<div class="cartao">
+<h3>Pastéis de Belém</h3>
+<p>Experimentar o pastel original com café, açúcar e canela.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Pasteis+de+Belem" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Casa Portuguesa do Pastel de Bacalhau</h3>
+<p>Pastel de bacalhau recheado com queijo da Serra da Estrela.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Portuguesa+do+Pastel+de+Bacalhau+Rua+Augusta" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Manteigaria</h3>
+<p>Comparar seus pastéis de nata com os tradicionais Pastéis de Belém.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Manteigaria+Rua+Augusta+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>A Ginjinha</h3>
+<p>Degustação do tradicional licor de ginja na região do Rossio, para os adultos.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=A+Ginjinha+Rossio+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Delirium Café – opcional</h3>
+<p>Parada para cervejas especiais. Procurar também cervejas artesanais portuguesas Oitava Colina.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Delirium+Cafe+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+</div>
+<div class="cartao">
+<h3>🍴 Jantar – Time Out Market</h3>
+<p><strong>Adultos:</strong> bacalhau à Brás, croquetes, petiscos portugueses, frutos do mar e vinhos.</p>
+<p><strong>Jovens:</strong> hambúrgueres, batatas fritas e refrigerantes.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Time+Out+Market+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://www.timeoutmarket.com/lisboa/" target="_blank" rel="noopener">Site oficial</a>
+</div>
+<div class="nota">
+<strong>🚇 Transporte do dia</strong>
+<ul>
+<li>Hotel → Belém: Uber XL ou Bolt XL.</li>
+<li>Passeios em Belém: caminhada.</li>
+<li>Belém → Praça do Comércio: elétrico 15E.</li>
+<li>Baixa, Rossio, Chiado e Bica: a pé.</li>
+<li>Time Out Market → hotel: Uber ou Bolt.</li>
+</ul>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mosteiro+dos+Jeronimos&amp;destination=Torre+de+Belem&amp;waypoints=Pasteis+de+Belem%7CPadrao+dos+Descobrimentos&amp;travelmode=walking" target="_blank" rel="noopener">Roteiro a pé em Belém</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Praca+do+Comercio+Lisboa&amp;destination=Time+Out+Market+Lisboa&amp;waypoints=Rossio+Lisboa%7CConvento+do+Carmo%7CLivraria+Bertrand+Chiado%7CMiradouro+de+Santa+Catarina&amp;travelmode=walking" target="_blank" rel="noopener">Roteiro a pé no centro</a>
+</div>
+<div class="cartao"><span class="etiqueta">Opcional</span><h3>Cervejaria Ramiro</h3><p>Alternativa ao Time Out Market. Mariscos, gambas ao alho, sapateira, amêijoas e prego no pão. Consultar valores dos produtos vendidos a peso e disponibilidade.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Cervejaria+Ramiro%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Hotel → Restaurante</a><a class="botao-mapa" href="https://www.cervejariaramiro.com/" target="_blank" rel="noopener">Site oficial</a></div></details>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>08h00 · Café da manhã no hotel.</span></label>
+<label><input type="checkbox"><span>09h00 · Uber para Belém.</span></label>
+<label><input type="checkbox"><span>09h45 · Mosteiro dos Jerónimos.</span></label>
+<label><input type="checkbox"><span>11h00 · Pastéis de Belém.</span></label>
+<label><input type="checkbox"><span>11h30 · Padrão dos Descobrimentos.</span></label>
+<label><input type="checkbox"><span>12h00 · Torre de Belém.</span></label>
+<label><input type="checkbox"><span>13h00 · Almoço na região de Belém.</span></label>
+<label><input type="checkbox"><span>14h30 · Praça do Comércio.</span></label>
+<label><input type="checkbox"><span>15h00 · Rua Augusta e pastel de bacalhau.</span></label>
+<label><input type="checkbox"><span>15h30 · Manteigaria.</span></label>
+<label><input type="checkbox"><span>16h00 · Rossio e degustação de ginjinha. NORMAL na Rua do Ouro, se houver tempo.</span></label>
+<label><input type="checkbox"><span>16h30 · Elevador de Santa Justa e Convento do Carmo.</span></label>
+<label><input type="checkbox"><span>17h00 · Chiado e Livraria Bertrand. Primor no Chiado, opcional.</span></label>
+<label><input type="checkbox"><span>17h30 · Delirium Café – opcional.</span></label>
+<label><input type="checkbox"><span>18h00 · Bica e Miradouro de Santa Catarina.</span></label>
+<label><input type="checkbox"><span>19h00 · Jantar no Time Out Market. Alternativa: Cervejaria Ramiro, conforme disponibilidade.</span></label>
+<label><input type="checkbox"><span>21h00 · Uber para o hotel.</span></label></details></div>
+<p data-contador></p><progress></progress></section>
+<section class="bloco checklist" id="dia-2027-01-13">
+<div>
+<h2>13/01 · Quarta-feira</h2>
+<p>Fátima — peregrinação, oração e pernoite</p>
+</div>
+<div>
+<div class="nota">
+<h3>🙏 Nosso dia de peregrinação</h3>
+<p>Dia inteiramente dedicado a Nossa Senhora de Fátima, com visita ao Santuário, às casas dos pastorinhos e aos locais das aparições.</p>
+<p>A prioridade será participar da Santa Missa e do Rosário noturno, com a Procissão das Velas caso esteja confirmada.</p>
+</div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="07:30" data-fim="08:30">
+    <div class="momento-hora">7h30</div>
+    <div class="momento-texto">
+      <strong>Café da manhã em Lisboa.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:30" data-fim="09:00">
+    <div class="momento-hora">8h30</div>
+    <div class="momento-texto">
+      <strong>Retirada do carro alugado.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Marqu%C3%AAs+de+Pombal%2C+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → região da locadora (a definir)</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:00" data-fim="10:30">
+    <div class="momento-hora">9h</div>
+    <div class="momento-texto">
+      <strong>Saída diretamente para Fátima.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Marqu%C3%AAs+de+Pombal%2C+Lisboa&amp;destination=Santu%C3%A1rio+de+F%C3%A1tima&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Lisboa → Fátima · referência; origem final: locadora</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:30" data-fim="10:45">
+    <div class="momento-hora">10h30</div>
+    <div class="momento-texto">
+      <strong>Chegada ao Santuário.</strong>
+      <p>Estacionar perto do Santuário</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:45" data-fim="11:15">
+    <div class="momento-hora">10h45</div>
+    <div class="momento-texto">
+      <strong>Capelinha das Aparições.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Santu%C3%A1rio+de+F%C3%A1tima&amp;destination=Capelinha+das+Apari%C3%A7%C3%B5es+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Santuário → Capelinha</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:15" data-fim="12:00">
+    <div class="momento-hora">11h15</div>
+    <div class="momento-texto">
+      <strong>Basílica de Nossa Senhora do Rosário.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Capelinha+das+Apari%C3%A7%C3%B5es+F%C3%A1tima&amp;destination=Bas%C3%ADlica+Nossa+Senhora+do+Ros%C3%A1rio+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Capelinha → Rosário</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:00" data-fim="13:00">
+    <div class="momento-hora">12h</div>
+    <div class="momento-texto">
+      <strong>Basílica da Santíssima Trindade.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bas%C3%ADlica+Nossa+Senhora+do+Ros%C3%A1rio+F%C3%A1tima&amp;destination=Bas%C3%ADlica+Sant%C3%ADssima+Trindade+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Rosário → Trindade</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:00" data-fim="14:30">
+    <div class="momento-hora">13h</div>
+    <div class="momento-texto">
+      <strong>Almoço português.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bas%C3%ADlica+Sant%C3%ADssima+Trindade+F%C3%A1tima&amp;destination=Restaurante+Tia+Alice+F%C3%A1tima&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Trindade → Tia Alice</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bas%C3%ADlica+Sant%C3%ADssima+Trindade+F%C3%A1tima&amp;destination=O+Benfiquista+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Trindade → Benfiquista</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:30" data-fim="15:00">
+    <div class="momento-hora">14h30</div>
+    <div class="momento-texto">
+      <strong>Check-in no hotel.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Restaurante+Tia+Alice+F%C3%A1tima&amp;destination=Hotel+Cora%C3%A7%C3%A3o+de+F%C3%A1tima%2C+Rua+C%C3%B3nego+Formig%C3%A3o+14%2C+F%C3%A1tima&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Tia Alice → Hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=O+Benfiquista+F%C3%A1tima&amp;destination=Hotel+Cora%C3%A7%C3%A3o+de+F%C3%A1tima%2C+Rua+C%C3%B3nego+Formig%C3%A3o+14%2C+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Benfiquista → Hotel</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:00" data-fim="16:00">
+    <div class="momento-hora">15h</div>
+    <div class="momento-texto">
+      <strong>Aljustrel e casas dos pastorinhos.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Cora%C3%A7%C3%A3o+de+F%C3%A1tima%2C+Rua+C%C3%B3nego+Formig%C3%A3o+14%2C+F%C3%A1tima&amp;destination=Casa+dos+Pastorinhos+Aljustrel+F%C3%A1tima&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Hotel → Aljustrel</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:00" data-fim="17:30">
+    <div class="momento-hora">16h</div>
+    <div class="momento-texto">
+      <strong>Valinhos e Via Sacra.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Casa+dos+Pastorinhos+Aljustrel+F%C3%A1tima&amp;destination=Valinhos+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Aljustrel → Valinhos</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:30" data-fim="18:30">
+    <div class="momento-hora">17h30</div>
+    <div class="momento-texto">
+      <strong>Retorno ao Santuário e oração.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Valinhos+F%C3%A1tima&amp;destination=Santu%C3%A1rio+de+F%C3%A1tima&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Valinhos → Santuário · retornar ao carro</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:30" data-fim="19:30">
+    <div class="momento-hora">18h30</div>
+    <div class="momento-texto">
+      <strong>Santa Missa – horário a confirmar.</strong>
+      <p>No Santuário; conferir local da missa</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:30" data-fim="21:15">
+    <div class="momento-hora">19h30</div>
+    <div class="momento-texto">
+      <strong>Jantar próximo ao Santuário.</strong>
+      <p>Restaurante a escolher perto do Santuário · caminhada</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="21:15" data-fim="21:30">
+    <div class="momento-hora">21h15</div>
+    <div class="momento-texto">
+      <strong>Retorno à Capelinha das Aparições.</strong>
+      <p>A pé a partir do restaurante escolhido</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="21:30" data-fim="22:30">
+    <div class="momento-hora">21h30</div>
+    <div class="momento-texto">
+      <strong>Rosário e possível Procissão das Velas.</strong>
+      <p>Na Capelinha / recinto do Santuário</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="22:30" data-fim="24:00">
+    <div class="momento-hora">22h30</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Capelinha+das+Apari%C3%A7%C3%B5es+F%C3%A1tima&amp;destination=Hotel+Cora%C3%A7%C3%A3o+de+F%C3%A1tima%2C+Rua+C%C3%B3nego+Formig%C3%A3o+14%2C+F%C3%A1tima&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Capelinha → Hotel</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota"><strong>Flexibilidade:</strong> Priorizar celebrações e peregrinação. Confirmar horários oficiais, locadora e estacionamento.</div><details>
+<summary>Detalhes do dia · atrações, gastronomia e logística</summary>
+<div class="nota">
+<strong>⚠️ Programação religiosa</strong>
+<p>A Procissão das Velas ainda depende de confirmação específica para 13 de janeiro de 2027. Os horários da missa vespertina e do Rosário deverão ser reconfirmados.</p>
+<p>A Peregrinação Mensal também deverá ser considerada na organização da manhã. Caso desejemos participar da celebração das 11h, ajustaremos o horário de saída de Lisboa.</p>
+<a class="botao-mapa" href="https://www.fatima.pt/" target="_blank" rel="noopener">Site oficial do Santuário</a>
+</div>
+<h3>📍 Locais de peregrinação</h3>
+<div class="grade">
+<div class="cartao">
+<h3>Capelinha das Aparições</h3>
+<p>Local central das celebrações e das aparições de Nossa Senhora.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Capelinha+das+Aparicoes+Fatima" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Basílica de Nossa Senhora do Rosário</h3>
+<p>Visitar os túmulos de Francisco, Jacinta e Lúcia.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Basilica+Nossa+Senhora+do+Rosario+Fatima" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Basílica da Santíssima Trindade</h3>
+<p>Visita, oração e celebrações religiosas.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Basilica+da+Santissima+Trindade+Fatima" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Aljustrel e Valinhos</h3>
+<p>Casas dos pastorinhos, locais históricos e Via Sacra.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Casas+dos+Pastorinhos+Aljustrel+Fatima" target="_blank" rel="noopener">Casas dos pastorinhos</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Valinhos+Fatima" target="_blank" rel="noopener">Valinhos</a>
+</div>
+</div>
+<h3>🍽️ Almoço em Fátima</h3>
+<div class="grade">
+<div class="cartao">
+<span class="etiqueta">1ª opção · Especial</span>
+<h3>Restaurante Tia Alice</h3>
+<p>Indicação do roteiro familiar. Gastronomia tradicional portuguesa e preparações em forno a lenha.</p>
+<p><strong>Especialidades:</strong> bacalhau gratinado com camarão, arroz de pato, chanfana e sobremesas conventuais.</p>
+<p>Escolher se o orçamento disponível permitir. Recomenda-se reserva antecipada.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+Tia+Alice+Fatima" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://site.restaurantetiaalice.pt/" target="_blank" rel="noopener">Cardápio</a>
+</div>
+<div class="cartao">
+<span class="etiqueta">2ª opção · Econômica</span>
+<h3>O Benfiquista</h3>
+<p>Restaurante familiar com comida caseira portuguesa e ambiente informal.</p>
+<p><strong>Especialidades:</strong> bacalhau, carnes grelhadas e pratos tradicionais do dia.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+O+Benfiquista+Fatima" target="_blank" rel="noopener">Google Maps</a>
+</div>
+</div>
+<div class="cartao">
+<h3>🍴 Jantar</h3>
+<p>Refeição leve e econômica em restaurante ou churrasqueira próxima ao Santuário, evitando comprometer o horário das celebrações noturnas.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurantes+perto+Santuario+de+Fatima" target="_blank" rel="noopener">Restaurantes próximos</a>
+</div>
+<div class="nota">
+<strong>🚗 Transporte do dia</strong>
+<ul>
+<li>Retirada do carro alugado em Lisboa.</li>
+<li>Lisboa → Fátima: aproximadamente 1h30 de viagem.</li>
+<li>Deslocamentos para Aljustrel e Valinhos de carro.</li>
+<li>Visitas ao Santuário e celebrações noturnas preferencialmente a pé.</li>
+</ul>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque&amp;destination=Santuario+de+Fatima&amp;travelmode=driving" target="_blank" rel="noopener">Lisboa → Fátima</a>
+</div>
+</details>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>07h30 · Café da manhã em Lisboa.</span></label>
+<label><input type="checkbox"><span>08h30 · Retirada do carro alugado.</span></label>
+<label><input type="checkbox"><span>09h00 · Saída diretamente para Fátima.</span></label>
+<label><input type="checkbox"><span>10h30 · Chegada ao Santuário.</span></label>
+<label><input type="checkbox"><span>10h45 · Capelinha das Aparições.</span></label>
+<label><input type="checkbox"><span>11h15 · Basílica de Nossa Senhora do Rosário.</span></label>
+<label><input type="checkbox"><span>12h00 · Basílica da Santíssima Trindade.</span></label>
+<label><input type="checkbox"><span>13h00 · Almoço português.</span></label>
+<label><input type="checkbox"><span>14h30 · Check-in no hotel.</span></label>
+<label><input type="checkbox"><span>15h00 · Aljustrel e casas dos pastorinhos.</span></label>
+<label><input type="checkbox"><span>16h00 · Valinhos e Via Sacra.</span></label>
+<label><input type="checkbox"><span>17h30 · Retorno ao Santuário e oração.</span></label>
+<label><input type="checkbox"><span>18h30 · Santa Missa – horário a confirmar.</span></label>
+<label><input type="checkbox"><span>19h30 · Jantar próximo ao Santuário.</span></label>
+<label><input type="checkbox"><span>21h15 · Retorno à Capelinha das Aparições.</span></label>
+<label><input type="checkbox"><span>21h30 · Rosário e possível Procissão das Velas.</span></label>
+<label><input type="checkbox"><span>22h30 · Retorno ao hotel.</span></label></details></div>
+<p data-contador></p><progress></progress></section>
+<section class="bloco checklist" id="dia-2027-01-14">
+<div>
+<h2>14/01 · Quinta-feira</h2>
+<p>Óbidos, Parque das Nações e piquenique português</p>
+</div>
+<div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="07:30" data-fim="08:30">
+    <div class="momento-hora">7h30</div>
+    <div class="momento-texto">
+      <strong>Café da manhã em Fátima.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:30" data-fim="09:00">
+    <div class="momento-hora">8h30</div>
+    <div class="momento-texto">
+      <strong>Check-out.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:00" data-fim="10:00">
+    <div class="momento-hora">9h</div>
+    <div class="momento-texto">
+      <strong>Saída para Óbidos.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Cora%C3%A7%C3%A3o+de+F%C3%A1tima%2C+Rua+C%C3%B3nego+Formig%C3%A3o+14%2C+F%C3%A1tima&amp;destination=Porta+da+Vila%2C+%C3%93bidos&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Fátima → Óbidos</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:00" data-fim="10:15">
+    <div class="momento-hora">10h</div>
+    <div class="momento-texto">
+      <strong>Chegada à vila medieval.</strong>
+      <p>Estacionar fora das muralhas</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:15" data-fim="10:45">
+    <div class="momento-hora">10h15</div>
+    <div class="momento-texto">
+      <strong>Porta da Vila e Rua Direita.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Porta+da+Vila%2C+%C3%93bidos&amp;destination=Rua+Direita+%C3%93bidos&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Porta → Rua Direita</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:45" data-fim="11:15">
+    <div class="momento-hora">10h45</div>
+    <div class="momento-texto">
+      <strong>Igreja de Santa Maria.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Rua+Direita+%C3%93bidos&amp;destination=Igreja+Santa+Maria+%C3%93bidos&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Rua → Igreja</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:15" data-fim="11:45">
+    <div class="momento-hora">11h15</div>
+    <div class="momento-texto">
+      <strong>Castelo e muralhas, se o clima permitir.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Igreja+Santa+Maria+%C3%93bidos&amp;destination=Castelo+de+%C3%93bidos&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Igreja → Castelo</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:45" data-fim="12:30">
+    <div class="momento-hora">11h45</div>
+    <div class="momento-texto">
+      <strong>Ginjinha, doces, lojas e artesanato.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Castelo+de+%C3%93bidos&amp;destination=Rua+Direita+%C3%93bidos&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Castelo → Lojas</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:30" data-fim="14:00">
+    <div class="momento-hora">12h30</div>
+    <div class="momento-texto">
+      <strong>Almoço tradicional português.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Rua+Direita+%C3%93bidos&amp;destination=1148+O+Conquistador+%C3%93bidos&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Lojas → 1148</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Rua+Direita+%C3%93bidos&amp;destination=O+Caldeir%C3%A3o+%C3%93bidos&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Lojas → Caldeirão</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:00" data-fim="15:15">
+    <div class="momento-hora">14h</div>
+    <div class="momento-texto">
+      <strong>Saída para Lisboa.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Porta+da+Vila%2C+%C3%93bidos&amp;destination=Marqu%C3%AAs+de+Pombal%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Óbidos → Lisboa · referência locadora</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:15" data-fim="15:45">
+    <div class="momento-hora">15h15</div>
+    <div class="momento-texto">
+      <strong>Chegada estimada a Lisboa.</strong>
+      <p>Chegada à região da locadora</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:45" data-fim="16:00">
+    <div class="momento-hora">15h45</div>
+    <div class="momento-texto">
+      <strong>Devolução do carro alugado.</strong>
+      <p>Devolver na unidade contratada (a confirmar)</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:00" data-fim="16:40">
+    <div class="momento-hora">16h</div>
+    <div class="momento-texto">
+      <strong>Deslocamento para Parque das Nações.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Marqu%C3%AAs+de+Pombal%2C+Lisboa&amp;destination=Centro+Vasco+da+Gama%2C+Lisboa&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Região da locadora → Oriente · rota indicativa</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:40" data-fim="17:15">
+    <div class="momento-hora">16h40</div>
+    <div class="momento-texto">
+      <strong>Passeio pela orla do Rio Tejo.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Centro+Vasco+da+Gama%2C+Lisboa&amp;destination=Passeio+das+T%C3%A1gides+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Oriente → Orla</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:15" data-fim="19:15">
+    <div class="momento-hora">17h15</div>
+    <div class="momento-texto">
+      <strong>Compras no Shopping Vasco da Gama.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Passeio+das+T%C3%A1gides+Lisboa&amp;destination=Centro+Vasco+da+Gama%2C+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Orla → Shopping</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:15" data-fim="20:00">
+    <div class="momento-hora">19h15</div>
+    <div class="momento-texto">
+      <strong>Compras no hipermercado Continente.</strong>
+      <p>Continente dentro do shopping</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:00" data-fim="20:30">
+    <div class="momento-hora">20h</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel de Uber.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Centro+Vasco+da+Gama%2C+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Vasco da Gama → Hotel</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:30" data-fim="24:00">
+    <div class="momento-hora">20h30</div>
+    <div class="momento-texto">
+      <strong>Piquenique português.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+</ol><div class="nota"><strong>Flexibilidade:</strong> Se houver atraso, encurtar compras e passeio pela orla; evitar muralhas escorregadias.</div><details>
+<summary>Detalhes do dia · atrações, gastronomia e logística</summary>
+<h3>🏰 Passeio em Óbidos</h3>
+<div class="grade">
+<div class="cartao">
+<h3>Vila medieval</h3>
+<p>Porta da Vila, Rua Direita, Igreja de Santa Maria, castelo, muralhas e ruas históricas.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Porta+da+Vila+Obidos" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Ginjinha e produtos regionais</h3>
+<p>Experimentar a ginjinha no copinho de chocolate, doces portugueses, chocolates artesanais e produtos da região Oeste.</p>
+</div>
+</div>
+<h3>🍽️ Almoço em Óbidos</h3>
+<div class="grade">
+<div class="cartao">
+<span class="etiqueta">1ª opção</span>
+<h3>1148 O Conquistador</h3>
+<p>Restaurante dentro da vila medieval, com gastronomia tradicional portuguesa.</p>
+<p><strong>Especialidades:</strong> bacalhau, polvo, carnes e frutos do mar.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=1148+O+Conquistador+Obidos" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<span class="etiqueta">2ª opção</span>
+<h3>O Caldeirão</h3>
+<p>Restaurante familiar localizado fora das muralhas, conveniente para quem está de carro.</p>
+<p><strong>Especialidades:</strong> polvo à lagareiro, bacalhau e porco preto.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+O+Caldeirao+Obidos" target="_blank" rel="noopener">Google Maps</a>
+</div>
+</div>
+<h3>🛍️ Parque das Nações e Vasco da Gama</h3>
+<div class="grade">
+<div class="cartao">
+<h3>Parque das Nações</h3>
+<p>Conhecer a Lisboa moderna, a orla do Tejo e a arquitetura da Gare do Oriente.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Parque+das+Nacoes+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Shopping Vasco da Gama</h3>
+<p>Moda, eletrônicos, cosméticos, acessórios e praça de alimentação.</p>
+<p>Procurar Zara, Mango, H&amp;M, Parfois, Sephora, Fnac e Worten.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Centro+Vasco+da+Gama+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://www.centrovascodagama.pt/" target="_blank" rel="noopener">Site do shopping</a>
+</div>
+<div class="cartao">
+<h3>Hipermercado Continente</h3>
+<p>Compras para o piquenique e aquisição de produtos gastronômicos portugueses para levar ao Brasil.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Continente+Vasco+da+Gama+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+</div>
+<div class="cartao">
+<h3>🍷 Nosso piquenique português</h3>
+<div class="grade">
+<div>
+<h4>Queijos e embutidos</h4>
+<ul>
+<li>Queijo da Serra da Estrela.</li>
+<li>Queijo de Azeitão.</li>
+<li>Queijo São Jorge.</li>
+<li>Presunto português.</li>
+<li>Chouriço e salpicão.</li>
+</ul>
+</div>
+<div>
+<h4>Acompanhamentos</h4>
+<ul>
+<li>Pão alentejano.</li>
+<li>Azeitonas portuguesas.</li>
+<li>Conservas de sardinha ou polvo.</li>
+<li>Azeite extravirgem.</li>
+<li>Compota de figo.</li>
+</ul>
+</div>
+<div>
+<h4>Vinhos para os adultos</h4>
+<ul>
+<li>Papa Figos – Douro.</li>
+<li>Monte Velho – Alentejo.</li>
+<li>Esporão Reserva.</li>
+<li>Duas Quintas.</li>
+<li>Quinta da Aveleda.</li>
+<li>Vinho do Porto Tawny.</li>
+</ul>
+</div>
+<div>
+<h4>Refeição dos jovens</h4>
+<ul>
+<li>Hambúrgueres na praça de alimentação.</li>
+<li>Pizzas.</li>
+<li>Refeições prontas do supermercado.</li>
+<li>Sucos e sobremesas.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="nota">
+<strong>🚗 Transporte do dia</strong>
+<ul>
+<li>Fátima → Óbidos → Lisboa: carro alugado.</li>
+<li>Visita à vila medieval: a pé.</li>
+<li>Devolução do carro em Lisboa.</li>
+<li>Locadora → hotel: Uber, se necessário.</li>
+<li>Estação Saldanha → Oriente: metrô, linha vermelha.</li>
+<li>Parque das Nações e shopping: caminhada.</li>
+<li>Shopping → hotel: Uber XL ou Bolt XL, devido às compras.</li>
+</ul>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fatima+Portugal&amp;destination=Lisboa+Portugal&amp;waypoints=Obidos+Portugal&amp;travelmode=driving" target="_blank" rel="noopener">Fátima → Óbidos → Lisboa</a>
+</div>
+</details>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>07h30 · Café da manhã em Fátima.</span></label>
+<label><input type="checkbox"><span>08h30 · Check-out.</span></label>
+<label><input type="checkbox"><span>09h00 · Saída para Óbidos.</span></label>
+<label><input type="checkbox"><span>10h00 · Chegada à vila medieval.</span></label>
+<label><input type="checkbox"><span>10h15 · Porta da Vila e Rua Direita.</span></label>
+<label><input type="checkbox"><span>10h45 · Igreja de Santa Maria.</span></label>
+<label><input type="checkbox"><span>11h15 · Castelo e muralhas, se o clima permitir.</span></label>
+<label><input type="checkbox"><span>11h45 · Ginjinha, doces, lojas e artesanato.</span></label>
+<label><input type="checkbox"><span>12h30 · Almoço tradicional português.</span></label>
+<label><input type="checkbox"><span>14h00 · Saída para Lisboa.</span></label>
+<label><input type="checkbox"><span>15h15 · Chegada estimada a Lisboa.</span></label>
+<label><input type="checkbox"><span>15h45 · Devolução do carro alugado.</span></label>
+<label><input type="checkbox"><span>16h00 · Deslocamento para Parque das Nações.</span></label>
+<label><input type="checkbox"><span>16h40 · Passeio pela orla do Rio Tejo.</span></label>
+<label><input type="checkbox"><span>17h15 · Compras no Shopping Vasco da Gama.</span></label>
+<label><input type="checkbox"><span>19h15 · Compras no hipermercado Continente.</span></label>
+<label><input type="checkbox"><span>20h00 · Retorno ao hotel de Uber.</span></label>
+<label><input type="checkbox"><span>20h30 · Piquenique português.</span></label></details></div>
+<p data-contador></p><progress></progress></section>
+<section class="bloco checklist" id="dia-2027-01-15">
+<div>
+<h2>15/01 · Sexta-feira</h2>
+<p>Primark, Alfama, street food e jantar de despedida</p>
+</div>
+<div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="08:30" data-fim="09:30">
+    <div class="momento-hora">8h30</div>
+    <div class="momento-texto">
+      <strong>Café da manhã no hotel.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:30" data-fim="10:00">
+    <div class="momento-hora">9h30</div>
+    <div class="momento-texto">
+      <strong>Metrô para o Centro Comercial Colombo.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Centro+Comercial+Colombo%2C+Lisboa&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Colombo · metrô</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:00" data-fim="11:30">
+    <div class="momento-hora">10h</div>
+    <div class="momento-texto">
+      <strong>Compras na Primark.</strong>
+      <p>Dentro do Colombo</p>
+    </div>
+  </li>
+  <li class="momento opcional" data-inicio="11:30" data-fim="12:30">
+    <div class="momento-hora">11h30</div>
+    <div class="momento-texto">
+      <strong>Outras lojas do shopping.<p>Primor (opcional), além da Primark já prevista.</p></strong>
+      <p>Dentro do Colombo · Primor opcional</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:30" data-fim="13:15">
+    <div class="momento-hora">12h30</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel para deixar as compras.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Centro+Comercial+Colombo%2C+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Colombo → Hotel</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:15" data-fim="14:00">
+    <div class="momento-hora">13h15</div>
+    <div class="momento-texto">
+      <strong>Almoço de rua: bifanas ou pregos.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=As+Bifanas+do+Afonso+Lisboa&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Bifanas</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=O+Trevo+Lisboa&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → O Trevo</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:00" data-fim="14:30">
+    <div class="momento-hora">14h</div>
+    <div class="momento-texto">
+      <strong>Sé de Lisboa.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=As+Bifanas+do+Afonso+Lisboa&amp;destination=S%C3%A9+de+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Bifanas → Sé</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=O+Trevo+Lisboa&amp;destination=S%C3%A9+de+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Trevo → Sé</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:30" data-fim="15:00">
+    <div class="momento-hora">14h30</div>
+    <div class="momento-texto">
+      <strong>Igreja de Santo António.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=S%C3%A9+de+Lisboa&amp;destination=Igreja+Santo+Ant%C3%B3nio+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Sé → Igreja</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:00" data-fim="15:30">
+    <div class="momento-hora">15h</div>
+    <div class="momento-texto">
+      <strong>Miradouro de Santa Luzia.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Igreja+Santo+Ant%C3%B3nio+Lisboa&amp;destination=Miradouro+Santa+Luzia+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Igreja → Santa Luzia</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:30" data-fim="16:00">
+    <div class="momento-hora">15h30</div>
+    <div class="momento-texto">
+      <strong>Miradouro das Portas do Sol.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Miradouro+Santa+Luzia+Lisboa&amp;destination=Miradouro+Portas+do+Sol+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Santa Luzia → Portas do Sol</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:00" data-fim="17:30">
+    <div class="momento-hora">16h</div>
+    <div class="momento-texto">
+      <strong>Passeio por Alfama e street food.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Miradouro+Portas+do+Sol+Lisboa&amp;destination=Alfama+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Miradouro → Alfama</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:30" data-fim="18:30">
+    <div class="momento-hora">17h30</div>
+    <div class="momento-texto">
+      <strong>Últimas compras e souvenirs.</strong>
+      <p>Lojas a escolher em Alfama</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:30" data-fim="20:00">
+    <div class="momento-hora">18h30</div>
+    <div class="momento-texto">
+      <strong>Hotel e organização das malas.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Alfama+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Alfama → Hotel · carro sugerido</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento opcional" data-inicio="20:00" data-fim="24:00">
+    <div class="momento-hora">20h</div>
+    <div class="momento-texto">
+      <strong>Jantar especial de despedida.<p>1ª Solar dos Presuntos · 2ª Páteo · 3ª Ramiro (opcional).</p></strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Solar+dos+Presuntos%2C+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Solar</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=P%C3%A1teo+Bairro+do+Avillez%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Hotel → Páteo</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Cervejaria+Ramiro%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Hotel → Ramiro · opcional</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Após jantar</div>
+    <div class="momento-texto">
+      <strong>Uber ou Bolt para o hotel.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Solar+dos+Presuntos%2C+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Solar → Hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=P%C3%A1teo+Bairro+do+Avillez%2C+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Páteo → Hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Cervejaria+Ramiro%2C+Lisboa&amp;destination=Eurostars+Lisboa+Parque%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Ramiro → Hotel</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota"><strong>Flexibilidade:</strong> Primark é prioridade de compras; Primor e demais lojas são opcionais. Preservar jantar e organização das malas.</div><details>
+<summary>Detalhes do dia · atrações, gastronomia e logística</summary>
+<div class="cartao">
+<h3>🛍️ Primark – Centro Comercial Colombo</h3>
+<p>Parada obrigatória para as últimas compras de roupas, acessórios e oportunidades dos saldos de inverno.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Primark+Centro+Colombo+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://www.colombo.pt/" target="_blank" rel="noopener">Site do shopping</a>
+</div>
+<h3>🥪 Almoço e street food</h3>
+<div class="grade">
+<div class="cartao">
+<span class="etiqueta">1ª opção</span>
+<h3>As Bifanas do Afonso</h3>
+<p>Tradicional sanduíche português de carne de porco temperada.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=As+Bifanas+do+Afonso+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<span class="etiqueta">Alternativa</span>
+<h3>O Trevo</h3>
+<p>Cervejaria tradicional conhecida pelas bifanas e pelos pregos no pão.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=O+Trevo+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+</div>
+<div class="cartao">
+<h3>Outras especialidades de rua</h3>
+<ul>
+<li>Prego no pão.</li>
+<li>Croquete de carne.</li>
+<li>Caldo verde.</li>
+<li>Pão com chouriço.</li>
+<li>Pastéis de nata.</li>
+</ul>
+<p>A proposta é comer de maneira simples durante o dia e investir no jantar de despedida.</p>
+</div>
+<h3>🏛️ Passeio por Alfama</h3>
+<div class="grade">
+<div class="cartao">
+<h3>Sé de Lisboa</h3>
+<p>Catedral histórica da capital portuguesa.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Se+de+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Igreja de Santo António</h3>
+<p>Construída no local tradicionalmente associado ao nascimento de Santo António de Lisboa.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Igreja+de+Santo+Antonio+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Miradouros</h3>
+<p>Santa Luzia e Portas do Sol, com vistas para Alfama e o Rio Tejo.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Miradouro+de+Santa+Luzia" target="_blank" rel="noopener">Santa Luzia</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Miradouro+das+Portas+do+Sol" target="_blank" rel="noopener">Portas do Sol</a>
+</div>
+<div class="cartao">
+<h3>Castelo de São Jorge – opcional</h3>
+<p>Visita condicionada ao tempo disponível, ao clima e ao ritmo do grupo.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Castelo+de+Sao+Jorge+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+</div>
+<h3>🥂 Nosso jantar de despedida da Europa</h3>
+<div class="grade">
+<div class="cartao">
+<span class="etiqueta">1ª opção</span>
+<h3>Solar dos Presuntos</h3>
+<p>Restaurante tradicional português fundado em 1974, especializado na gastronomia minhota, pescados e mariscos.</p>
+<h4>Especialidades</h4>
+<ul>
+<li>Presunto português.</li>
+<li>Bacalhau à lagareiro.</li>
+<li>Polvo à lagareiro.</li>
+<li>Amêijoas à Bulhão Pato.</li>
+<li>Arroz de lagosta e gambas.</li>
+<li>Cabrito assado à moda de Monção.</li>
+<li>Bife do lombo à portuguesa.</li>
+</ul>
+<p>Boa carta de vinhos portugueses. É o restaurante mais próximo do nosso hotel entre as duas opções.</p>
+<p><strong>Recomenda-se reserva antecipada.</strong></p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Solar+dos+Presuntos+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://www.solardospresuntos.com/" target="_blank" rel="noopener">Site oficial</a>
+</div>
+<div class="cartao">
+<span class="etiqueta">2ª opção</span>
+<h3>Páteo – Bairro do Avillez</h3>
+<p>Restaurante do chef José Avillez, no Chiado, com uma interpretação contemporânea da gastronomia portuguesa.</p>
+<h4>Especialidades</h4>
+<ul>
+<li>Bacalhau à Brás.</li>
+<li>Lombo de bacalhau assado.</li>
+<li>Arroz de carabineiros.</li>
+<li>Polvo assado.</li>
+<li>Amêijoas à Bulhão Pato.</li>
+<li>Sobremesas portuguesas contemporâneas.</li>
+</ul>
+<p>Alternativa elegante para o encerramento gastronômico da viagem.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Pateo+Bairro+do+Avillez+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://www.bairrodoavillez.pt/" target="_blank" rel="noopener">Site oficial</a>
+</div>
+</div>
+<div class="nota">
+<strong>🚇 Transporte do dia</strong>
+<ul>
+<li>Hotel → Marquês de Pombal: a pé.</li>
+<li>Marquês de Pombal → Colégio Militar/Luz: metrô, linha azul.</li>
+<li>Colombo → hotel: Uber, devido às compras.</li>
+<li>Hotel → Baixa-Chiado: metrô, linha azul.</li>
+<li>Baixa → Sé → Alfama: caminhada.</li>
+<li>Alfama → hotel: Uber ou Bolt.</li>
+<li>Hotel → Solar dos Presuntos: caminhada pela Avenida da Liberdade.</li>
+<li>Se escolhermos o Páteo: metrô ou Uber.</li>
+<li>Retorno após o jantar: Uber ou Bolt.</li>
+</ul>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=As+Bifanas+do+Afonso+Lisboa&amp;destination=Miradouro+das+Portas+do+Sol&amp;waypoints=Se+de+Lisboa%7CIgreja+de+Santo+Antonio+Lisboa%7CMiradouro+de+Santa+Luzia&amp;travelmode=walking" target="_blank" rel="noopener">Circuito a pé por Alfama</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque&amp;destination=Solar+dos+Presuntos&amp;travelmode=walking" target="_blank" rel="noopener">Hotel → Solar dos Presuntos</a>
+</div>
+<div class="cartao"><span class="etiqueta">Opcional</span><h3>Cervejaria Ramiro</h3><p>Terceira opção de jantar de despedida; manter Solar dos Presuntos e Páteo como prioridades.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Cervejaria+Ramiro%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Hotel → Restaurante</a><a class="botao-mapa" href="https://www.cervejariaramiro.com/" target="_blank" rel="noopener">Site oficial</a></div></details>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>08h30 · Café da manhã no hotel.</span></label>
+<label><input type="checkbox"><span>09h30 · Metrô para o Centro Comercial Colombo.</span></label>
+<label><input type="checkbox"><span>10h00 · Compras na Primark.</span></label>
+<label><input type="checkbox"><span>11h30 · Outras lojas do shopping. Primor (opcional), além da Primark já prevista.</span></label>
+<label><input type="checkbox"><span>12h30 · Retorno ao hotel para deixar as compras.</span></label>
+<label><input type="checkbox"><span>13h15 · Almoço de rua: bifanas ou pregos.</span></label>
+<label><input type="checkbox"><span>14h00 · Sé de Lisboa.</span></label>
+<label><input type="checkbox"><span>14h30 · Igreja de Santo António.</span></label>
+<label><input type="checkbox"><span>15h00 · Miradouro de Santa Luzia.</span></label>
+<label><input type="checkbox"><span>15h30 · Miradouro das Portas do Sol.</span></label>
+<label><input type="checkbox"><span>16h00 · Passeio por Alfama e street food.</span></label>
+<label><input type="checkbox"><span>17h30 · Últimas compras e souvenirs.</span></label>
+<label><input type="checkbox"><span>18h30 · Hotel e organização das malas.</span></label>
+<label><input type="checkbox"><span>20h00 · Jantar especial de despedida. 1ª Solar dos Presuntos · 2ª Páteo · 3ª Ramiro (opcional).</span></label>
+<label><input type="checkbox"><span>Após jantar · Uber ou Bolt para o hotel.</span></label></details></div>
+<p data-contador></p><progress></progress></section>
+<section class="bloco checklist" id="dia-2027-01-16">
+<div>
+<h2>16/01 · Sábado</h2>
+<p>Despedida de Portugal e retorno ao Brasil</p>
+</div>
+<div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="07:30" data-fim="08:30">
+    <div class="momento-hora">7h30</div>
+    <div class="momento-texto">
+      <strong>Café da manhã.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:30" data-fim="08:45">
+    <div class="momento-hora">8h30</div>
+    <div class="momento-texto">
+      <strong>Check-out.</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:45" data-fim="09:15">
+    <div class="momento-hora">8h45</div>
+    <div class="momento-texto">
+      <strong>Saída para o aeroporto.</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Aeroporto+Humberto+Delgado%2C+Lisboa&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Hotel → Aeroporto · táxi Van</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:15" data-fim="12:30">
+    <div class="momento-hora">9h15</div>
+    <div class="momento-texto">
+      <strong>Chegada prevista ao aeroporto.</strong>
+      <p>No aeroporto</p>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Manhã</div>
+    <div class="momento-texto">
+      <strong>Tax Free, despacho das malas e embarque.</strong>
+      <p>No aeroporto</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:30" data-fim="17:15">
+    <div class="momento-hora">12h30</div>
+    <div class="momento-texto">
+      <strong>Voo TAP para Natal.</strong>
+      <p>✈️ Lisboa → Natal</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:15" data-fim="24:00">
+    <div class="momento-hora">17h15</div>
+    <div class="momento-texto">
+      <strong>Chegada prevista ao Brasil.</strong>
+      <p>Chegada ao Brasil</p>
+    </div>
+  </li>
+</ol><div class="nota"><strong>Flexibilidade:</strong> Priorizar chegada ao aeroporto e procedimentos de embarque.</div><details>
+<summary>Detalhes do dia · atrações, gastronomia e logística</summary>
+<div class="nota">
+<strong>🚕 Transporte</strong>
+<p>Uber XL, Bolt XL ou dois veículos convencionais, dependendo da quantidade de passageiros e bagagens.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque&amp;destination=Lisbon+Airport&amp;travelmode=driving" target="_blank" rel="noopener">Hotel → Aeroporto</a>
+</div>
+<div class="nota">
+<strong>Importante:</strong> separar passaportes, documentos e comprovantes do Tax Free na noite anterior. Verificar as exigências de apresentação das compras antes de despachar as bagagens.
+</div>
+</details>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>07h30 · Café da manhã.</span></label>
+<label><input type="checkbox"><span>08h30 · Check-out.</span></label>
+<label><input type="checkbox"><span>08h45 · Saída para o aeroporto.</span></label>
+<label><input type="checkbox"><span>09h15 · Chegada prevista ao aeroporto.</span></label>
+<label><input type="checkbox"><span>Manhã · Tax Free, despacho das malas e embarque.</span></label>
+<label><input type="checkbox"><span>12h30 · Voo TAP para Natal.</span></label>
+<label><input type="checkbox"><span>17h15 · Chegada prevista ao Brasil.</span></label></details></div>
+<p data-contador></p><progress></progress></section>
+<section class="bloco" id="gastronomia">
+<h2>🍽 Sabores e radar gastronômico</h2><div class="grade"><div class="cartao"><h3>Laurentina</h3><p>11/01 · Bacalhau, opção de jantar.</p></div><div class="cartao"><h3>Ramiro</h3><p>12 ou 15/01 · Mariscos e prego, alternativa.</p></div><div class="cartao"><h3>Sabores prioritários</h3><p>Pastéis de Belém, pastel de nata da Manteigaria, bifana, bacalhau, polvo e ginjinha de Óbidos.</p></div></div><p class="discreto">Oportunidades, não compromissos adicionais. Confirmar horários e disponibilidade antes de sair.</p></section>
+<section class="bloco checklist" id="supermercados">
+<h2>🛒 Supermercados próximos ao hotel</h2>
+<div class="grade">
+<div class="cartao">
+<h3>Continente Bom Dia</h3>
+<p>Primeira opção para compras rápidas, vinhos, água, queijos e lanches.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Continente+Bom+Dia+Duque+de+Loule+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=Continente+Bom+Dia+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Continente Bom Dia · confirmar unidade</a></div>
+<div class="cartao">
+<h3>My Auchan</h3>
+<p>Alternativa para compras de conveniência na região do hotel.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=My+Auchan+Duque+de+Loule+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Eurostars+Lisboa+Parque%2C+Lisboa&amp;destination=My+Auchan+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → My Auchan · confirmar unidade</a></div>
+<div class="cartao">
+<h3>Outros supermercados</h3>
+<p>Consultar opções próximas à hospedagem, como Pingo Doce e Lidl.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Supermercados+perto+Eurostars+Lisboa+Parque" target="_blank" rel="noopener">Ver supermercados</a>
+</div>
+</div>
+<details class="checklist">
+<summary>Checklist de supermercado e piquenique</summary>
+<label><input type="checkbox"><span>Água</span></label>
+<label><input type="checkbox"><span>Pão e broa</span></label>
+<label><input type="checkbox"><span>Queijos portugueses</span></label>
+<label><input type="checkbox"><span>Presunto e enchidos</span></label>
+<label><input type="checkbox"><span>Azeitonas</span></label>
+<label><input type="checkbox"><span>Conservas</span></label>
+<label><input type="checkbox"><span>Vinho português</span></label>
+<label><input type="checkbox"><span>Sumos e refrigerantes</span></label>
+<label><input type="checkbox"><span>Frutas</span></label>
+<label><input type="checkbox"><span>Chocolates</span></label>
+<label><input type="checkbox"><span>Azeite</span></label>
+<label><input type="checkbox"><span>Flor de sal</span></label>
+<label><input type="checkbox"><span>Piri-piri</span></label>
+<label><input type="checkbox"><span>Massa de pimentão</span></label>
+<label><input type="checkbox"><span>Pimentão-doce</span></label>
+<label><input type="checkbox"><span>Refeições prontas</span></label></details><p data-contador></p><progress></progress></section>
+<section class="bloco" id="compras">
+<h2>🛍️ Compras e oportunidades</h2>
+<div class="grade">
+<div class="cartao">
+<h3>Centro Comercial Colombo</h3>
+<p>Primark, roupas, calçados e acessórios. Prioridade na sexta-feira.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Centro+Comercial+Colombo" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>El Corte Inglés – opcional</h3>
+<p>Próximo ao hotel. Perfumes, cosméticos, roupas, utensílios de cozinha e produtos gourmet.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=El+Corte+Ingles+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Humana – brechó</h3>
+<p>Procurar roupas, casacos e marcas de segunda mão.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Humana+Duque+de+Loule+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>A Vida Portuguesa</h3>
+<p>Souvenirs, cerâmicas, sabonetes e produtos portugueses tradicionais.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=A+Vida+Portuguesa+Lisboa" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Artigos religiosos de Fátima</h3>
+<p>Terços, medalhas, imagens, lembranças religiosas e presentes.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Artigos+religiosos+Santuario+de+Fatima" target="_blank" rel="noopener">Google Maps</a>
+</div>
+<div class="cartao">
+<h3>Artesanato de Óbidos</h3>
+<p>Ginjinha, chocolates, cerâmicas e lembranças da vila medieval.</p>
+</div>
+<div class="cartao"><h3>Primor</h3><p>Cosméticos e perfumes. 15/01 no Colombo; alternativa em 12/01 no Chiado.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Livraria+Bertrand+Chiado+Lisboa&amp;destination=Primor+Rua+Garrett+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Bertrand → Primor</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Centro+Comercial+Colombo%2C+Lisboa&amp;destination=Primor+Centro+Colombo+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Colombo → Primor</a></div><div class="cartao"><h3>NORMAL</h3><p>Higiene, cosméticos e oportunidades. 12/01, Rua do Ouro, opcional.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Manteigaria+Rua+Augusta+Lisboa&amp;destination=NORMAL+Rua+do+Ouro+Lisboa&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Manteigaria → NORMAL</a></div></div>
+</section>
+<section class="bloco" id="transportes">
+<h2>🚇 Orientações gerais de transporte</h2>
+<div class="grade">
+<div class="cartao">
+<h3>Cartão Navegante</h3>
+<p>Adquirir um cartão Navegante ocasional por viajante e utilizar saldo Zapping para metrô, ônibus e elétricos.</p>
+<a class="botao-mapa" href="https://www.metrolisboa.pt/" target="_blank" rel="noopener">Metro Lisboa</a>
+<a class="botao-mapa" href="https://www.carris.pt/" target="_blank" rel="noopener">Carris</a>
+</div>
+<div class="cartao">
+<h3>Uber e Bolt</h3>
+<p>Priorizar nos deslocamentos com malas, compras e retornos noturnos.</p>
+<p>Verificar capacidade do veículo para cinco passageiros e respectivas bagagens.</p>
+</div>
+<div class="cartao">
+<h3>Carro alugado</h3>
+<p><strong>Retirada:</strong> quarta-feira, 13/01, pela manhã.</p>
+<p><strong>Devolução:</strong> quinta-feira, 14/01, à tarde.</p>
+<p>Conferir seguro, franquia, Via Verde, política de combustível e horários da locadora.</p>
+</div>
+</div>
+</section>
+<section class="bloco checklist" id="checklist">
+<h2>✅ Checklist de Lisboa e arredores</h2><p class="discreto" id="storage">Marcações salvas neste navegador, quando permitido.</p>
+<div class="grade">
+<div class="cartao checklist">
+<h3>Preparativos e reservas</h3>
+<label><input type="checkbox"><span>Confirmar hospedagem em Lisboa.</span></label>
+<label><input type="checkbox"><span>Reservar hotel em Fátima.</span></label>
+<label><input type="checkbox"><span>Reservar carro para 13 e 14/01.</span></label>
+<label><input type="checkbox"><span>Verificar seguro e Via Verde.</span></label>
+<label><input type="checkbox"><span>Confirmar ingresso dos Jerónimos.</span></label>
+<label><input type="checkbox"><span>Verificar funcionamento da Torre de Belém.</span></label>
+<label><input type="checkbox"><span>Confirmar missa e Rosário em Fátima.</span></label>
+<label><input type="checkbox"><span>Confirmar Procissão das Velas.</span></label>
+<label><input type="checkbox"><span>Avaliar reserva no Tia Alice.</span></label>
+<label><input type="checkbox"><span>Reservar Solar dos Presuntos.</span></label>
+<label><input type="checkbox"><span>Adquirir cartões Navegante.</span></label>
+</div>
+<div class="cartao checklist">
+<h3>Gastronomia obrigatória</h3>
+<label><input type="checkbox"><span>Bacalhau à lagareiro.</span></label>
+<label><input type="checkbox"><span>Bacalhau à Brás.</span></label>
+<label><input type="checkbox"><span>Bacalhau gratinado ou com natas.</span></label>
+<label><input type="checkbox"><span>Polvo à lagareiro.</span></label>
+<label><input type="checkbox"><span>Arroz de marisco.</span></label>
+<label><input type="checkbox"><span>Amêijoas à Bulhão Pato.</span></label>
+<label><input type="checkbox"><span>Pastéis de Belém.</span></label>
+<label><input type="checkbox"><span>Pastéis de nata da Manteigaria.</span></label>
+<label><input type="checkbox"><span>Pastel de bacalhau.</span></label>
+<label><input type="checkbox"><span>Bifana portuguesa.</span></label>
+<label><input type="checkbox"><span>Prego no pão.</span></label>
+<label><input type="checkbox"><span>Ginjinha de Óbidos.</span></label>
+<label><input type="checkbox"><span>Queijos portugueses.</span></label>
+</div>
+<div class="cartao checklist">
+<h3>Compras gastronômicas para o Brasil</h3>
+<label><input type="checkbox"><span>Azeite extravirgem português.</span></label>
+<label><input type="checkbox"><span>Flor de sal do Algarve.</span></label>
+<label><input type="checkbox"><span>Piri-piri português.</span></label>
+<label><input type="checkbox"><span>Massa de pimentão.</span></label>
+<label><input type="checkbox"><span>Pimentão-doce.</span></label>
+<label><input type="checkbox"><span>Conservas portuguesas.</span></label>
+<label><input type="checkbox"><span>Chocolates Regina ou Arcádia.</span></label>
+<label><input type="checkbox"><span>Vinhos do Douro.</span></label>
+<label><input type="checkbox"><span>Vinhos do Alentejo.</span></label>
+<label><input type="checkbox"><span>Vinho do Porto.</span></label>
+<label><input type="checkbox"><span>Utensílios de cozinha.</span></label>
+</div>
+<div class="cartao checklist">
+<h3>Compras pessoais e souvenirs</h3>
+<label><input type="checkbox"><span>Primark – Colombo.</span></label>
+<label><input type="checkbox"><span>Shopping Vasco da Gama.</span></label>
+<label><input type="checkbox"><span>Brechós – Humana.</span></label>
+<label><input type="checkbox"><span>El Corte Inglés, se houver tempo.</span></label>
+<label><input type="checkbox"><span>Artigos religiosos de Fátima.</span></label>
+<label><input type="checkbox"><span>Cerâmicas e azulejos portugueses.</span></label>
+<label><input type="checkbox"><span>Artesanato de Óbidos.</span></label>
+<label><input type="checkbox"><span>Conferir documentos do Tax Free.</span></label>
+<label><input type="checkbox"><span>Verificar peso das bagagens.</span></label>
+</div>
+</div>
+<div class="nota">
+<strong>Atenção:</strong> verificar as regras brasileiras de ingresso de alimentos de origem animal, bebidas e demais produtos antes de realizar as compras para trazer ao Brasil.
+</div>
+<p data-contador></p><progress></progress></section>
+<section class="bloco" id="lembretes">
+<h2>📌 Lembretes importantes</h2>
+<ul>
+<li>Estaremos em pleno inverno europeu.</li>
+<li>Levar casaco impermeável, guarda-chuva e calçados confortáveis.</li>
+<li>Ter cuidado com as calçadas escorregadias e muralhas de Óbidos.</li>
+<li>Conferir os horários de funcionamento das atrações e restaurantes antes da visita.</li>
+<li>Manter flexibilidade nos horários em caso de chuva ou cansaço.</li>
+<li>Acompanhar a programação oficial do Santuário de Fátima.</li>
+<li>Não comprometer a última noite com passeios muito demorados.</li>
+<li>Os horários do roteiro são estimativas de planejamento.</li>
+</ul>
+</section>
+
+
+  <!-- ===================== PRÓXIMO DESTINO ===================== -->
+  <section class="bloco">
+    <h2>Fim da viagem: hora de voltar para casa 💛</h2>
+    <a class="botao" href="../diario.html">📔 Abrir o diário da viagem</a>
+    <a class="botao" href="../index.html">Voltar ao início</a>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <strong>EuroTrip27 — Lisboa</strong><br>
+  Roteiro flexível, ajustado conforme reservas, clima e disposição do grupo.
+  Os links abrem o Google Maps em uma nova aba.
+</footer>
+
+<!-- Botão flutuante: só aparece nos dias em que estamos em Lisboa. -->
+<a class="botao-hoje" href="#" hidden>📍 Hoje</a>
+
+<script src="../js/comum.js?v=1" defer></script>
+<script src="../js/cidade.js?v=1" defer></script>
+</body>
+</html>

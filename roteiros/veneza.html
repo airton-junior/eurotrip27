@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOINDEX: pede aos buscadores que não mostrem esta página. -->
+  <meta name="robots" content="noindex">
+  <title>Veneza | EuroTrip27</title>
+
+  <!-- Esta página está DENTRO da pasta "roteiros": os caminhos
+       começam com "../" (= "volte uma pasta"). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="../css/estilo.css?v=1">
+</head>
+<!-- class="cidade-veneza": cores da cidade. data-cidade: avisa o cidade.js. -->
+<body class="cidade-veneza" data-cidade="Veneza">
+
+<header class="cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="../index.html">✈ EuroTrip27 <small>Nosso guia de viagem · Dez 2026 / Jan 2027</small></a>
+    <span class="selo">5 viajantes</span>
+  </div>
+</header>
+
+<nav class="menu-cidades" aria-label="Cidades">
+  <div class="conteudo">
+    <a class="tom-inicio" href="../index.html">Início</a>
+    <a class="tom-roma" href="roma.html">Roma</a>
+    <a class="tom-assis" href="assis.html">Assis</a>
+    <a class="tom-florenca" href="florenca.html">Florença</a>
+    <a class="tom-veneza" href="veneza.html" aria-current="page">Veneza</a>
+    <a class="tom-paris" href="paris.html">Paris</a>
+    <a class="tom-lisboa" href="lisboa.html">Lisboa</a>
+    <a class="tom-diario" href="../diario.html">📔 Diário</a>
+  </div>
+</nav>
+
+<main class="conteudo">
+
+  <!-- ===================== CAPA ===================== -->
+  <section class="capa capa-foto" style="--foto:url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Panorama_of_Canal_Grande_and_Ponte_di_Rialto%2C_Venice_-_September_2017.jpg/1280px-Panorama_of_Canal_Grande_and_Ponte_di_Rialto%2C_Venice_-_September_2017.jpg')">
+    <span class="sobretitulo">Itália · 06/01/2027 · bate-volta de Florença</span>
+    <h1>Veneza</h1>
+    <p>Grande Canal, Rialto, São Marcos e a Regata delle Befane.</p>
+    <div class="etiquetas">
+      <span class="etiqueta">1 dia</span>
+      <span class="etiqueta">🚄 Frecciarossa 08h20 / 18h05</span>
+      <span class="etiqueta">🎭 Epifania</span>
+    </div>
+    <div class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg" target="_blank" rel="noopener">Grande Canal e Ponte di Rialto</a>, Martin Falbisoner, Wikimedia Commons, CC BY-SA 4.0</div>
+  </section>
+
+  <!-- ===================== ATALHOS ===================== -->
+  <nav class="atalhos" aria-label="Dias em Veneza">
+    <a href="#dia-2027-01-06">Qua 06/01</a>
+    <a href="#radar">📡 Radar</a>
+    <a href="#pendencias">✅ Checklist</a>
+  </nav>
+
+  <!-- ===================== RADAR =====================
+     data-busca: assunto que o Apps Script vai procurar nas notícias. -->
+  <section class="bloco" id="radar">
+    <div class="radar-topo">
+      <div>
+        <div class="rotulo">Informação útil · 06/01</div>
+        <h2>Radar Veneza</h2>
+      </div>
+      <div class="radar-controles">
+        <button class="botao" data-radar="-1" aria-label="Anterior">‹</button>
+        <button class="botao" data-radar="1" aria-label="Próximo">›</button>
+      </div>
+    </div>
+    <div class="radar-faixa" tabindex="0" aria-label="Alertas de Veneza">
+      <article class="radar-cartao" id="radar-tempo">
+        <div class="rotulo">🌊 Marés</div>
+        <h3>Acqua alta</h3>
+        <p class="radar-texto" style="white-space:pre-line">Consultando…</p>
+        <small class="radar-estado"></small>
+        <div class="radar-links"><a href="https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree" target="_blank" rel="noopener">Fonte</a></div>
+      </article>
+      <article class="radar-cartao" id="radar-tempo">
+        <div class="rotulo">☁ Clima</div>
+        <h3>Previsão em Veneza</h3>
+        <p class="radar-texto" style="white-space:pre-line">Consultando…</p>
+        <small class="radar-estado"></small>
+        <div class="radar-links"><a href="https://www.meteo.it/" target="_blank" rel="noopener">Fonte</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="&quot;Regata delle Befane&quot;">
+        <div class="rotulo">🧹 Epifania</div>
+        <h3>Regata delle Befane</h3>
+        <p class="radar-texto">Confirmar horário e percurso da regata de 06/01.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.veneziaunica.it/" target="_blank" rel="noopener">Fonte</a> <a href="https://news.google.com/search?q=%22Regata+delle+Befane%22&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Venezia sciopero OR ACTV">
+        <div class="rotulo">🚤 Mobilidade</div>
+        <h3>Vaporetto e trens</h3>
+        <p class="radar-texto">Conferir linha 1 e alterações do feriado.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://avm.avmspa.it/" target="_blank" rel="noopener">Fonte</a> <a href="https://news.google.com/search?q=intitle%3AVenezia+sciopero+OR+ACTV&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Venezia bacari OR osterie OR cicchetti">
+        <div class="rotulo">🍴 Gastronomia</div>
+        <h3>Bacari e comércio</h3>
+        <p class="radar-texto">Conferir funcionamento no feriado em San Polo e Cannaregio.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.veneziaunica.it/" target="_blank" rel="noopener">Fonte</a> <a href="https://news.google.com/search?q=intitle%3AVenezia+bacari+OR+osterie+OR+cicchetti&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Venezia turisti">
+        <div class="rotulo">📰 Notícias</div>
+        <h3>Acontece em Veneza</h3>
+        <p class="radar-texto">Eventos e alertas locais.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.comune.venezia.it/" target="_blank" rel="noopener">Fonte</a> <a href="https://news.google.com/search?q=intitle%3AVenezia+turisti&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== A PARTIR DAQUI: conteúdo convertido da versão antiga ===== -->
+
+<section class="bloco" id="panorama">
+<h2>Visão geral da estadia</h2><div class="tabela-rolagem"><table><tr><th>Data</th><th>Manhã</th><th>Tarde</th><th>Noite</th></tr><tr><td><a href="#dia-2027-01-06">06/01</a></td><td>Trem 08h20 → 10h34; Grande Canal e São Marcos</td><td>Basílica, gôndola opcional, Mercerie, Rialto e San Polo ou Cannaregio</td><td>Trem 18h05 → 20h20; noite livre em Florença</td></tr></table></div><p>7h31 em Veneza. Feriado da Epifania; Regata delle Befane a confirmar.</p></section>
+<section class="bloco" id="trens">
+<h2>🚄 Passagens de trem</h2>
+<div class="grade">
+<div class="cartao">
+<div class="train-label">
+        Ida • Frecciarossa 9404
+      </div>
+<div class="train-route">
+<div>
+<div class="grande">08:20</div>
+<div class="station">Firenze SMN</div>
+</div>
+<div class="arrow">→</div>
+<div>
+<div class="grande">10:34</div>
+<div class="station">Venezia Santa Lucia</div>
+</div>
+</div>
+<p>Duração: 2h14</p>
+<span class="confirmado">
+        ✓ Passagem adquirida
+      </span>
+<br/>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Firenze+Santa+Maria+Novella" target="_blank" rel="noopener">📍 Estação de Florença</a>
+</div>
+<div class="cartao">
+<div class="train-label">
+        Retorno • Italo 8927
+      </div>
+<div class="train-route">
+<div>
+<div class="grande">18:05</div>
+<div class="station">Venezia Santa Lucia</div>
+</div>
+<div class="arrow">→</div>
+<div>
+<div class="grande">20:20</div>
+<div class="station">Firenze SMN</div>
+</div>
+</div>
+<p>Duração: 2h15</p>
+<span class="confirmado">
+        ✓ Passagem adquirida
+      </span>
+<br/>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Venezia+Santa+Lucia" target="_blank" rel="noopener">📍 Estação de Veneza</a>
+</div>
+</div>
+<div class="nota">
+<strong>Importante:</strong> chegar à estação de Florença
+    até 07h50 e retornar à estação Santa Lucia até 17h35.
+    Todos os horários estão no horário local da Itália.
+  </div>
+</section>
+<section class="bloco" id="dia-2027-01-06"><div class="rotulo">Quarta-feira · 06/01/2027</div>
+<h2>Roteiro integrado do dia</h2><ol class="linha-tempo">
+  <li class="momento" data-inicio="07:50" data-fim="08:20">
+    <div class="momento-hora">7h50</div>
+    <div class="momento-texto">
+      <strong>Chegada à estação de Florença</strong><p>
+        Apresentação na estação Firenze Santa Maria Novella,
+        conferência da plataforma e preparação para o embarque.
+      </p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri%2C+Firenze%2C+Italia&amp;destination=Firenze+Santa+Maria+Novella%2C+Italia&amp;travelmode=walking">🚶 Hotel → estação SMN</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:20" data-fim="10:34">
+    <div class="momento-hora">8h20<small>10h34</small></div>
+    <div class="momento-texto">
+      <strong>🚄 Viagem para Veneza</strong><p>
+        Deslocamento no trem de alta velocidade Frecciarossa.
+        Desembarque na estação Venezia Santa Lucia,
+        já na região histórica da cidade.
+      </p>
+      <p>🚄 Frecciarossa 9404 · 2h14 · passagem adquirida</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:50" data-fim="11:40">
+    <div class="momento-hora">10h50<small>11h40</small></div>
+    <div class="momento-texto">
+      <strong>🚤 Passeio pelo Grande Canal</strong><p>
+        Embarque no vaporetto, preferencialmente na linha 1,
+        em direção à Praça de São Marcos.
+        Durante o percurso, observaremos os palácios,
+        as pontes e a arquitetura veneziana.
+      </p><a class="botao-mapa" href="https://avm.avmspa.it/en" target="_blank" rel="noopener">Horários ACTV</a>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Venezia+Santa+Lucia%2C+Venezia%2C+Italia&amp;destination=Ferrovia+ACTV%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Estação → embarque</a>
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ferrovia+ACTV%2C+Venezia%2C+Italia&amp;destination=San+Marco+Vallaresso+ACTV%2C+Venezia%2C+Italia&amp;travelmode=transit">🚤 Linha 1 · Ferrovia → San Marco</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:40" data-fim="12:20">
+    <div class="momento-hora">11h40<small>12h20</small></div>
+    <div class="momento-texto">
+      <strong>📸 Praça de São Marcos</strong><p>
+        Conhecer a principal praça de Veneza,
+        observar a fachada da Basílica de São Marcos,
+        o Campanário e os edifícios históricos ao redor.
+        Tempo para fotografias e contemplação.
+      </p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=San+Marco+Vallaresso+ACTV%2C+Venezia%2C+Italia&amp;destination=Piazza+San+Marco%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Desembarque → Praça</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:20" data-fim="12:50">
+    <div class="momento-hora">12h20<small>12h50</small></div>
+    <div class="momento-texto">
+      <strong>🏛️ Palácio Ducal e Ponte dos Suspiros</strong><p>
+        Visita externa ao Palácio Ducal e caminhada
+        pela região da orla.
+        Fotografias da famosa Ponte dos Suspiros
+        a partir da Ponte della Paglia.
+      </p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+San+Marco%2C+Venezia%2C+Italia&amp;destination=Ponte+della+Paglia%2C+Venezia%2C+Italia&amp;travelmode=walking&amp;waypoints=Palazzo+Ducale%2C+Venezia%2C+Italia">🚶 Praça → Palácio → Ponte</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:50" data-fim="13:45">
+    <div class="momento-hora">12h50<small>13h45</small></div>
+    <div class="momento-texto">
+      <strong>🍽️ Almoço veneziano</strong><p>
+        Experimentar especialidades locais, priorizando
+        os tradicionais bacari, pequenos estabelecimentos
+        gastronômicos venezianos, ou opções de comida de rua.
+      </p><p>
+        Sugestões: cicchetti, fritto misto, tramezzini
+        e baccalà mantecato.
+      </p>
+      <p>🚶 Escolher bacaro na região de São Marcos, sem endereço fixo.</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:00" data-fim="14:40">
+    <div class="momento-hora">14h<small>14h40</small></div>
+    <div class="momento-texto">
+      <strong>⛪ Basílica de São Marcos</strong><p>
+        Visita interna à basílica, famosa por seus
+        mosaicos dourados, sua arquitetura bizantina
+        e sua importância religiosa e histórica.
+      </p><p>
+        Horário sujeito à confirmação da programação
+        religiosa e turística do feriado da Epifania.
+      </p><a class="botao-mapa" href="https://www.basilicasanmarco.it/" target="_blank" rel="noopener">Site oficial</a>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+San+Marco%2C+Venezia%2C+Italia&amp;destination=Basilica+di+San+Marco%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Região de São Marcos → Basílica</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:50" data-fim="15:20">
+    <div class="momento-hora">14h50<small>15h20</small></div>
+    <div class="momento-texto">
+      <strong>🛶 Passeio de gôndola</strong><p>
+        Passeio pelos pequenos canais de Veneza.
+        A preferência será por um percurso que permita
+        conhecer as áreas mais tradicionais e tranquilas
+        da cidade.
+      </p><p>
+        Sugestão de embarque: região de Santa Maria
+        del Giglio.
+      </p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Basilica+di+San+Marco%2C+Venezia%2C+Italia&amp;destination=Santa+Maria+del+Giglio%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Basílica → embarque da gôndola</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:20" data-fim="15:50">
+    <div class="momento-hora">15h20<small>15h50</small></div>
+    <div class="momento-texto">
+      <strong>🛍️ Mercerie</strong><p>
+        Caminhada pelas tradicionais ruas comerciais
+        que conectam a região de São Marcos à Ponte de Rialto.
+        Tempo para observar lojas, acessórios, moda italiana
+        e produtos artesanais.
+      </p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Santa+Maria+del+Giglio%2C+Venezia%2C+Italia&amp;destination=Mercerie%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Gôndola → Mercerie</a>
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Basilica+di+San+Marco%2C+Venezia%2C+Italia&amp;destination=Mercerie%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Se pular gôndola: Basílica → Mercerie</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:50" data-fim="16:15">
+    <div class="momento-hora">15h50<small>16h15</small></div>
+    <div class="momento-texto">
+      <strong>🌉 Ponte de Rialto</strong><p>
+        Conhecer uma das pontes mais famosas do mundo,
+        apreciar a vista do Grande Canal e fazer fotografias.
+        Explorar as pequenas lojas nas proximidades.
+      </p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mercerie%2C+Venezia%2C+Italia&amp;destination=Ponte+di+Rialto%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Mercerie → Rialto</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:15" data-fim="16:40">
+    <div class="momento-hora">16h15<small>16h40</small></div>
+    <div class="momento-texto">
+      <strong>☕ Lanche e compras em San Polo</strong><p>
+        Explorar as ruas do bairro de San Polo,
+        procurar souvenirs e fazer uma pausa para café,
+        doces típicos ou um lanche rápido.
+      </p><span class="alt">2ª opção — Giro dei bacari em Cannaregio</span><p>Seguir pela Fondamenta della Misericordia e Fondamenta degli Ormesini, provando cicchetti e, para os adultos, um aperitivo. Fazer apenas uma parada rápida se o tempo estiver curto. Não acumular com San Polo.</p><p class="discreto">Os deslocamentos contam dentro da janela de 16h15–16h40. Se o trajeto ou a fila não couberem, manter San Polo ou ir direto à estação. Chegada a Santa Lucia até 17h35 é prioridade.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ponte+di+Rialto%2C+Venezia%2C+Italia&amp;destination=Campo+San+Polo%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Rialto → San Polo</a>
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ponte+di+Rialto%2C+Venezia%2C+Italia&amp;destination=Fondamenta+degli+Ormesini%2C+Venezia%2C+Italia&amp;travelmode=walking&amp;waypoints=Fondamenta+della+Misericordia%2C+Venezia%2C+Italia">🚶 Alternativa: Rialto → Cannaregio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:40" data-fim="17:35">
+    <div class="momento-hora">16h40<small>17h35</small></div>
+    <div class="momento-texto">
+      <strong>🚶 Retorno à estação Santa Lucia</strong><p>
+        Caminhada pelas ruas, pontes e pequenos canais
+        em direção à estação ferroviária.
+        Últimos registros fotográficos de Veneza,
+        já no início da noite.
+      </p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Campo+San+Polo%2C+Venezia%2C+Italia&amp;destination=Venezia+Santa+Lucia%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 San Polo → Santa Lucia</a>
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fondamenta+degli+Ormesini%2C+Venezia%2C+Italia&amp;destination=Venezia+Santa+Lucia%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Se Cannaregio: Ormesini → Santa Lucia</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:05" data-fim="20:20">
+    <div class="momento-hora">18h05<small>20h20</small></div>
+    <div class="momento-texto">
+      <strong>🚄 Retorno para Florença</strong><p>Embarque no Italo para Firenze SMN. Noite livre em Florença: jantar ou vinho e queijos no hotel, se permitido.</p>
+      <p>🚄 Italo 8927 · 2h15 · passagem adquirida</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Firenze+Santa+Maria+Novella%2C+Italia&amp;destination=Hotel+Adler+Cavalieri%2C+Firenze%2C+Italia&amp;travelmode=walking">🚶 SMN → hotel</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota"><strong>Flexibilidade:</strong> se a Regata delle Befane coincidir com a chegada, ajustar a ordem das visitas. San Polo é a primeira opção; Cannaregio é alternativa, não uma parada adicional. Se faltar tempo, cortar o giro ou a gôndola. Prioridade absoluta: Santa Lucia até 17h35, trem 18h05. Tempos de caminhada e horários ACTV devem ser conferidos no dia.</div><details>
+<summary>Mapas complementares</summary><div id="percursos">
+<h2>🗺️ Mapa e percurso</h2>
+<div class="grade">
+<div class="cartao">
+<h3>🚤 Etapa 1 — Grande Canal</h3>
+<p>
+        Estação Santa Lucia → Vaporetto →
+        Grande Canal → Praça de São Marcos.
+      </p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Canal+Grande+Venezia" target="_blank" rel="noopener">Visualizar Grande Canal</a>
+</div>
+<div class="cartao">
+<h3>🚶 Etapa 2 — Centro histórico</h3>
+<p>
+        Praça de São Marcos → Mercerie →
+        Ponte de Rialto → San Polo →
+        Estação Santa Lucia.
+      </p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+San+Marco+Venezia&amp;destination=Venezia+Santa+Lucia&amp;waypoints=Ponte+di+Rialto+Venezia%7CCampo+San+Polo+Venezia&amp;travelmode=walking" target="_blank" rel="noopener">Abrir percurso no Google Maps</a>
+</div>
+</div>
+</div><a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ponte+di+Rialto%2C+Venezia%2C+Italia&amp;destination=Venezia+Santa+Lucia%2C+Venezia%2C+Italia&amp;travelmode=walking&amp;waypoints=Fondamenta+della+Misericordia%2C+Venezia%2C+Italia%7CFondamenta+degli+Ormesini%2C+Venezia%2C+Italia">🚶 Circuito alternativo por Cannaregio</a></details></section>
+<section class="bloco" id="gastronomia">
+<h2>🍝 O que não podemos deixar de experimentar</h2>
+<div class="grade">
+<div class="cartao">
+<div class="emoji">🥖</div>
+<h3>Cicchetti</h3>
+<p>
+        Pequenas porções de pão, queijos,
+        pescados e diferentes coberturas.
+        Uma das experiências mais autênticas
+        da gastronomia veneziana.
+      </p>
+</div>
+<div class="cartao">
+<div class="emoji">🐟</div>
+<h3>Baccalà mantecato</h3>
+<p>
+        Creme tradicional de bacalhau,
+        servido sobre pão ou polenta.
+        Especialidade típica da cidade.
+      </p>
+</div>
+<div class="cartao">
+<div class="emoji">🍤</div>
+<h3>Fritto misto</h3>
+<p>
+        Porções de frutos do mar fritos,
+        muitas vezes servidas em cones de papel.
+        Excelente opção de comida de rua.
+      </p>
+</div>
+<div class="cartao">
+<div class="emoji">🥪</div>
+<h3>Tramezzini</h3>
+<p>
+        Sanduíches de pão macio com recheios
+        variados e generosos.
+        Uma opção rápida durante o passeio.
+      </p>
+</div>
+<div class="cartao">
+<div class="emoji">🍹</div>
+<h3>Aperol Spritz</h3>
+<p>
+        Aperitivo tradicional da região do Vêneto,
+        ideal para acompanhar os cicchetti.
+        Destinado aos adultos do grupo.
+      </p>
+</div>
+<div class="cartao">
+<div class="emoji">🍩</div>
+<h3>Frittelle</h3>
+<p>
+        Bolinhos doces fritos associados
+        ao Carnaval veneziano.
+        Experimentar caso já estejam disponíveis.
+      </p>
+</div>
+</div>
+</section>
+<section class="bloco" id="radar-gastro">
+<h2>Radar gastronômico · opcionais</h2><div class="cartao"><h3>Giro dei bacari em Cannaregio</h3><p>Fondamenta della Misericordia e Fondamenta degli Ormesini. Alternativa às 16h15–16h40; escolher um bacaro aberto, sem reserva ou estabelecimento específico definido.</p><a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ponte+di+Rialto%2C+Venezia%2C+Italia&amp;destination=Fondamenta+degli+Ormesini%2C+Venezia%2C+Italia&amp;travelmode=walking&amp;waypoints=Fondamenta+della+Misericordia%2C+Venezia%2C+Italia">🚶 Rialto → Misericordia → Ormesini</a><a class="botao-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fondamenta+degli+Ormesini%2C+Venezia%2C+Italia&amp;destination=Venezia+Santa+Lucia%2C+Venezia%2C+Italia&amp;travelmode=walking">🚶 Ormesini → estação</a></div></section>
+<section class="bloco" id="supermercado">
+<h2>Supermercados e compras rápidas</h2><p>Sem hospedagem em Veneza. Priorizar água e lanches em Florença ou na estação; não desviar do roteiro para compras de supermercado.</p><a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=supermercato+vicino+Venezia+Santa+Lucia" target="_blank" rel="noopener">Consultar opções perto da estação</a></section>
+<section class="bloco" id="compras">
+<h2>🛍️ Compras e souvenirs</h2>
+<div class="grade">
+<div class="cartao">
+<h3>💎 Vidro de Murano</h3>
+<p>
+        Brincos, colares, pulseiras e pequenos objetos
+        decorativos produzidos em vidro artesanal.
+      </p>
+<p>
+        Verificar a procedência e a autenticidade
+        antes de comprar.
+      </p>
+</div>
+<div class="cartao">
+<h3>🎭 Máscaras venezianas</h3>
+<p>
+        Um dos souvenirs mais tradicionais de Veneza,
+        associado às celebrações do Carnaval.
+      </p>
+</div>
+<div class="cartao">
+<h3>👗 Mercerie</h3>
+<p>
+        Região comercial com lojas de roupas,
+        calçados, acessórios e moda italiana.
+      </p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Mercerie+Venezia" target="_blank" rel="noopener">📍 Localização</a>
+</div>
+<div class="cartao">
+<h3>🎁 Comércio de Rialto</h3>
+<p>
+        Ímãs, cartões-postais, lembranças,
+        produtos artesanais e presentes típicos.
+      </p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Rialto+Venezia" target="_blank" rel="noopener">📍 Localização</a>
+</div>
+</div>
+<div class="nota">
+    Nossa prioridade em Veneza será a aquisição
+    de produtos típicos e artesanais.
+    As compras em grandes redes comerciais
+    ficarão preferencialmente para outras cidades.
+  </div>
+</section>
+<section class="bloco" id="epifania">
+<h2>🧹 Epifania e Regata delle Befane</h2>
+<div class="nota">
+<strong>06 de janeiro — Feriado nacional italiano</strong>
+<p>
+      Na tradição italiana, a Befana é uma personagem
+      que visita as crianças na noite que antecede
+      a celebração da Epifania.
+    </p>
+<p>
+      Em Veneza, uma das manifestações mais conhecidas
+      é a Regata delle Befane, realizada tradicionalmente
+      no Grande Canal, com participantes fantasiados.
+    </p>
+</div>
+<div class="grade">
+<div class="cartao">
+<h3>🚣 Regata delle Befane</h3>
+<p>
+        Acompanhar a confirmação da realização,
+        do horário e do percurso da regata de 2027.
+      </p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Ponte+di+Rialto+Venezia" target="_blank" rel="noopener">📍 Região de Rialto</a>
+</div>
+<div class="cartao">
+<h3>⛪ Celebrações religiosas</h3>
+<p>
+        Verificar a programação da Basílica
+        de São Marcos e as possíveis alterações
+        nos horários de visitação.
+      </p>
+</div>
+<div class="cartao">
+<h3>🚤 Transporte público</h3>
+<p>
+        Confirmar os horários do vaporetto
+        e possíveis mudanças de itinerário
+        durante as festividades.
+      </p>
+</div>
+</div>
+<div class="nota">
+<strong>🔔 Consulta da programação oficial</strong>
+<p>
+      A programação oficial da Epifania deve ser consultada para que possamos ajustar
+      nosso roteiro antes da viagem.
+    </p>
+<a class="botao-mapa" href="https://www.comune.venezia.it/" target="_blank" rel="noopener">Prefeitura de Veneza</a>
+<a class="botao-mapa" href="https://www.veneziaunica.it/" target="_blank" rel="noopener">Venezia Unica</a>
+</div>
+</section>
+<section class="bloco" id="orientacoes">
+<h2>💡 Orientações importantes</h2>
+<div class="grade">
+<div class="cartao">
+<h3>🧥 Clima de inverno</h3>
+<p>
+        Janeiro costuma ser frio e úmido em Veneza.
+        Utilizar roupas em camadas, casaco,
+        luvas, cachecol e calçados confortáveis.
+      </p>
+</div>
+<div class="cartao">
+<h3>🌊 Acqua alta</h3>
+<p>
+        Verificar a possibilidade de elevação
+        temporária do nível da água,
+        especialmente na Praça de São Marcos.
+      </p>
+<a class="botao-mapa" href="https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree" target="_blank" rel="noopener">Previsão oficial de marés</a>
+</div>
+<div class="cartao">
+<h3>🚶 Caminhadas</h3>
+<p>
+        Veneza possui muitas pontes, escadas
+        e ruas estreitas. Evitar carregar
+        bolsas pesadas durante o passeio.
+      </p>
+</div>
+<div class="cartao">
+<h3>🌅 Anoitecer</h3>
+<p>
+        No início de janeiro, o sol se põe cedo.
+        Aproveitaremos o retorno à estação
+        para observar a cidade iluminada.
+      </p>
+</div>
+<div class="cartao">
+<h3>📱 Internet e localização</h3>
+<p>
+        Manter o Google Maps disponível,
+        carregar os celulares e levar
+        uma bateria externa.
+      </p>
+</div>
+<div class="cartao">
+<h3>⏰ Horário de retorno</h3>
+<p>
+        Prioridade absoluta: chegar à estação
+        Santa Lucia até 17h35 para o embarque
+        no trem das 18h05.
+      </p>
+</div>
+</div>
+</section>
+<section class="bloco checklist" id="pendencias">
+<h2>Checklist geral</h2>
+<details open>
+<summary>Preparativos e reservas</summary>
+<label><input type="checkbox" checked><span>Passagem Florença → Veneza adquirida</span></label>
+<label><input type="checkbox" checked><span>Passagem Veneza → Florença adquirida</span></label>
+<label><input type="checkbox"><span>Confirmar programação da Epifania</span></label>
+<label><input type="checkbox"><span>Verificar horário da Regata delle Befane</span></label>
+<label><input type="checkbox"><span>Confirmar visitação da Basílica de São Marcos</span></label>
+<label><input type="checkbox"><span>Verificar necessidade de reserva da basílica</span></label>
+<label><input type="checkbox"><span>Confirmar funcionamento da linha 1 do vaporetto</span></label>
+<label><input type="checkbox"><span>Definir estabelecimentos para almoço e lanches</span></label>
+<label><input type="checkbox"><span>Verificar previsão meteorológica</span></label>
+<label><input type="checkbox"><span>Consultar previsão de acqua alta</span></label>
+<label><input type="checkbox"><span>Confirmar funcionamento do comércio no feriado</span></label>
+<label><input type="checkbox"><span>Conferir tempo de caminhada de Rialto a Cannaregio e até a estação</span></label>
+<label><input type="checkbox"><span>Salvar bilhetes offline</span></label></details><details>
+<summary>Sabores</summary>
+<label><input type="checkbox"><span>Cicchetti</span></label>
+<label><input type="checkbox"><span>Baccalà mantecato</span></label>
+<label><input type="checkbox"><span>Fritto misto</span></label>
+<label><input type="checkbox"><span>Tramezzini</span></label>
+<label><input type="checkbox"><span>Aperol Spritz (adultos)</span></label>
+<label><input type="checkbox"><span>Frittelle, se disponível</span></label>
+<label><input type="checkbox"><span>Giro dei bacari (opcional)</span></label></details><details>
+<summary>Compras</summary>
+<label><input type="checkbox"><span>Vidro de Murano autêntico</span></label>
+<label><input type="checkbox"><span>Máscaras venezianas</span></label>
+<label><input type="checkbox"><span>Mercerie</span></label>
+<label><input type="checkbox"><span>Souvenirs de Rialto</span></label></details><details>
+<summary>Programação do dia</summary>
+<label><input type="checkbox"><span>Embarcar no trem da ida</span></label>
+<label><input type="checkbox"><span>Navegar pelo Grande Canal</span></label>
+<label><input type="checkbox"><span>Conhecer São Marcos</span></label>
+<label><input type="checkbox"><span>Visitar Rialto</span></label>
+<label><input type="checkbox"><span>Escolher San Polo ou Cannaregio</span></label>
+<label><input type="checkbox"><span>Chegar a Santa Lucia até 17h35</span></label>
+<label><input type="checkbox"><span>Embarcar no trem das 18h05</span></label></details><p class="discreto" id="storage">Marcações locais neste navegador, sem sincronização.</p><p data-contador></p><progress></progress></section>
+
+
+  <!-- ===================== PRÓXIMO DESTINO ===================== -->
+  <section class="bloco">
+    <h2>Retorno a Florença · próximo destino: Paris</h2>
+    <a class="botao-mapa" href="florenca.html">← Voltar a Florença</a>
+    <a class="botao-mapa" href="paris.html">Abrir roteiro de Paris →</a>
+    <a class="botao" href="../index.html">Voltar ao início</a>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <strong>EuroTrip27 — Veneza</strong><br>
+  Roteiro flexível, ajustado conforme reservas, clima e disposição do grupo.
+  Os links abrem o Google Maps em uma nova aba.
+</footer>
+
+<!-- Botão flutuante: só aparece nos dias em que estamos em Veneza. -->
+<a class="botao-hoje" href="#" hidden>📍 Hoje</a>
+
+<script src="../js/comum.js?v=1" defer></script>
+<script src="../js/cidade.js?v=1" defer></script>
+</body>
+</html>

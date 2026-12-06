@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOINDEX: pede aos buscadores que não mostrem esta página. -->
+  <meta name="robots" content="noindex">
+  <title>Florença | EuroTrip27</title>
+
+  <!-- Esta página está DENTRO da pasta "roteiros": os caminhos
+       começam com "../" (= "volte uma pasta"). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="../css/estilo.css?v=1">
+</head>
+<!-- class="cidade-florenca": cores da cidade. data-cidade: avisa o cidade.js. -->
+<body class="cidade-florenca" data-cidade="Florença">
+
+<header class="cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="../index.html">✈ EuroTrip27 <small>Nosso guia de viagem · Dez 2026 / Jan 2027</small></a>
+    <span class="selo">5 viajantes</span>
+  </div>
+</header>
+
+<nav class="menu-cidades" aria-label="Cidades">
+  <div class="conteudo">
+    <a class="tom-inicio" href="../index.html">Início</a>
+    <a class="tom-roma" href="roma.html">Roma</a>
+    <a class="tom-assis" href="assis.html">Assis</a>
+    <a class="tom-florenca" href="florenca.html" aria-current="page">Florença</a>
+    <a class="tom-veneza" href="veneza.html">Veneza</a>
+    <a class="tom-paris" href="paris.html">Paris</a>
+    <a class="tom-lisboa" href="lisboa.html">Lisboa</a>
+    <a class="tom-diario" href="../diario.html">📔 Diário</a>
+  </div>
+</nav>
+
+<main class="conteudo">
+
+  <!-- ===================== CAPA ===================== -->
+  <section class="capa capa-foto" style="--foto:url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Florence_Duomo_from_Michelangelo_hill.jpg/1280px-Florence_Duomo_from_Michelangelo_hill.jpg')">
+    <span class="sobretitulo">Itália · 03 a 07/01/2027</span>
+    <h1>Florença</h1>
+    <p>Arte, sabores e descobertas na Toscana.</p>
+    <div class="etiquetas">
+      <span class="etiqueta">4 noites</span>
+      <span class="etiqueta">🏨 Hotel Adler Cavalieri</span>
+      <span class="etiqueta">🚄 Bate-volta a Veneza</span>
+    </div>
+    <div class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg" target="_blank" rel="noopener">Duomo visto do Piazzale Michelangelo</a>, Petar Milošević, Wikimedia Commons, CC BY-SA 4.0</div>
+  </section>
+
+  <!-- ===================== ATALHOS ===================== -->
+  <nav class="atalhos" aria-label="Dias em Florença">
+    <a href="#dia-2027-01-03">Dom 03/01</a>
+    <a href="#dia-2027-01-04">Seg 04/01</a>
+    <a href="#dia-2027-01-05">Ter 05/01</a>
+    <a href="#dia-2027-01-06">Qua 06/01</a>
+    <a href="#dia-2027-01-07">Qui 07/01</a>
+    <a href="#radar">📡 Radar</a>
+    <a href="#pendencias">✅ Checklist</a>
+  </nav>
+
+  <!-- ===================== RADAR =====================
+     data-busca: assunto que o Apps Script vai procurar nas notícias. -->
+  <section class="bloco" id="radar">
+    <div class="radar-topo">
+      <div>
+        <div class="rotulo">Informação útil · 03/01 a 07/01</div>
+        <h2>Radar Florença</h2>
+      </div>
+      <div class="radar-controles">
+        <button class="botao" data-radar="-1" aria-label="Anterior">‹</button>
+        <button class="botao" data-radar="1" aria-label="Próximo">›</button>
+      </div>
+    </div>
+    <div class="radar-faixa" tabindex="0" aria-label="Alertas de Florença">
+      <article class="radar-cartao" id="radar-tempo">
+        <div class="rotulo">☁ Clima</div>
+        <h3>Tempo durante a estadia</h3>
+        <p class="radar-texto" style="white-space:pre-line">Consultando…</p>
+        <small class="radar-estado"></small>
+        <div class="radar-links"><a href="https://www.meteo.it/" target="_blank" rel="noopener">Fonte</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Firenze musei">
+        <div class="rotulo">🏛 Museus</div>
+        <h3>Horários e visitação</h3>
+        <p class="radar-texto">Conferir Duomo e Palazzo Vecchio.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://musefirenze.it/" target="_blank" rel="noopener">Fonte</a><a href="https://news.google.com/search?q=intitle%3AFirenze+musei&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar agora</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Firenze sciopero">
+        <div class="rotulo">🚋 Mobilidade</div>
+        <h3>Trens e transporte</h3>
+        <p class="radar-texto">Conferir trens e tram para o aeroporto.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.trenitalia.com/" target="_blank" rel="noopener">Fonte</a><a href="https://news.google.com/search?q=intitle%3AFirenze+sciopero&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar agora</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Firenze saldi">
+        <div class="rotulo">🛍 Compras</div>
+        <h3>Liquidações e comércio</h3>
+        <p class="radar-texto">Conferir saldi e horários de lojas.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.feelflorence.it/" target="_blank" rel="noopener">Fonte</a><a href="https://news.google.com/search?q=intitle%3AFirenze+saldi&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar agora</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Firenze Natale OR Epifania">
+        <div class="rotulo">🎭 Epifania</div>
+        <h3>Eventos e feriado</h3>
+        <p class="radar-texto">Conferir atividades em 06/01.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.feelflorence.it/" target="_blank" rel="noopener">Fonte</a><a href="https://news.google.com/search?q=intitle%3AFirenze+Natale+OR+Epifania&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar agora</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Firenze eventi">
+        <div class="rotulo">📰 Notícias</div>
+        <h3>Acontece em Florença</h3>
+        <p class="radar-texto">Notícias úteis para visitantes.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.comune.fi.it/" target="_blank" rel="noopener">Fonte</a><a href="https://news.google.com/search?q=intitle%3AFirenze+eventi&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar agora</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== A PARTIR DAQUI: conteúdo convertido da versão antiga ===== -->
+
+<section class="bloco" id="panorama">
+<h2>Visão geral da estadia</h2><div class="tabela-rolagem"><table><thead><tr><th>Data</th><th>Manhã</th><th>Tarde</th><th>Noite</th></tr></thead><tbody><tr><td><a href="#dia-2027-01-03">03/01</a></td><td>Trem de Assis</td><td>Chegada 15h48, centro histórico</td><td>Zà Zà</td></tr><tr><td><a href="#dia-2027-01-04">04/01</a></td><td>Duomo e mercados</td><td>Santa Croce, Palazzo Vecchio</td><td>Pizza na rua; Brunello no hotel</td></tr><tr><td><a href="#dia-2027-01-05">05/01</a></td><td>Compras</td><td>Vivoli, Babae e Oltrarno</td><td>Bistecca</td></tr><tr><td><a href="#dia-2027-01-06">06/01</a></td><td>Trem para Veneza</td><td>Bate-volta</td><td>Retorno 20h20; noite livre</td></tr><tr><td><a href="#dia-2027-01-07">07/01</a></td><td>Check-out e aeroporto</td><td>Voo para Paris</td><td>Paris</td></tr></tbody></table></div></section>
+<section class="bloco" id="hotel">
+<h2>Hospedagem e passagens</h2><div class="grade"><div class="cartao"><strong>🏨 Hotel Adler Cavalieri</strong>Via della Scala, 40 · 03–07/01<br/><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Firenze+Santa+Maria+Novella+Italia&amp;destination=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → hotel</a></div><div class="cartao"><strong>🚆 Assis → Florença</strong>Comprado · chegada 03/01 às 15h48 · conferir horário de partida no bilhete</div><div class="cartao"><strong>🚄 Veneza · 06/01</strong>Frecciarossa 9404: 08h20–10h34<br/>Italo 8927: 18h05–20h20<br/>Passagens compradas</div><div class="cartao"><strong>✈ 07/01 · Paris</strong>AF1367 · FLR 12h15 → CDG 14h05 · Terminal 2F (chegada). Conferir bilhete.</div></div><div class="nota">Centro histórico predominantemente a pé. Para Piazzale Michelangelo e aeroporto, considerar transporte para evitar subidas e facilitar o deslocamento com bagagens. Horários sugeridos não são reservas.</div></section>
+<section class="bloco" id="dia-2027-01-03">
+<h2>Domingo, 03/01 · Chegada e primeira noite</h2><ol class="linha-tempo">
+  <li class="momento" data-inicio="15:48" data-fim="16:15">
+    <div class="momento-hora">15h48</div>
+    <div class="momento-texto">
+      <strong>Chegada à Firenze Santa Maria Novella</strong><p>Trem vindo de Assis, já comprado.</p>
+      <p>🚆 Trem de Assis · comprado</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:15" data-fim="17:30">
+    <div class="momento-hora">16h15</div>
+    <div class="momento-texto">
+      <strong>Hotel Adler Cavalieri</strong><p>Deixar as malas e realizar o check-in.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Firenze+Santa+Maria+Novella+Italia&amp;destination=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → Hotel Adler Cavalieri</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:30" data-fim="18:15">
+    <div class="momento-hora">17h30</div>
+    <div class="momento-texto">
+      <strong>Duomo iluminado</strong><p>Passeio externo e fotografias.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze&amp;destination=Piazza+del+Duomo+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel Adler Cavalieri → Duomo iluminado</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:15" data-fim="19:00">
+    <div class="momento-hora">18h15</div>
+    <div class="momento-texto">
+      <strong>Piazza della Signoria</strong><p>Palazzo Vecchio e réplica do Davi.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+del+Duomo+Firenze+Italia&amp;destination=Piazza+della+Signoria+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Duomo iluminado → Piazza della Signoria</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:00" data-fim="20:00">
+    <div class="momento-hora">19h</div>
+    <div class="momento-texto">
+      <strong>Ponte Vecchio à noite</strong><p>Vista do Rio Arno.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+della+Signoria+Firenze&amp;destination=Ponte+Vecchio+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Piazza della Signoria → Ponte Vecchio à noite</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:00" data-fim="24:00">
+    <div class="momento-hora">20h</div>
+    <div class="momento-texto">
+      <strong>Jantar na Trattoria Zà Zà</strong><p>Gastronomia toscana. Reservar mesa para cinco.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ponte+Vecchio+Firenze&amp;destination=Trattoria+Za+Za+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Ponte Vecchio à noite → Jantar na Trattoria Zà Zà</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Opcional</div>
+    <div class="momento-texto">
+      <strong>Supermercado próximo ao hotel</strong><p>Comprar água, bebidas e lanches para o quarto,
+caso o estabelecimento ainda esteja aberto.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Trattoria+Za+Za+Firenze&amp;destination=Conad+City+Largo+Fratelli+Alinari+6+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Jantar na Trattoria Zà Zà → Supermercado próximo ao hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Conad+City+Largo+Fratelli+Alinari+6+Firenze&amp;destination=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Conad → hotel</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Após jantar</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Trattoria+Za+Za+Firenze&amp;destination=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Restaurante → hotel</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota">Supermercado opcional conforme horário de funcionamento e cansaço; retorno direto ao hotel se necessário.</div></section>
+<section class="bloco" id="dia-2027-01-04">
+<h2>Segunda, 04/01 · História, compras e sabores</h2><ol class="linha-tempo">
+  <li class="momento" data-inicio="09:30" data-fim="11:00">
+    <div class="momento-hora">9h30</div>
+    <div class="momento-texto">
+      <strong>Catedral de Florença</strong><p>Duomo e atrações do complexo, conforme horários.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Cattedrale+di+Santa+Maria+del+Fiore+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Catedral de Florença</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:00" data-fim="11:45">
+    <div class="momento-hora">11h</div>
+    <div class="momento-texto">
+      <strong>Mercado de San Lorenzo</strong><p>Comparar bolsas, carteiras e cintos de couro.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Cattedrale+di+Santa+Maria+del+Fiore+Firenze&amp;destination=Mercato+di+San+Lorenzo+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Catedral de Florença → Mercado de San Lorenzo</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:45" data-fim="13:00">
+    <div class="momento-hora">11h45</div>
+    <div class="momento-texto">
+      <strong>Mercado Central</strong><p>Azeites trufados, temperos e produtos italianos.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mercato+di+San+Lorenzo+Firenze&amp;destination=Mercato+Centrale+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Mercado de San Lorenzo → Mercado Central</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:00" data-fim="14:15">
+    <div class="momento-hora">13h</div>
+    <div class="momento-texto">
+      <strong>Almoço no Pino's Sandwiches</strong><p>Sanduíche schiacciata tradicional.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mercato+Centrale+Firenze&amp;destination=Pinos+Sandwiches+Via+Giuseppe+Verdi+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Mercado Central → Almoço no Pino's Sandwiches</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:15" data-fim="15:30">
+    <div class="momento-hora">14h15</div>
+    <div class="momento-texto">
+      <strong>Santa Croce e Scuola del Cuoio</strong><p>História, arquitetura e couro artesanal.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pinos+Sandwiches+Via+Giuseppe+Verdi+Firenze&amp;destination=Scuola+del+Cuoio+Firenze&amp;travelmode=walking&amp;waypoints=Basilica+Santa+Croce+Firenze" target="_blank" rel="noopener">🚶 Almoço no Pino's Sandwiches → Santa Croce e Scuola del Cuoio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:30" data-fim="17:15">
+    <div class="momento-hora">15h30</div>
+    <div class="momento-texto">
+      <strong>Palazzo Vecchio — visita interna</strong><p>Salone dei Cinquecento, história florentina
+e família Médici.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Scuola+del+Cuoio+Firenze&amp;destination=Palazzo+Vecchio+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Santa Croce e Scuola del Cuoio → Palazzo Vecchio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:15" data-fim="18:00">
+    <div class="momento-hora">17h15</div>
+    <div class="momento-texto">
+      <strong>Comprar Brunello e acompanhamentos</strong><p>Vinho para o casal, queijo curado, pão,
+crackers ou azeitonas.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Palazzo+Vecchio+Firenze&amp;destination=Enoteca+Zanobini+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Palazzo Vecchio → Comprar Brunello e acompanhamentos</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:00" data-fim="19:30">
+    <div class="momento-hora">18h</div>
+    <div class="momento-texto">
+      <strong>Pizza al taglio — comida de rua</strong><p>Parada no Lucia Pizza Rustica para pegar fatias
+e comer durante o passeio. Não levar ao hotel.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Enoteca+Zanobini+Firenze&amp;destination=Lucia+Pizza+Rustica+Via+Faenza+5r+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Comprar Brunello e acompanhamentos → Pizza al taglio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:30" data-fim="24:00">
+    <div class="momento-hora">19h30</div>
+    <div class="momento-texto">
+      <strong>Brunello no hotel — casal</strong><p>Vinho e acompanhamentos, condicionado à autorização
+do hotel para consumo de produtos próprios.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Lucia+Pizza+Rustica+Via+Faenza+5r+Firenze&amp;destination=Hotel+Adler+Cavalieri+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pizza al taglio → Brunello no hotel</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota"><strong>Opcional: Piazzale Michelangelo.</strong> Conforme tempo e disposição; preferir ônibus ou táxi para evitar a subida. <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Piazzale+Michelangelo+Firenze&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Hotel → mirante</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazzale+Michelangelo+Firenze&amp;destination=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Mirante → hotel</a> Não comprometer Palazzo Vecchio nem o descanso.</div></section>
+<section class="bloco" id="dia-2027-01-05">
+<h2>Terça, 05/01 · Compras e gastronomia</h2><ol class="linha-tempo">
+  <li class="momento" data-inicio="09:30" data-fim="11:00">
+    <div class="momento-hora">9h30</div>
+    <div class="momento-texto">
+      <strong>Via dei Calzaiuoli e Via Roma</strong><p>Roupas, acessórios, calçados e lojas.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Via+Roma+Firenze&amp;travelmode=walking&amp;waypoints=Via+dei+Calzaiuoli+Firenze" target="_blank" rel="noopener">🚶 Hotel → Via dei Calzaiuoli e Via Roma</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:00" data-fim="12:30">
+    <div class="momento-hora">11h</div>
+    <div class="momento-texto">
+      <strong>Via de' Tornabuoni</strong><p>Vitrines e marcas italianas.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+Roma+Firenze&amp;destination=Via+de+Tornabuoni+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Via dei Calzaiuoli e Via Roma → Via de' Tornabuoni</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:30" data-fim="14:00">
+    <div class="momento-hora">12h30</div>
+    <div class="momento-texto">
+      <strong>Almoço no All'Antico Vinaio</strong><p>Comida de rua e sanduíches florentinos.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+de+Tornabuoni+Firenze&amp;destination=All+Antico+Vinaio+Via+dei+Neri+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Via de' Tornabuoni → Almoço no All'Antico Vinaio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:00" data-fim="15:00">
+    <div class="momento-hora">14h</div>
+    <div class="momento-texto">
+      <strong>Affogato na Vivoli</strong><p>Gelato de creme com espresso quente.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=All+Antico+Vinaio+Via+dei+Neri+Firenze&amp;destination=Vivoli+Gelateria+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Almoço no All'Antico Vinaio → Affogato na Vivoli</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:00" data-fim="16:00">
+    <div class="momento-hora">15h</div>
+    <div class="momento-texto">
+      <strong>Mercato del Porcellino e Ponte Vecchio</strong><p>Compras, lembranças e fotografias.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Vivoli+Gelateria+Firenze&amp;destination=Ponte+Vecchio+Firenze&amp;travelmode=walking&amp;waypoints=Mercato+del+Porcellino+Firenze" target="_blank" rel="noopener">🚶 Affogato na Vivoli → Mercato del Porcellino e Ponte Vecchio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:00" data-fim="17:00">
+    <div class="momento-hora">16h</div>
+    <div class="momento-texto">
+      <strong>Janelinha do vinho no Babae</strong><p>Buchetta del vino tradicional.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ponte+Vecchio+Firenze&amp;destination=Babae+Via+Santo+Spirito+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Mercato del Porcellino e Ponte Vecchio → Janelinha do vinho no Babae</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:00" data-fim="19:30">
+    <div class="momento-hora">17h</div>
+    <div class="momento-texto">
+      <strong>Oltrarno e Santo Spirito</strong><p>Passeio, pequenas lojas e artesanato.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Babae+Via+Santo+Spirito+Firenze&amp;destination=Piazza+Santo+Spirito+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Janelinha do vinho no Babae → Oltrarno e Santo Spirito</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:30" data-fim="24:00">
+    <div class="momento-hora">19h30</div>
+    <div class="momento-texto">
+      <strong>Jantar na Braceria All’11 — primeira opção</strong><p>Experimentar bistecca alla fiorentina
+ou massas tradicionais. Conferir disponibilidade e reserva.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Santo+Spirito+Firenze&amp;destination=Braceria+All%2711+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Oltrarno e Santo Spirito → Braceria All’11</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Braceria+All%2711+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → restaurante (se descansar antes)</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Após jantar</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Braceria+All%2711+Firenze+Italia&amp;destination=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Restaurante → hotel</a>
+      </div>
+    </div>
+  </li>
+</ol></section>
+<section class="bloco" id="dia-2027-01-06">
+<h2>Quarta · 06/01 — Bate-volta a Veneza</h2><ol class="linha-tempo">
+  <li class="momento" data-inicio="07:50" data-fim="08:20">
+    <div class="momento-hora">7h50</div>
+    <div class="momento-texto">
+      <strong>Chegada à estação SMN</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Firenze+Santa+Maria+Novella+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → estação</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:20" data-fim="10:34">
+    <div class="momento-hora">8h20<small>10h34</small></div>
+    <div class="momento-texto">
+      <strong>Frecciarossa 9404 · comprado</strong>
+      <p>🚄 Florença → Veneza</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:34" data-fim="17:35">
+    <div class="momento-hora">10h34<small>17h35</small></div>
+    <div class="momento-texto">
+      <strong>Roteiro completo de Veneza · San Polo ou giro dei bacari em Cannaregio</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="veneza.html" target="_blank" rel="noopener">Abrir roteiro de Veneza</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:05" data-fim="20:20">
+    <div class="momento-hora">18h05<small>20h20</small></div>
+    <div class="momento-texto">
+      <strong>Italo 8927 · comprado</strong>
+      <p>🚄 Veneza → Florença</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:20" data-fim="24:00">
+    <div class="momento-hora">Após 20h20</div>
+    <div class="momento-texto">
+      <strong>Noite livre: jantar ou vinho e acompanhamentos no hotel, se permitido</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Firenze+Santa+Maria+Novella+Italia&amp;destination=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → hotel</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota">Priorizar chegada à estação Santa Lucia até 17h35. Consultar a página de Veneza para os deslocamentos locais.</div></section>
+<section class="bloco" id="dia-2027-01-07">
+<h2>Quinta · 07/01 — Viagem a Paris</h2><ol class="linha-tempo">
+  <li class="momento">
+    <div class="momento-hora">Manhã</div>
+    <div class="momento-texto">
+      <strong>Café, malas e check-out; tempo livre conforme disposição</strong>
+      <p>No hotel / arredores</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:45" data-fim="09:15">
+    <div class="momento-hora">8h45<small>9h15</small></div>
+    <div class="momento-texto">
+      <strong>Saída sugerida para aeroporto</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Aeroporto+Amerigo+Vespucci+Firenze+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Hotel → aeroporto</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Fermata+Alamanni+Stazione+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → tram T2</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fermata+Alamanni+Stazione+Firenze&amp;destination=Aeroporto+Amerigo+Vespucci+Firenze+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚋 Tram → aeroporto</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:45" data-fim="12:15">
+    <div class="momento-hora">9h45</div>
+    <div class="momento-texto">
+      <strong>Chegada sugerida ao aeroporto; check-in e segurança</strong>
+      <p>No aeroporto</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:15" data-fim="14:05">
+    <div class="momento-hora">12h15<small>14h05</small></div>
+    <div class="momento-texto">
+      <strong>AF1367 · Florença → Paris CDG, terminal 2F na chegada</strong>
+      <p>✈ Voo</p>
+    </div>
+  </li>
+</ol><div class="nota">Horários de saída e chegada ao aeroporto sugeridos, não confirmados. Conferir bilhete, condições de transporte e bagagens.</div></section>
+<section class="bloco" id="gastronomia">
+<h2>Experiências gastronômicas</h2>
+<div class="grade">
+<div class="cartao">
+<b>03/01 · Trattoria Zà Zà</b>
+<p>Jantar típico toscano na primeira noite.</p>
+</div>
+<div class="cartao">
+<b>04/01 · Pino's Sandwiches</b>
+<p>Schiacciata recheada no almoço.</p>
+</div>
+<div class="cartao">
+<b>04/01 · Lucia Pizza Rustica</b>
+<p>Pizza em fatias para comer na rua.</p>
+</div>
+<div class="cartao">
+<b>04/01 · Brunello</b>
+<p>Vinho e acompanhamentos para o casal no hotel.</p>
+</div>
+<div class="cartao">
+<b>05/01 · All'Antico Vinaio</b>
+<p>Comida de rua no centro histórico.</p>
+</div>
+<div class="cartao">
+<b>05/01 · Vivoli e Babae</b>
+<p>Affogato e janelinha do vinho.</p>
+</div>
+</div>
+<div class="nota"><strong>05/01 · Braceria All’11:</strong> bistecca alla fiorentina; primeira opção de jantar. <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Braceria+All%2711+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Braceria</a></div></section>
+<section class="bloco" id="supermercado">
+<h2>Supermercados próximos ao hotel</h2>
+<p>
+Nosso hotel é o <b>Adler Cavalieri</b>,
+na Via della Scala, 40.
+As opções abaixo são úteis para comprar água,
+bebidas, frutas, lanches e produtos italianos.
+</p>
+<div class="bloco">
+<div class="cartao">
+<h3>1. Conad City — Santa Maria Novella</h3>
+<p><b>Endereço:</b> Largo Fratelli Alinari, 6/7</p>
+<p>
+<b>Minha primeira opção.</b>
+Supermercado próximo à estação de trem,
+prático para compras após a chegada,
+antes dos passeios ou para abastecer o quarto.
+</p>
+<p>
+Comprar: água mineral, sucos, biscoitos,
+frutas, queijos, vinhos e lanches.
+</p>
+<div><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Conad+City+Largo+Fratelli+Alinari+6+7+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → local</a></div>
+</div>
+<div class="cartao">
+<h3>2. Conad City — Via del Melarancio</h3>
+<p><b>Endereço:</b> Via del Melarancio, 7/9R</p>
+<p>
+Supermercado compacto no centro,
+interessante para comparar preços e encontrar
+produtos alimentícios italianos.
+</p>
+<p>
+Comprar: queijos, snacks, massas, molhos,
+vinhos e produtos de mercearia.
+</p>
+<div><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Conad+City+Via+del+Melarancio+7+Firenze+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → local</a></div>
+</div>
+<div class="cartao">
+<h3>3. Market Express Sapori e Valori</h3>
+<p><b>Endereço:</b> Via Faenza, 48R</p>
+<p>
+Alternativa para compras rápidas
+na região de San Lorenzo e Mercado Central.
+</p>
+<p>
+Comprar: água, refrigerantes, biscoitos,
+lanches prontos e pequenos produtos de mercearia.
+</p>
+<div><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Market+Express+Sapori+e+Valori+Via+Faenza+48r+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → local</a></div>
+</div>
+<div class="cartao">
+<h3>4. Sapori &amp; Dintorni Conad</h3>
+<p><b>Endereço:</b> Borgo San Lorenzo, 15/17</p>
+<p>
+Boa opção para procurar produtos italianos,
+temperos, azeites e lembranças gastronômicas
+durante o passeio pelo centro.
+</p>
+<div><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Sapori+e+Dintorni+Conad+Borgo+San+Lorenzo+15+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → local</a></div>
+</div>
+</div>
+<p class="nota">
+<b>Dica:</b> podemos passar no Conad City no dia 03/01,
+após o jantar, caso esteja aberto.
+Os supermercados menores do centro costumam
+ter preços diferentes entre si. Vale comparar.
+Verifique os horários no Google Maps antes de sair.
+</p>
+</section>
+<section class="bloco" id="compras">
+<h2>Compras e lembranças</h2>
+<div class="grade">
+<div class="cartao">
+<h3>🫒 Azeites trufados</h3>
+<p>
+Azeite com trufa branca ou negra.
+Comparar ingredientes e embalagens.
+</p>
+<div><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Mercato+Centrale+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → local</a></div>
+</div>
+<div class="cartao">
+<h3>🌶️ Temperos</h3>
+<p>
+Peperoncino, ervas toscanas, funghi porcini,
+orégano, sal trufado e balsâmico.
+</p>
+<div><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Mercato+Centrale+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → local</a></div>
+</div>
+<div class="cartao">
+<h3>👜 Couro italiano</h3>
+<p>
+Carteiras, bolsas e cintos.
+Verificar material, acabamento e procedência.
+</p>
+<div><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Mercato+di+San+Lorenzo+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → local</a></div>
+</div>
+<div class="cartao">
+<h3>🍷 Brunello</h3>
+<p>
+Procurar Banfi, Col d'Orcia ou
+Antinori Pian delle Vigne.
+</p>
+<div><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Adler+Cavalieri+Via+della+Scala+40+Firenze+Italia&amp;destination=Enoteca+Zanobini+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → local</a></div>
+</div>
+</div>
+<p class="nota">
+O azeite de uso cotidiano fica para Lisboa.
+Embutidos não entram na lista de compras para o Brasil.
+Frascos líquidos acima de 100 ml devem ser transportados
+na bagagem despachada, conforme as regras do voo.
+</p>
+</section>
+<section class="bloco" id="radar-gastro">
+<h2>Radar gastronômico · opcionais</h2><p>Experiências já previstas que podem ser ajustadas conforme a disposição: affogato na Vivoli, janela do vinho no Babae, Brunello com acompanhamentos e bistecca. Sem novas reservas fixas.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ponte+Vecchio+Firenze&amp;destination=Babae+Via+Santo+Spirito+Firenze&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Ponte Vecchio → Babae</a></section>
+<section class="bloco checklist" id="pendencias">
+<h2>Checklist geral</h2><details>
+<summary>Preparativos e reservas</summary>
+<label><input type="checkbox"><span>Reservar Trattoria Zà Zà</span></label>
+<label><input type="checkbox"><span>Providenciar ingresso Palazzo Vecchio</span></label>
+<label><input type="checkbox"><span>Confirmar política do hotel para vinho próprio</span></label>
+<label><input type="checkbox"><span>Conferir horários dos estabelecimentos</span></label>
+<label><input type="checkbox"><span>Organizar bilhetes de trem</span></label></details><details>
+<summary>Compras</summary>
+<label><input type="checkbox"><span>Comprar azeite trufado</span></label>
+<label><input type="checkbox"><span>Comprar temperos italianos</span></label>
+<label><input type="checkbox"><span>Comparar artigos de couro</span></label>
+<label><input type="checkbox"><span>Comprar Brunello</span></label>
+<label><input type="checkbox"><span>Comprar queijo e acompanhamentos</span></label>
+<label><input type="checkbox"><span>Guardar comprovantes de compras</span></label></details><details>
+<summary>Gastronomia</summary>
+<label><input type="checkbox"><span>Jantar na Trattoria Zà Zà</span></label>
+<label><input type="checkbox"><span>Experimentar Pino's Sandwiches</span></label>
+<label><input type="checkbox"><span>Comer pizza al taglio na rua</span></label>
+<label><input type="checkbox"><span>Experimentar All'Antico Vinaio</span></label>
+<label><input type="checkbox"><span>Provar affogato na Vivoli</span></label>
+<label><input type="checkbox"><span>Tomar vinho na janelinha Babae</span></label>
+<label><input type="checkbox"><span>Experimentar bistecca alla fiorentina</span></label></details><details>
+<summary>Passeios</summary>
+<label><input type="checkbox"><span>Conhecer Duomo</span></label>
+<label><input type="checkbox"><span>Passear por San Lorenzo</span></label>
+<label><input type="checkbox"><span>Visitar Palazzo Vecchio</span></label>
+<label><input type="checkbox"><span>Conhecer Santa Croce</span></label>
+<label><input type="checkbox"><span>Visitar Scuola del Cuoio</span></label>
+<label><input type="checkbox"><span>Passear pela Ponte Vecchio</span></label>
+<label><input type="checkbox"><span>Conhecer Oltrarno e Santo Spirito</span></label>
+<label><input type="checkbox"><span>Fazer bate-volta a Veneza</span></label></details><details>
+<summary>Supermercados</summary>
+<label><input type="checkbox"><span>Localizar Conad City perto da estação</span></label>
+<label><input type="checkbox"><span>Comprar água e bebidas para o hotel</span></label>
+<label><input type="checkbox"><span>Comparar preços dos temperos</span></label>
+<label><input type="checkbox"><span>Comprar lanches para os passeios</span></label>
+<label><input type="checkbox"><span>Verificar opções gastronômicas italianas nos supermercados</span></label></details><details>
+<summary>Passagens adquiridas</summary>
+<label><input type="checkbox" checked><span>Trem Assis → Florença adquirido</span></label>
+<label><input type="checkbox" checked><span>Frecciarossa 9404 adquirido</span></label>
+<label><input type="checkbox" checked><span>Italo 8927 adquirido</span></label></details><details>
+<summary>03/01</summary>
+<label><input type="checkbox"><span>Check-in Adler Cavalieri</span></label>
+<label><input type="checkbox"><span>Passeio noturno no centro</span></label></details><details>
+<summary>04/01</summary>
+<label><input type="checkbox"><span>Palazzo Vecchio visitado</span></label>
+<label><input type="checkbox"><span>Brunello e pizza de rua</span></label></details><details>
+<summary>05/01</summary>
+<label><input type="checkbox"><span>Compras no centro</span></label>
+<label><input type="checkbox"><span>Jantar na Braceria All’11</span></label></details><details>
+<summary>06/01</summary>
+<label><input type="checkbox"><span>Chegar à estação SMN até 07h50</span></label>
+<label><input type="checkbox"><span>Retornar à estação Santa Lucia até 17h35</span></label></details><details>
+<summary>07/01</summary>
+<label><input type="checkbox"><span>Conferir voo AF1367 e bagagens</span></label>
+<label><input type="checkbox"><span>Realizar check-out e traslado</span></label></details><details>
+<summary>Produtos de supermercado</summary>
+<label><input type="checkbox"><span>Água e frutas</span></label>
+<label><input type="checkbox"><span>Queijos e crackers</span></label>
+<label><input type="checkbox"><span>Azeitonas e pão</span></label>
+<label><input type="checkbox"><span>Biscoitos e lanches</span></label>
+<label><input type="checkbox"><span>Temperos e azeite trufado</span></label></details><p class="discreto" id="storage">Marcações salvas localmente, sem sincronização.</p><button id="resetFlor" type="button">Limpar marcações</button><p data-contador></p><progress></progress></section>
+
+
+  <!-- ===================== PRÓXIMO DESTINO ===================== -->
+  <section class="bloco">
+    <h2>Próximos destinos</h2>
+    <a class="botao-mapa" href="veneza.html">Abrir Veneza (06/01) →</a>
+    <a class="botao-mapa" href="paris.html">Abrir roteiro de Paris →</a>
+    <a class="botao" href="../index.html">Voltar ao início</a>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <strong>EuroTrip27 — Florença</strong><br>
+  Roteiro flexível, ajustado conforme reservas, clima e disposição do grupo.
+  Os links abrem o Google Maps em uma nova aba.
+</footer>
+
+<!-- Botão flutuante: só aparece nos dias em que estamos em Florença. -->
+<a class="botao-hoje" href="#" hidden>📍 Hoje</a>
+
+<script src="../js/comum.js?v=1" defer></script>
+<script src="../js/cidade.js?v=1" defer></script>
+</body>
+</html>

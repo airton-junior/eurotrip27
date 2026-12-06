@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOINDEX: pede aos buscadores que não mostrem esta página. -->
+  <meta name="robots" content="noindex">
+  <title>EuroTrip27 | Nossa viagem à Europa</title>
+
+  <!-- Fonte dos títulos (Fraunces) e estilo comum do site -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="css/estilo.css?v=1">
+</head>
+<body>
+
+<!-- ===================== CABEÇALHO ===================== -->
+<header class="cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="index.html">✈ EuroTrip27 <small>Nosso guia de viagem · Dez 2026 / Jan 2027</small></a>
+    <span class="selo">5 viajantes</span>
+  </div>
+</header>
+
+<!-- ===================== MENU =====================
+     aria-current="page" marca a página atual (fica pintada). -->
+<nav class="menu-cidades" aria-label="Cidades">
+  <div class="conteudo">
+    <a class="tom-inicio" href="index.html" aria-current="page">Início</a>
+    <a class="tom-roma" href="roteiros/roma.html">Roma</a>
+    <a class="tom-assis" href="roteiros/assis.html">Assis</a>
+    <a class="tom-florenca" href="roteiros/florenca.html">Florença</a>
+    <a class="tom-veneza" href="roteiros/veneza.html">Veneza</a>
+    <a class="tom-paris" href="roteiros/paris.html">Paris</a>
+    <a class="tom-lisboa" href="roteiros/lisboa.html">Lisboa</a>
+    <a class="tom-diario" href="diario.html">📔 Diário</a>
+  </div>
+</nav>
+
+<main class="conteudo">
+
+  <!-- ===================== CAPA ===================== -->
+  <section class="capa">
+    <span class="sobretitulo">Europa · 28/12/2026 a 16/01/2027</span>
+    <h1>Uma viagem, muitas histórias.</h1>
+    <p>Entre cidades históricas, sabores inesquecíveis, encontros e descobertas,
+       este é o nosso espaço para viver a viagem juntos — antes, durante e depois da partida.</p>
+    <div class="etiquetas">
+      <span class="etiqueta">6 cidades</span>
+      <span class="etiqueta">20 dias</span>
+      <span class="etiqueta">5 viajantes</span>
+    </div>
+  </section>
+
+  <!-- ===================== CONTAGEM / HOJE =====================
+     As três caixas abaixo começam escondidas (hidden).
+     O inicio.js mostra só UMA, conforme a data:
+     antes da viagem, durante ou depois. -->
+  <section class="capa" id="antes" hidden>
+    <span class="sobretitulo">Partida · 28/12/2026 · Aeroporto de Natal</span>
+    <h2 style="color:#fff">Faltam para a nossa viagem</h2>
+    <div class="numeros">
+      <div><b id="dias">—</b><small>dias</small></div>
+      <div><b id="horas">—</b><small>horas</small></div>
+      <div><b id="minutos">—</b><small>minutos</small></div>
+      <div><b id="segundos">—</b><small>segundos</small></div>
+    </div>
+    <p>Chegada ao aeroporto às 20h25 · decolagem às 23h25 (horário de Natal)</p>
+    <a class="botao" target="_blank" rel="noopener"
+       href="https://www.google.com/maps/search/?api=1&amp;query=Aeroporto+Internacional+de+Natal+Sao+Goncalo+do+Amarante">📍 Aeroporto no Maps</a>
+  </section>
+
+  <section class="capa" id="durante" hidden>
+    <span class="sobretitulo" id="hoje-data">Hoje</span>
+    <h2 style="color:#fff">Hoje estamos em <span id="hoje-cidade">—</span></h2>
+    <p>Veja a programação de hoje, com os mapas de cada deslocamento.</p>
+    <a class="botao" id="hoje-link" href="#">📍 Abrir o roteiro de hoje</a>
+  </section>
+
+  <section class="capa" id="depois" hidden>
+    <span class="sobretitulo">Viagem concluída</span>
+    <h2 style="color:#fff">Que viagem! 💛</h2>
+    <p>Reviva os melhores momentos no nosso diário.</p>
+    <a class="botao" href="diario.html">📔 Abrir o diário</a>
+  </section>
+
+  <!-- ===================== CIDADES ===================== -->
+  <section class="bloco">
+    <h2>As cidades da nossa viagem</h2>
+    <p class="discreto">Escolha uma cidade para ver o roteiro dia a dia, mapas e experiências.</p>
+    <div class="grade grade-compacta">
+      <article class="cartao cartao-cidade tom-roma">
+        <span class="sobretitulo">29/12 a 02/01</span>
+        <h3>Roma</h3>
+        <p>Vaticano, Coliseu, Réveillon e gastronomia italiana.</p>
+        <a class="botao-mapa" href="roteiros/roma.html">Ver roteiro</a>
+      </article>
+      <article class="cartao cartao-cidade tom-assis">
+        <span class="sobretitulo">02 a 03/01</span>
+        <h3>Assis</h3>
+        <p>Basílica de São Francisco, Carlo Acutis e Santa Clara.</p>
+        <a class="botao-mapa" href="roteiros/assis.html">Ver roteiro</a>
+      </article>
+      <article class="cartao cartao-cidade tom-florenca">
+        <span class="sobretitulo">03 a 07/01</span>
+        <h3>Florença</h3>
+        <p>Duomo, Ponte Vecchio, arte renascentista e mercados.</p>
+        <a class="botao-mapa" href="roteiros/florenca.html">Ver roteiro</a>
+      </article>
+      <article class="cartao cartao-cidade tom-veneza">
+        <span class="sobretitulo">06/01 · bate-volta</span>
+        <h3>Veneza</h3>
+        <p>Grande Canal, Rialto, São Marcos e Regata delle Befane.</p>
+        <a class="botao-mapa" href="roteiros/veneza.html">Ver roteiro</a>
+      </article>
+      <article class="cartao cartao-cidade tom-paris">
+        <span class="sobretitulo">07 a 11/01</span>
+        <h3>Paris</h3>
+        <p>Torre Eiffel, Louvre, Disney, Versalhes e Montmartre.</p>
+        <a class="botao-mapa" href="roteiros/paris.html">Ver roteiro</a>
+      </article>
+      <article class="cartao cartao-cidade tom-lisboa">
+        <span class="sobretitulo">11 a 16/01</span>
+        <h3>Lisboa</h3>
+        <p>Belém, Fátima, Óbidos e a despedida da Europa.</p>
+        <a class="botao-mapa" href="roteiros/lisboa.html">Ver roteiro</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== RADAR DA VIAGEM ===================== -->
+  <section class="bloco">
+    <h2>Radar da viagem</h2>
+    <div class="grade">
+      <div class="cartao">
+        <h3>€ Euro em reais</h3>
+        <p class="grande" id="euro-hoje">Consultando…</p>
+        <p class="radar-estado" id="euro-estado"></p>
+        <p>
+          <label for="cotacao">Cotação (R$ por €)</label><br>
+          <input id="cotacao" type="number" min="0" step="0.0001">
+        </p>
+        <p>
+          <label for="valor-euros">Valor em euros</label><br>
+          <input id="valor-euros" type="number" min="0" step="0.01" value="100">
+        </p>
+        <p class="grande" id="valor-reais">—</p>
+      </div>
+      <div class="cartao">
+        <h3>☁ Tempo nas cidades</h3>
+        <p class="radar-estado" id="clima-estado">Consultando…</p>
+        <div id="clima-lista"></div>
+      </div>
+    </div>
+    <h3>🕒 Horários locais</h3>
+    <div class="relogios" id="relogios"></div>
+    <p class="discreto">Notícias de cada cidade (greves, eventos, liquidações) ficam no radar da página de cada cidade.</p>
+  </section>
+
+  <!-- ===================== CHECKLISTS ===================== -->
+  <details class="secao">
+    <summary>🛂 Checklist de embarque</summary>
+    <div class="secao-corpo">
+      <p class="discreto">As marcações ficam salvas só neste aparelho. Cada viajante marca a sua.</p>
+      <p>
+        <label for="viajante">Viajante: </label>
+        <select id="viajante">
+          <option>Airton</option>
+          <option>Giulianna</option>
+          <option>João Victor</option>
+          <option>Ana Giulia</option>
+          <option>Pedro Henrique</option>
+        </select>
+      </p>
+      <div class="checklist" id="lista-embarque">
+        <label><input type="checkbox"><span>Passaporte válido</span></label>
+        <label><input type="checkbox"><span>Passagens aéreas de ida e volta</span></label>
+        <label><input type="checkbox"><span>Comprovantes de hospedagem</span></label>
+        <label><input type="checkbox"><span>Apólice do seguro-viagem</span></label>
+        <label><input type="checkbox"><span>Comprovação de recursos financeiros</span></label>
+        <label><input type="checkbox"><span>ETIAS: exigência verificada e autorização obtida, se necessária</span></label>
+        <label><input type="checkbox"><span>Receitas médicas, se aplicável</span></label>
+        <label><input type="checkbox"><span>Cópias digitais dos documentos</span></label>
+        <p data-contador></p>
+        <progress></progress>
+      </div>
+      <div class="nota">Passaporte: emitido nos últimos 10 anos e válido por pelo menos 3 meses após a saída
+        prevista do espaço Schengen. Seguro-viagem: conferir cobertura. ETIAS: verificar a exigência oficial antes do embarque.</div>
+      <a class="botao" target="_blank" rel="noopener" href="https://travel-europe.europa.eu/etias_en">Consultar ETIAS</a>
+    </div>
+  </details>
+
+  <details class="secao">
+    <summary>🧳 Preparativos do grupo</summary>
+    <div class="secao-corpo">
+      <div class="checklist" id="lista-preparativos">
+        <label><input type="checkbox"><span>Conferir reservas e ingressos</span></label>
+        <label><input type="checkbox"><span>Conferir trens e traslados</span></label>
+        <label><input type="checkbox"><span>Preparar cartões internacionais e euros</span></label>
+        <label><input type="checkbox"><span>Organizar internet e roaming</span></label>
+        <label><input type="checkbox"><span>Baixar mapas e aplicativos</span></label>
+        <label><input type="checkbox"><span>Conferir bagagens e roupas de inverno</span></label>
+        <label><input type="checkbox"><span>Salvar contatos e documentos offline</span></label>
+        <p data-contador></p>
+        <progress></progress>
+      </div>
+    </div>
+  </details>
+
+  <details class="secao">
+    <summary>🆘 Links úteis e emergência</summary>
+    <div class="secao-corpo">
+      <p><strong class="grande">112</strong> · Emergências em toda a União Europeia.</p>
+      <a class="botao" target="_blank" rel="noopener" href="https://www.gov.br/mre/pt-br/assuntos/portal-consular">Portal Consular</a>
+      <a class="botao" target="_blank" rel="noopener" href="https://www.flytap.com/">TAP</a>
+      <a class="botao" target="_blank" rel="noopener" href="https://www.trenitalia.com/">Trenitalia</a>
+      <a class="botao" target="_blank" rel="noopener" href="https://maps.google.com/">Google Maps</a>
+      <p class="discreto">Salve também o telefone de assistência do seguro e os comprovantes para acesso offline.</p>
+    </div>
+  </details>
+
+  <!-- ===================== DIÁRIO ===================== -->
+  <section class="bloco">
+    <h2>📔 Diário de viagem</h2>
+    <p>Comentários e fotos de quem viaja e de quem acompanha de longe.
+       Família e amigos podem mandar mensagens pelo formulário; elas aparecem no diário depois de aprovadas.</p>
+    <div class="links">
+      <a class="botao-mapa" href="diario.html">📔 Abrir o diário</a>
+      <a class="botao-mapa" href="https://forms.gle/D5mmk6nX3Vvp3WBT7" target="_blank" rel="noopener">✍️ Deixar uma mensagem</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  EuroTrip27 · horários e reservas sujeitos a confirmação
+</footer>
+
+<!-- Scripts: primeiro o comum (as "receitas"), depois o da página.
+     "defer" faz os dois rodarem, nessa ordem, depois que a página carregou. -->
+<script src="js/comum.js?v=1" defer></script>
+<script src="js/inicio.js?v=1" defer></script>
+</body>
+</html>

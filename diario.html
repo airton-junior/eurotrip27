@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOINDEX: pede aos buscadores que não mostrem esta página. -->
+  <meta name="robots" content="noindex">
+  <title>Diário de viagem | EuroTrip27</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="css/estilo.css?v=1">
+</head>
+<body>
+
+<header class="cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="index.html">✈ EuroTrip27 <small>Nosso guia de viagem · Dez 2026 / Jan 2027</small></a>
+    <span class="selo">5 viajantes</span>
+  </div>
+</header>
+
+<nav class="menu-cidades" aria-label="Cidades">
+  <div class="conteudo">
+    <a class="tom-inicio" href="index.html">Início</a>
+    <a class="tom-roma" href="roteiros/roma.html">Roma</a>
+    <a class="tom-assis" href="roteiros/assis.html">Assis</a>
+    <a class="tom-florenca" href="roteiros/florenca.html">Florença</a>
+    <a class="tom-veneza" href="roteiros/veneza.html">Veneza</a>
+    <a class="tom-paris" href="roteiros/paris.html">Paris</a>
+    <a class="tom-lisboa" href="roteiros/lisboa.html">Lisboa</a>
+    <a class="tom-diario" href="diario.html" aria-current="page">📔 Diário</a>
+  </div>
+</nav>
+
+<main class="conteudo">
+
+  <section class="capa capa-diario">
+    <span class="sobretitulo">EuroTrip27 · diário de viagem</span>
+    <h1>Nossas histórias</h1>
+    <p>Mensagens, lembranças e fotos de quem viaja e de quem acompanha de longe.</p>
+    <!-- O link abre o Google Forms numa aba nova. -->
+    <a class="botao" href="https://forms.gle/D5mmk6nX3Vvp3WBT7" target="_blank" rel="noopener">✍️ Deixar uma mensagem</a>
+    <p class="discreto" style="color:#ffffffcc">Precisa entrar com uma conta Google para enviar fotos.
+      As mensagens aparecem aqui depois de aprovadas.</p>
+  </section>
+
+  <!-- Filtro por cidade: os botões são criados pelo diario.js
+       conforme as cidades que tiverem mensagens. -->
+  <nav class="atalhos filtros" id="filtros" aria-label="Filtrar por cidade"></nav>
+
+  <!-- Aviso de estado: "carregando", "sem mensagens" ou "erro". -->
+  <p class="discreto" id="estado" aria-live="polite">Carregando mensagens…</p>
+
+  <!-- Aqui o diario.js coloca as divisórias dos dias e um cartão
+       (<article class="msg">) para cada mensagem. -->
+  <div id="postagens"></div>
+
+</main>
+
+<footer class="rodape">EuroTrip27 · diário de viagem</footer>
+
+<!-- Tela cheia das fotos: fica escondida (hidden) até alguém tocar numa foto. -->
+<div class="tela-foto" hidden>
+  <button class="fechar" aria-label="Fechar">✕</button>
+  <button class="ant" aria-label="Foto anterior">‹</button>
+  <div><img alt=""><p></p></div>
+  <button class="prox" aria-label="Próxima foto">›</button>
+</div>
+
+<script src="js/comum.js?v=1" defer></script>
+<script src="js/diario.js?v=1" defer></script>
+</body>
+</html>

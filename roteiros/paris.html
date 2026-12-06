@@ -1,0 +1,1812 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOINDEX: pede aos buscadores que não mostrem esta página. -->
+  <meta name="robots" content="noindex">
+  <title>Paris | EuroTrip27</title>
+
+  <!-- Esta página está DENTRO da pasta "roteiros": os caminhos
+       começam com "../" (= "volte uma pasta"). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="../css/estilo.css?v=1">
+</head>
+<!-- class="cidade-paris": cores da cidade. data-cidade: avisa o cidade.js. -->
+<body class="cidade-paris" data-cidade="Paris">
+
+<header class="cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="../index.html">✈ EuroTrip27 <small>Nosso guia de viagem · Dez 2026 / Jan 2027</small></a>
+    <span class="selo">5 viajantes</span>
+  </div>
+</header>
+
+<nav class="menu-cidades" aria-label="Cidades">
+  <div class="conteudo">
+    <a class="tom-inicio" href="../index.html">Início</a>
+    <a class="tom-roma" href="roma.html">Roma</a>
+    <a class="tom-assis" href="assis.html">Assis</a>
+    <a class="tom-florenca" href="florenca.html">Florença</a>
+    <a class="tom-veneza" href="veneza.html">Veneza</a>
+    <a class="tom-paris" href="paris.html" aria-current="page">Paris</a>
+    <a class="tom-lisboa" href="lisboa.html">Lisboa</a>
+    <a class="tom-diario" href="../diario.html">📔 Diário</a>
+  </div>
+</nav>
+
+<main class="conteudo">
+
+  <!-- ===================== CAPA ===================== -->
+  <section class="capa capa-foto" style="--foto:url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg/1280px-Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg')">
+    <span class="sobretitulo">França · 07 a 11/01/2027</span>
+    <h1>Paris</h1>
+    <p>A cidade das luzes: arte, gastronomia, Disney, Versalhes e compras.</p>
+    <div class="etiquetas">
+      <span class="etiqueta">4 noites</span>
+      <span class="etiqueta">🏨 Novotel Paris Centre Tour Eiffel</span>
+      <span class="etiqueta">🏰 Disney</span>
+    </div>
+    <div class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg" target="_blank" rel="noopener">Torre Eiffel na primavera</a>, Jorge Royan, Wikimedia Commons, CC BY-SA 3.0</div>
+  </section>
+
+  <!-- ===================== ATALHOS ===================== -->
+  <nav class="atalhos" aria-label="Dias em Paris">
+    <a href="#dia-2027-01-07">Qui 07/01</a>
+    <a href="#dia-2027-01-08">Sex 08/01</a>
+    <a href="#dia-2027-01-09">Sáb 09/01</a>
+    <a href="#dia-2027-01-10">Dom 10/01</a>
+    <a href="#dia-2027-01-11">Seg 11/01</a>
+    <a href="#radar">📡 Radar</a>
+    <a href="#checklist">✅ Checklist</a>
+  </nav>
+
+  <!-- ===================== RADAR =====================
+     data-busca: assunto que o Apps Script vai procurar nas notícias. -->
+  <section class="bloco" id="radar">
+    <div class="radar-topo">
+      <div>
+        <div class="rotulo">Informação útil · 07/01 a 11/01</div>
+        <h2>Radar Paris</h2>
+      </div>
+      <div class="radar-controles">
+        <button class="botao" data-radar="-1" aria-label="Anterior">‹</button>
+        <button class="botao" data-radar="1" aria-label="Próximo">›</button>
+      </div>
+    </div>
+    <div class="radar-faixa" tabindex="0" aria-label="Alertas de Paris">
+      <article class="radar-cartao" data-busca="intitle:Louvre OR intitle:Versailles">
+        <div class="rotulo">🏛 Visitas</div>
+        <h3>Louvre e Versalhes</h3>
+        <p class="radar-texto">Conferir ingressos, horários e fechamentos.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.louvre.fr/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3ALouvre+OR+intitle%3AVersailles&amp;hl=fr&amp;gl=FR&amp;ceid=FR%3Afr" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" id="radar-tempo">
+        <div class="rotulo">☁ Clima</div>
+        <h3>Previsão da estadia</h3>
+        <p class="radar-texto" style="white-space:pre-line">Consultando…</p>
+        <small class="radar-estado"></small>
+        <div class="radar-links"><a class="" href="https://meteofrance.com/" target="_blank" rel="noopener">Fonte</a> </div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Paris grève OR RER OR métro">
+        <div class="rotulo">🚇 Mobilidade</div>
+        <h3>Metrô e RER</h3>
+        <p class="radar-texto">Conferir obras, greves e horários.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.iledefrance-mobilites.fr/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3AParis+gr%C3%A8ve+OR+RER+OR+m%C3%A9tro&amp;hl=fr&amp;gl=FR&amp;ceid=FR%3Afr" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:&quot;Disneyland Paris&quot;">
+        <div class="rotulo">🏰 Disney</div>
+        <h3>Parques e espetáculos</h3>
+        <p class="radar-texto">Consultar horários, atrações e fechamentos.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.disneylandparis.com/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3A%22Disneyland+Paris%22&amp;hl=fr&amp;gl=FR&amp;ceid=FR%3Afr" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="&quot;soldes d'hiver&quot; 2027">
+        <div class="rotulo">🛍 Compras</div>
+        <h3>Lojas e liquidações</h3>
+        <p class="radar-texto">Consultar datas de soldes e horários das lojas.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://beaugrenelle-paris.com/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=%22soldes+d%27hiver%22+2027&amp;hl=fr&amp;gl=FR&amp;ceid=FR%3Afr" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Paris &quot;que faire&quot;">
+        <div class="rotulo">📰 Notícias</div>
+        <h3>Acontece em Paris</h3>
+        <p class="radar-texto">Eventos e alertas locais.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.paris.fr/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3AParis+%22que+faire%22&amp;hl=fr&amp;gl=FR&amp;ceid=FR%3Afr" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== A PARTIR DAQUI: conteúdo convertido da versão antiga ===== -->
+
+<section class="bloco" id="panorama">
+<h2>🗓️ Visão geral da estadia</h2>
+<div class="tabela-rolagem"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Manhã</th>
+<th>Tarde</th>
+<th>Noite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#dia-2027-01-07">07/01<br/>Quinta</a></td>
+<td>Florença e voo</td>
+<td>Chegada e hotel</td>
+<td>Arco do Triunfo e Champs-Élysées, se possível</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-08">08/01<br/>Sexta</a></td>
+<td>Disneyland Park</td>
+<td>Disney Adventure World</td>
+<td>Piquenique no hotel</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-09">09/01<br/>Sábado</a></td>
+<td>Café francês e Louvre</td>
+<td>Notre-Dame, Saint-Germain e Citypharma</td>
+<td>Torre Eiffel, Sena e Francette</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-10">10/01<br/>Domingo</a></td>
+<td>Palácio de Versalhes</td>
+<td>Beaugrenelle e compras</td>
+<td>Jantar no shopping</td>
+</tr>
+<tr>
+<td><a href="#dia-2027-01-11">11/01<br/>Segunda</a></td>
+<td>Café francês e check-out</td>
+<td>Voo para Lisboa</td>
+<td>Lisboa</td>
+</tr>
+</tbody>
+</table></div>
+<div class="nota">
+<h3>📡 Radar de oportunidade</h3>
+<p>
+    Montmartre, Sacré-Cœur e Place du Tertre poderão
+    ser visitados no domingo, após Versalhes,
+    se houver tempo e disposição.
+  </p>
+<p>A decisão será tomada durante a viagem.</p>
+</div>
+</section>
+<section class="bloco" id="experiencia">
+<h2>🇫🇷 Nossa experiência em Paris</h2>
+<p>
+Quatro noites na capital francesa, priorizando a qualidade
+das experiências, o equilíbrio entre cultura e gastronomia,
+a diversão na Disney e as oportunidades de compras.
+</p>
+<div class="grade">
+<div class="cartao">
+<h3>📅 Permanência</h3>
+<p>07 a 11 de janeiro de 2027.</p>
+<p>Quatro noites e três dias completos.</p>
+</div>
+<div class="cartao">
+<h3>👥 Grupo</h3>
+<p>Cinco viajantes.</p>
+<p>Transportes e atividades planejados para o grupo.</p>
+</div>
+<div class="cartao">
+<h3>❄️ Inverno</h3>
+<p>Temperaturas baixas e dias curtos.</p>
+<p>Levar roupas em camadas e proteção contra chuva.</p>
+</div>
+<div class="cartao">
+<h3>🎯 Nossa estratégia</h3>
+<p>Evitar filas desnecessárias e compromissos rígidos
+    no dia da chegada.</p>
+<p>Priorizar as experiências mais relevantes.</p>
+</div>
+</div>
+<div class="nota">
+  A programação possui atividades prioritárias e radares
+  de oportunidade. Os horários são referências e podem ser
+  adaptados conforme o clima, as filas e a disposição do grupo.
+</div>
+</section>
+<!-- HOTEL -->
+<section class="bloco" id="hotel">
+<h2>🏨 Nossa hospedagem</h2>
+<div class="cartao">
+<h3>Novotel Paris Centre Tour Eiffel</h3>
+<p><strong>Endereço:</strong> 61 Quai de Grenelle, Paris.</p>
+<p><strong>Check-in:</strong> 07/01, a partir das 15h.</p>
+<p><strong>Check-out:</strong> 11/01, até as 12h.</p>
+<p><strong>Café da manhã:</strong> não incluído.</p>
+<p>
+    Aproveitaremos as padarias e brasseries francesas
+    para experimentar os cafés da manhã tradicionais.
+  </p>
+<div class="etiquetas">
+<span class="etiqueta">Beaugrenelle próximo</span>
+<span class="etiqueta">Margem esquerda do Sena</span>
+<span class="etiqueta">Acesso ao metrô</span>
+</div>
+<div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Novotel+Paris+Centre+Tour+Eiffel" target="_blank" rel="noopener">
+    📍 Google Maps</a>
+<a class="botao-mapa botao" href="https://all.accor.com/" target="_blank" rel="noopener">Site Accor</a>
+</div>
+</div>
+<h3>Estações próximas</h3>
+<div class="grade">
+<div class="cartao">
+<h3><span class="etiqueta m10">10</span> Charles Michels</h3>
+<p>Estimativa de 5 a 10 minutos a pé.</p>
+<p>Conexões para Saint-Germain e centro histórico.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel&amp;destination=Metro+Charles+Michels+Paris&amp;travelmode=walking" target="_blank" rel="noopener">
+    Rota a pé</a>
+</div>
+<div class="cartao">
+<h3><span class="etiqueta m6">6</span> Bir-Hakeim</h3>
+<p>Estimativa de 10 a 15 minutos a pé.</p>
+<p>Trocadéro, Arco do Triunfo e conexão para Disney.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel&amp;destination=Metro+Bir+Hakeim+Paris&amp;travelmode=walking" target="_blank" rel="noopener">
+    Rota a pé</a>
+</div>
+<div class="cartao">
+<h3><span class="etiqueta rerc">C</span> Javel</h3>
+<p>Estimativa de 10 a 15 minutos a pé.</p>
+<p>Estação para o deslocamento a Versalhes.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel&amp;destination=Gare+de+Javel+Paris&amp;travelmode=walking" target="_blank" rel="noopener">
+    Rota a pé</a>
+</div>
+</div>
+<h3>Passagens aéreas</h3><div class="grade"><div class="cartao"><strong>07/01 · Florença → Paris CDG</strong><p>12h15 → 14h05 · conforme roteiro aprovado.</p></div><div class="cartao"><strong>11/01 · Paris Orly → Lisboa</strong><p>15h20 · conforme roteiro aprovado. Conferir bilhetes e terminais.</p></div></div></section>
+<!-- VISÃO GERAL -->
+<!-- DIA 07 -->
+<section class="bloco checklist" id="dia-2027-01-07">
+<article>
+<header><div class="rotulo">DIA 01 • QUINTA-FEIRA • 07/01</div>
+<h2>🗼 Bonjour, Paris!</h2>
+<p>Chegada tranquila e primeira experiência parisiense.</p>
+</header>
+<div>
+<div class="etiquetas">
+<span class="etiqueta">🚕 Táxi Van</span>
+<span class="etiqueta">🚇 Metrô opcional</span>
+<span class="etiqueta">🛒 Supermercado</span>
+<span class="etiqueta">🚗 Uber Van</span>
+</div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="12:15" data-fim="14:05">
+    <div class="momento-hora">12h15</div>
+    <div class="momento-texto">
+      <strong>Embarque em Florença</strong><details>
+<summary>Detalhes e links</summary><p>Voo com destino a Paris.</p></details>
+      <p>✈ Florença → CDG</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:05" data-fim="18:00">
+    <div class="momento-hora">14h05</div>
+    <div class="momento-texto">
+      <strong>Chegada ao Charles de Gaulle</strong><details>
+<summary>Detalhes e links</summary><p>Retirada das malas e deslocamento ao hotel
+  em táxi oficial para cinco passageiros e bagagens.</p></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=A%C3%A9roport+Charles+de+Gaulle&amp;destination=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;travelmode=driving" target="_blank" rel="noopener">🚕 CDG → Hotel · táxi Van</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">17h00 – 18h00 | estimativa</div>
+    <div class="momento-texto">
+      <strong>Check-in no Novotel</strong><details>
+<summary>Detalhes e links</summary><p>Organização dos quartos, descanso e avaliação
+  da disposição do grupo.</p></details>
+      <p>Chegada e check-in no hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:00" data-fim="18:40">
+    <div class="momento-hora">18h<small>18h40</small></div>
+    <div class="momento-texto">
+      <strong>Monoprix Beaugrenelle</strong><details>
+<summary>Detalhes e links</summary><p>Comprar água, lanches para a Disney e produtos
+  para o piquenique de sexta-feira.</p><a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Monoprix+Beaugrenelle+Paris" target="_blank" rel="noopener">
+  Google Maps</a></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Monoprix+Beaugrenelle%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Monoprix</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Após 18h40 · opcional</div>
+    <div class="momento-texto">
+      <strong>Foto na Rue de l’Université</strong><p class="discreto">Trecho final junto à Torre Eiffel, perto da Avenue de la Bourdonnais (referência nº 228). Somente se houver disposição e margem; não atrasar jantar ou descanso. Alternativa no sábado durante a visita à torre.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Monoprix+Beaugrenelle+Paris&amp;destination=228+Rue+de+l%E2%80%99Universit%C3%A9%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Monoprix → ponto de foto</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=228+Rue+de+l%E2%80%99Universit%C3%A9%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → ponto de foto</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">19h00 | condicional</div>
+    <div class="momento-texto">
+      <strong>Arco do Triunfo</strong><details>
+<summary>Detalhes e links</summary><p>Caminhar até Bir-Hakeim e utilizar o metrô
+  linha 6 até Charles de Gaulle–Étoile.</p><p>Visita exclusivamente externa,
+  com fotografias do monumento iluminado.</p><p>Utilizar as passagens subterrâneas sinalizadas
+  para acessar a região central do monumento.</p><div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel&amp;destination=Arc+de+Triomphe+Paris&amp;travelmode=transit" target="_blank" rel="noopener">
+    Rota de metrô</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Arc+de+Triomphe+Paris" target="_blank" rel="noopener">
+    Localização</a>
+</div></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Monoprix+Beaugrenelle%2C+Paris&amp;destination=Arc+de+Triomphe%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Monoprix → Arco · metrô 6</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Arc+de+Triomphe%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Arco · alternativa</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=228+Rue+de+l%E2%80%99Universit%C3%A9%2C+Paris&amp;destination=Arc+de+Triomphe+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Ponto de foto → Arco · se realizado</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">19h30 – 20h30 | condicional</div>
+    <div class="momento-texto">
+      <strong>Champs-Élysées</strong><details>
+<summary>Detalhes e links</summary><p>Caminhada pela avenida, vitrines,
+  fotografias e primeiras impressões de Paris.</p><p>Visitar a loja oficial do PSG se estiver aberta.</p><div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Avenue+des+Champs+Elysees+Paris" target="_blank" rel="noopener">
+    Champs-Élysées</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=PSG+Official+Store+Champs+Elysees" target="_blank" rel="noopener">
+    Loja do PSG</a>
+</div></details><p class="discreto">Opcional: macaron de caramelo (caramelo com flor de sal, se disponível) na Ladurée, 75 Avenue des Champs-Élysées; conferir horário.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Arc+de+Triomphe%2C+Paris&amp;destination=Avenue+des+Champs-%C3%89lys%C3%A9es%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Arco → Champs-Élysées</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Arc+de+Triomphe%2C+Paris&amp;destination=PSG+Official+Store+Champs+Elys%C3%A9es&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Arco → loja PSG, se aberta</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Arc+de+Triomphe+Paris&amp;destination=Ladur%C3%A9e+75+Avenue+des+Champs-%C3%89lys%C3%A9es+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Arco → Ladurée</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">20h30 | flexível</div>
+    <div class="momento-texto">
+      <strong>Jantar</strong><details>
+<summary>Detalhes e links</summary><p>Escolher um restaurante na Champs-Élysées
+  ou nas proximidades do hotel.</p><p>Não estabelecer reserva rígida para esta noite.</p></details>
+      <p>Restaurante a escolher na avenida ou perto do hotel</p>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">22h00 | estimativa</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel</strong><details>
+<summary>Detalhes e links</summary><p>Uber Van, se tivermos saído para a Champs-Élysées.
+  Descansar para o dia seguinte na Disney.</p></details>
+      <p>Se jantar perto do hotel: retorno a pé, conforme local</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Avenue+des+Champs-%C3%89lys%C3%A9es%2C+Paris&amp;destination=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Champs → Hotel · Uber Van</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<div class="nota">
+<h3>📡 Decisão na chegada</h3>
+<p>
+    Se o voo atrasar ou o grupo estiver cansado,
+    cancelar Arco do Triunfo e Champs-Élysées nesta noite.
+    Priorizar supermercado, jantar e descanso.
+  </p>
+<p>
+    Caso o passeio não aconteça, avaliar um breve encaixe
+    antes das compras de domingo, sem comprometer Versalhes.
+  </p>
+</div>
+<div class="nota">
+<h4>🚕 Transportes do dia</h4>
+<p>CDG → Hotel: táxi Van.</p>
+<p>Hotel → Supermercado: caminhada.</p>
+<p>Hotel → Arco do Triunfo: metrô linha 6, se realizado.</p>
+<p>Restaurante → Hotel: Uber Van ou caminhada,
+  conforme localização.</p>
+</div>
+</div>
+</article>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>Embarque em Florença</span></label>
+<label><input type="checkbox"><span>Chegada ao Charles de Gaulle</span></label>
+<label><input type="checkbox"><span>Check-in no Novotel</span></label>
+<label><input type="checkbox"><span>Monoprix Beaugrenelle</span></label>
+<label><input type="checkbox"><span>Arco do Triunfo</span></label>
+<label><input type="checkbox"><span>Champs-Élysées</span></label>
+<label><input type="checkbox"><span>Jantar</span></label>
+<label><input type="checkbox"><span>Retorno ao hotel</span></label></details><p data-contador></p><progress></progress></section>
+<!-- DIA 08 -->
+<section class="bloco checklist" id="dia-2027-01-08">
+<article>
+<header><div class="rotulo">DIA 02 • SEXTA-FEIRA • 08/01</div>
+<h2>🏰 Disneyland Paris</h2>
+<p>Dois parques e piquenique francês no hotel.</p>
+</header>
+<div>
+<div class="etiquetas">
+<span class="etiqueta">🚇 Metrô 6</span>
+<span class="etiqueta">🚆 RER A</span>
+<span class="etiqueta">🎢 Dois parques</span>
+<span class="etiqueta">🧀 Piquenique</span>
+</div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="06:45" data-fim="07:15">
+    <div class="momento-hora">6h45<small>7h15</small></div>
+    <div class="momento-texto">
+      <strong>Café da manhã</strong><details>
+<summary>Detalhes e links</summary><p>Merci Jérôme ou produtos comprados no supermercado
+  na véspera, conforme o horário da padaria.</p><a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Merci+Jerome+Rue+Linois+Paris" target="_blank" rel="noopener">
+  Padaria</a></details><p class="discreto">Croissant de boulangerie: referência de € 1,40 por unidade, conforme padaria.</p>
+      <p>Alternativa: café no hotel</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Merci+J%C3%A9r%C3%B4me+Rue+Linois%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Merci Jérôme</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="07:15" data-fim="07:30">
+    <div class="momento-hora">7h15<small>7h30</small></div>
+    <div class="momento-texto">
+      <strong>Saída para a Disney</strong><details>
+<summary>Detalhes e links</summary><p>
+<span class="etiqueta m6">6</span>
+    Bir-Hakeim → Charles de Gaulle–Étoile.
+  </p><p>
+<span class="etiqueta rera">A</span>
+    Charles de Gaulle–Étoile → Marne-la-Vallée–Chessy.
+  </p><p>Tempo estimado de 65 a 85 minutos por trecho.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel&amp;destination=Disneyland+Paris&amp;travelmode=transit" target="_blank" rel="noopener">
+  Rota para Disney</a></details>
+      <p>65–85 min por trecho (estimativa do roteiro)</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Disneyland+Paris%2C+Chessy&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Disney · metrô 6 + RER A</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Merci+J%C3%A9r%C3%B4me+Rue+Linois%2C+Paris&amp;destination=Disneyland+Paris%2C+Chessy&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Padaria → Disney</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Manhã e tarde</div>
+    <div class="momento-texto">
+      <strong>Dois parques da Disneyland Paris</strong><details>
+<summary>Detalhes e links</summary><div class="grade">
+<div class="cartao">
+<h3>Disneyland Park</h3>
+<ul>
+<li>Castelo da Bela Adormecida.</li>
+<li>Big Thunder Mountain.</li>
+<li>Pirates of the Caribbean.</li>
+<li>Hyperspace Mountain.</li>
+<li>Phantom Manor.</li>
+<li>It's a Small World.</li>
+</ul>
+</div>
+<div class="cartao">
+<h3>Disney Adventure World</h3>
+<ul>
+<li>World of Frozen.</li>
+<li>Avengers Campus.</li>
+<li>Spider-Man W.E.B. Adventure.</li>
+<li>Avengers Assemble: Flight Force.</li>
+<li>Ratatouille.</li>
+<li>Crush's Coaster.</li>
+<li>Tower of Terror.</li>
+</ul>
+</div>
+</div><p>
+    Consultar o aplicativo oficial para horários,
+    filas e atrações temporariamente fechadas.
+  </p><a class="botao-mapa botao" href="https://www.disneylandparis.com/" target="_blank" rel="noopener">
+  Site oficial da Disney</a></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Gare+Marne-la-Vall%C3%A9e+Chessy&amp;destination=Disneyland+Park+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → parques</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Almoço</div>
+    <div class="momento-texto">
+      <strong>Refeição rápida nos parques</strong><details>
+<summary>Detalhes e links</summary><p>Priorizar restaurantes de serviço rápido,
+  evitando comprometer o tempo disponível.</p><p>Levar lanches compactos, água, frutas e chocolates,
+  observando as regras dos parques.</p></details>
+      <p>Dentro dos parques</p>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Final da tarde e noite</div>
+    <div class="momento-texto">
+      <strong>Espetáculos e últimas atrações</strong><details>
+<summary>Detalhes e links</summary><p>Escolher o espetáculo noturno conforme
+  a programação oficial e os horários do RER.</p></details>
+      <p>Dentro dos parques; consultar aplicativo</p>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Após a disney</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel</strong><details>
+<summary>Detalhes e links</summary><p>RER A e metrô linha 6 pelo percurso inverso.</p><p>Uber Van somente como alternativa de necessidade.</p></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Disneyland+Paris%2C+Chessy&amp;destination=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚆 Disney → Hotel · RER A + metrô 6</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Disneyland+Paris%2C+Chessy&amp;destination=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Uber Van · alternativa</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Jantar</div>
+    <div class="momento-texto">
+      <strong>Piquenique francês no hotel</strong><details>
+<summary>Detalhes e links</summary><p>Uma noite descontraída após os dois parques.</p></details>
+      <p>No hotel</p>
+    </div>
+  </li>
+</ol>
+<div class="grade">
+<div class="cartao">
+<h4>🍷 Cardápio dos adultos</h4>
+<ul>
+<li>Queijos Brie, Camembert e Comté.</li>
+<li>Roquefort, se desejado.</li>
+<li>Saucisson sec e presunto cru.</li>
+<li>Patês e terrines.</li>
+<li>Baguetes artesanais.</li>
+<li>Azeitonas e uvas.</li>
+<li>Vinho Côtes du Rhône.</li>
+<li>Crémant de Bourgogne.</li>
+</ul>
+</div>
+<div class="cartao">
+<h4>🥪 Cardápio dos jovens</h4>
+<ul>
+<li>Baguetes recheadas de frango.</li>
+<li>Sanduíches de presunto e queijo.</li>
+<li>Quiche Lorraine.</li>
+<li>Croque-monsieur ou refeição pronta.</li>
+<li>Sucos e refrigerantes.</li>
+<li>Chocolates e frutas.</li>
+</ul>
+</div>
+</div>
+<div class="nota">
+<strong>Sobremesa para todos:</strong>
+  Galette des Rois, tradição francesa da Epifania.
+</div>
+<div class="nota">
+  Confirmar se o hotel permite consumir alimentos externos
+  e possui refrigeração adequada, de até 4 °C,
+  para conservar frios e refeições perecíveis.
+  Caso contrário, comprar as refeições mais próximo
+  do consumo ou jantar na Disney.
+</div>
+</div>
+</article>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>Café da manhã</span></label>
+<label><input type="checkbox"><span>Saída para a Disney</span></label>
+<label><input type="checkbox"><span>Dois parques da Disneyland Paris</span></label>
+<label><input type="checkbox"><span>Refeição rápida nos parques</span></label>
+<label><input type="checkbox"><span>Espetáculos e últimas atrações</span></label>
+<label><input type="checkbox"><span>Retorno ao hotel</span></label>
+<label><input type="checkbox"><span>Piquenique francês no hotel</span></label></details><p data-contador></p><progress></progress></section>
+<!-- DIA 09 -->
+<section class="bloco checklist" id="dia-2027-01-09">
+<article>
+<header><div class="rotulo">DIA 03 • SÁBADO • 09/01</div>
+<h2>🇫🇷 O grande dia de Paris</h2>
+<p>Louvre, história, compras, Torre Eiffel e jantar no Sena.</p>
+</header>
+<div>
+<div class="etiquetas">
+<span class="etiqueta">🏛️ Louvre</span>
+<span class="etiqueta">⛪ Notre-Dame</span>
+<span class="etiqueta">🛍️ Citypharma</span>
+<span class="etiqueta">🗼 Torre Eiffel</span>
+<span class="etiqueta">🚢 Sena</span>
+</div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="07:30" data-fim="08:00">
+    <div class="momento-hora">7h30</div>
+    <div class="momento-texto">
+      <strong>Saída do hotel</strong><details>
+<summary>Detalhes e links</summary><p>Utilizar transporte público para a região do Louvre.</p><p>Uma possibilidade é a linha 6 até Étoile,
+  seguida da linha 1 até Palais Royal–Musée du Louvre.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel&amp;destination=Musee+du+Louvre+Paris&amp;travelmode=transit" target="_blank" rel="noopener">
+  Rota de transporte público</a></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Mus%C3%A9e+du+Louvre%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Louvre · metrô 6 + 1</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:00" data-fim="08:40">
+    <div class="momento-hora">8h<small>8h40</small></div>
+    <div class="momento-texto">
+      <strong>Café da manhã francês próximo ao Louvre</strong><details>
+<summary>Detalhes e links</summary><p><strong>Opção especial:</strong>
+  Café Marly, sob as arcadas do Louvre.</p><p><strong>Alternativa prática:</strong>
+  Maison Kayser Louvre, padaria artesanal.</p><p>Experimentar croissant, pain au chocolat,
+  café crème ou chocolate quente.</p><div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Cafe+Marly+Paris" target="_blank" rel="noopener">
+    Café Marly</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Maison+Kayser+4+Rue+de+l+Echelle+Paris" target="_blank" rel="noopener">
+    Maison Kayser</a>
+<a class="botao-mapa botao" href="https://www.cafe-marly.com/" target="_blank" rel="noopener">
+    Site Café Marly</a>
+</div></details><p class="discreto">Opcional: croissant de boulangerie (referência de € 1,40, não preço confirmado), priorizando o ingresso do Louvre.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Palais+Royal+Mus%C3%A9e+du+Louvre&amp;destination=Caf%C3%A9+Marly%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → Café Marly</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Palais+Royal+Mus%C3%A9e+du+Louvre&amp;destination=Maison+Kayser%2C+4+Rue+de+l%E2%80%99%C3%89chelle%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → Maison Kayser</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">09h00 – 12h00 | horário pretendido</div>
+    <div class="momento-texto">
+      <strong>Museu do Louvre — visita interna</strong><details>
+<summary>Detalhes e links</summary><p>Principal experiência cultural da nossa estadia.</p><ul>
+<li>Mona Lisa.</li>
+<li>Vênus de Milo.</li>
+<li>Vitória de Samotrácia.</li>
+<li>Galeria de Apolo, se acessível.</li>
+<li>Obras selecionadas de pintura e escultura.</li>
+<li>Pirâmide do Louvre.</li>
+</ul><p>Visita direcionada, sem tentar conhecer todo o museu.
+  Consultar o mapa e as salas disponíveis.</p><div class="links">
+<a class="botao-mapa botao" href="https://ticket.louvre.fr/" target="_blank" rel="noopener">
+    Ingressos oficiais</a>
+<a class="botao-mapa botao" href="https://www.louvre.fr/" target="_blank" rel="noopener">
+    Museu do Louvre</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Musee+du+Louvre" target="_blank" rel="noopener">
+    Google Maps</a>
+</div></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Caf%C3%A9+Marly%2C+Paris&amp;destination=Mus%C3%A9e+du+Louvre%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Marly → Louvre</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Maison+Kayser%2C+4+Rue+de+l%E2%80%99%C3%89chelle%2C+Paris&amp;destination=Mus%C3%A9e+du+Louvre%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Kayser → Louvre</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:00" data-fim="12:30">
+    <div class="momento-hora">12h<small>12h30</small></div>
+    <div class="momento-texto">
+      <strong>Pont Neuf e margem do Sena</strong><details>
+<summary>Detalhes e links</summary><p>Caminhada e fotografias na região histórica.</p><a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Pont+Neuf+Paris" target="_blank" rel="noopener">
+  Google Maps</a></details><p class="discreto">Stohrer (51 Rue Montorgueil) é um desvio opcional após o Louvre; só realizar se houver folga, sem atrasar o almoço ou Notre-Dame.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mus%C3%A9e+du+Louvre%2C+Paris&amp;destination=Pont+Neuf%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Louvre → Pont Neuf</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mus%C3%A9e+du+Louvre+Paris&amp;destination=Stohrer+51+Rue+Montorgueil+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Louvre → Stohrer</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Stohrer+51+Rue+Montorgueil+Paris&amp;destination=Pont+Neuf+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Stohrer → Pont Neuf</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:30" data-fim="13:30">
+    <div class="momento-hora">12h30<small>13h30</small></div>
+    <div class="momento-texto">
+      <strong>Almoço em Saint-Germain</strong><details>
+<summary>Detalhes e links</summary><p>Brasserie, creperia ou refeição rápida
+  conforme a disponibilidade.</p><p>Alternativas gastronômicas: galettes,
+  croque-monsieur, quiches ou pratos franceses.</p></details><p class="discreto">Alternativa ao almoço: crepe no Au P’tit Grec, 68 Rue Mouffetard (levar dinheiro em espécie; confirmar política de pagamento). Desvio pelo Quartier Latin, não uma parada extra obrigatória. Yann Couvreur, 194 Rue Saint-Jacques, opcional apenas se estiver nessa região e houver tempo.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pont+Neuf%2C+Paris&amp;destination=Saint-Germain-des-Pr%C3%A9s%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pont Neuf → Saint-Germain</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pont+Neuf+Paris&amp;destination=Au+P%E2%80%99tit+Grec+68+Rue+Mouffetard+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pont Neuf → Au P’tit Grec</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Au+P%E2%80%99tit+Grec+68+Rue+Mouffetard+Paris&amp;destination=Yann+Couvreur+194+Rue+Saint-Jacques+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Au P’tit Grec → Yann Couvreur</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Au+P%E2%80%99tit+Grec+68+Rue+Mouffetard+Paris&amp;destination=Notre-Dame+de+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Creperia → Notre-Dame</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Yann+Couvreur+194+Rue+Saint-Jacques+Paris&amp;destination=Notre-Dame+de+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Yann Couvreur → Notre-Dame</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:30" data-fim="14:15">
+    <div class="momento-hora">13h30<small>14h15</small></div>
+    <div class="momento-texto">
+      <strong>Catedral de Notre-Dame</strong><details>
+<summary>Detalhes e links</summary><p>Visitação interna conforme acesso e tempo de fila.
+  Fotografias da fachada e arredores.</p><div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Notre+Dame+de+Paris" target="_blank" rel="noopener">
+    Google Maps</a>
+<a class="botao-mapa botao" href="https://www.notredamedeparis.fr/" target="_blank" rel="noopener">
+    Site oficial</a>
+</div></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Saint-Germain-des-Pr%C3%A9s%2C+Paris&amp;destination=Notre-Dame+de+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Saint-Germain → Notre-Dame</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:15" data-fim="15:30">
+    <div class="momento-hora">14h15<small>15h30</small></div>
+    <div class="momento-texto">
+      <strong>Saint-Germain-des-Prés e Citypharma</strong><details>
+<summary>Detalhes e links</summary><p>Conhecer as ruas históricas do bairro
+  e realizar as compras de dermocosméticos.</p><p><strong>Citypharma:</strong>
+  26 Rue du Four, Paris.</p><p>Pesquisar marcas francesas, kits, séruns,
+  protetores solares e produtos antienvelhecimento.</p><div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Saint+Germain+des+Pres+Paris" target="_blank" rel="noopener">
+    Saint-Germain</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Citypharma+26+Rue+du+Four+Paris" target="_blank" rel="noopener">
+    Citypharma</a>
+<a class="botao-mapa botao" href="https://www.pharmacie-citypharma.fr/" target="_blank" rel="noopener">
+    Site da farmácia</a>
+</div><p class="discreto">
+    Saint-Germain-des-Prés é diferente de Saint-Germain-en-Laye,
+    cidade ligada à origem do clube PSG.
+  </p></details><p class="discreto">Pierre Hermé, 72 Rue Bonaparte, parada opcional de confeitaria no bairro, sem comprometer Citypharma ou a Torre Eiffel.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Notre-Dame+de+Paris&amp;destination=Citypharma%2C+26+Rue+du+Four%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Notre-Dame → Citypharma</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Citypharma+26+Rue+du+Four+Paris&amp;destination=Pierre+Herm%C3%A9+72+Rue+Bonaparte+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Citypharma → Pierre Hermé</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pierre+Herm%C3%A9+72+Rue+Bonaparte+Paris&amp;destination=Le+Nesle+22+Rue+Dauphine+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pierre Hermé → Le Nesle</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pierre+Herm%C3%A9+72+Rue+Bonaparte+Paris&amp;destination=Place+du+Trocadero+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Pierre Hermé → Trocadéro</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">15h30 – 16h00 | opcional</div>
+    <div class="momento-texto">
+      <strong>Matilda Cake — Brasserie Le Nesle</strong><details>
+<summary>Detalhes e links</summary><p>Experimentar o famoso bolo de chocolate,
+  compartilhando uma porção entre o grupo.</p><p><strong>Reserva ainda não confirmada.</strong></p><p>Confirmar se o restaurante permite o consumo
+  apenas da sobremesa.</p><a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Le+Nesle+22+Rue+Dauphine+Paris" target="_blank" rel="noopener">
+  Google Maps</a></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Citypharma%2C+26+Rue+du+Four%2C+Paris&amp;destination=Le+Nesle%2C+22+Rue+Dauphine%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Citypharma → Le Nesle</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Citypharma%2C+26+Rue+du+Four%2C+Paris&amp;destination=La+Grande+%C3%89picerie%2C+Rue+de+S%C3%A8vres%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Citypharma → Grande Épicerie · alternativa</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:00" data-fim="16:45">
+    <div class="momento-hora">16h<small>16h45</small></div>
+    <div class="momento-texto">
+      <strong>Deslocamento para o Trocadéro</strong><details>
+<summary>Detalhes e links</summary><p>Metrô como primeira opção ou Uber Van
+  caso haja cansaço ou muitas sacolas.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Citypharma+Paris&amp;destination=Place+du+Trocadero+Paris&amp;travelmode=transit" target="_blank" rel="noopener">
+  Rota para Trocadéro</a></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Le+Nesle%2C+22+Rue+Dauphine%2C+Paris&amp;destination=Place+du+Trocad%C3%A9ro%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Le Nesle → Trocadéro</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Citypharma%2C+26+Rue+du+Four%2C+Paris&amp;destination=Place+du+Trocad%C3%A9ro%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Citypharma → Trocadéro · sem bolo</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=La+Grande+%C3%89picerie%2C+Rue+de+S%C3%A8vres%2C+Paris&amp;destination=Place+du+Trocad%C3%A9ro%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Épicerie → Trocadéro</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Le+Nesle%2C+22+Rue+Dauphine%2C+Paris&amp;destination=Place+du+Trocad%C3%A9ro%2C+Paris&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Uber Van · se necessário</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Citypharma%2C+26+Rue+du+Four%2C+Paris&amp;destination=Place+du+Trocad%C3%A9ro%2C+Paris&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Uber Van desde Citypharma</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=La+Grande+%C3%89picerie%2C+Rue+de+S%C3%A8vres%2C+Paris&amp;destination=Place+du+Trocad%C3%A9ro%2C+Paris&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Uber Van desde Épicerie</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:45" data-fim="18:30">
+    <div class="momento-hora">16h45<small>18h30</small></div>
+    <div class="momento-texto">
+      <strong>Torre Eiffel e Trocadéro</strong><details>
+<summary>Detalhes e links</summary><p>
+    Visita exclusivamente externa,
+    sem ingresso para subida.
+  </p><p>Nosso objetivo será aproveitar a transição
+  do final da tarde para a iluminação noturna.</p><ul>
+<li>Place du Trocadéro.</li>
+<li>Fotografias panorâmicas da Torre Eiffel.</li>
+<li>Avenue de Camoëns, se houver disposição.</li>
+<li>Pont d'Iéna.</li>
+<li>Base da Torre Eiffel.</li>
+<li>Contemplar a iluminação da torre.</li>
+</ul><div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Place+du+Trocadero+Paris" target="_blank" rel="noopener">
+    Trocadéro</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Avenue+de+Camoens+Paris" target="_blank" rel="noopener">
+    Avenue de Camoëns</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Tour+Eiffel+Paris" target="_blank" rel="noopener">
+    Torre Eiffel</a>
+</div></details><p class="discreto">Se não fizermos a foto na quinta, encaixar Rue de l’Université somente se houver margem antes do embarque.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Place+du+Trocad%C3%A9ro%2C+Paris&amp;destination=Tour+Eiffel%2C+Paris&amp;travelmode=walking&amp;waypoints=Pont+d%E2%80%99I%C3%A9na%2C+Paris" target="_blank" rel="noopener">🚶 Trocadéro → Torre Eiffel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Place+du+Trocad%C3%A9ro%2C+Paris&amp;destination=Tour+Eiffel%2C+Paris&amp;travelmode=walking&amp;waypoints=Avenue+de+Camo%C3%ABns%2C+Paris%7CPont+d%E2%80%99I%C3%A9na%2C+Paris" target="_blank" rel="noopener">🚶 Via Avenue de Camoëns · opcional</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tour+Eiffel+Paris&amp;destination=228+Rue+de+l%E2%80%99Universit%C3%A9%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Torre → ponto de foto</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=228+Rue+de+l%E2%80%99Universit%C3%A9%2C+Paris&amp;destination=Vedettes+de+Paris+Port+de+Suffren&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Ponto de foto → embarque</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">18h30 – 19h30 | pretendido</div>
+    <div class="momento-texto">
+      <strong>Passeio noturno pelo Rio Sena</strong><details>
+<summary>Detalhes e links</summary><p>Empresa: Vedettes de Paris.</p><p>Embarque na região do Port de Suffren.</p><p>Apreciar os monumentos, pontes
+  e edifícios iluminados da cidade.</p><p>Preferir embarque flexível, se disponível,
+  e confirmar o horário de retorno.</p><div class="links">
+<a class="botao-mapa botao" href="https://www.vedettesdeparis.fr/" target="_blank" rel="noopener">
+    Site oficial</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Vedettes+de+Paris+Port+de+Suffren" target="_blank" rel="noopener">
+    Local do embarque</a>
+</div></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tour+Eiffel%2C+Paris&amp;destination=Vedettes+de+Paris%2C+Port+de+Suffren%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Torre → embarque Vedettes</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">20h00 | pretendido</div>
+    <div class="momento-texto">
+      <strong>Jantar no Francette</strong><details>
+<summary>Detalhes e links</summary><p>Restaurante flutuante atracado às margens do Sena,
+  próximo ao desembarque do passeio de barco.</p><p>Gastronomia francesa contemporânea,
+  ambiente panorâmico e vista para a Torre Eiffel.</p><p>Pesquisar magret de pato, pratos compartilhados,
+  acompanhamentos e sobremesas.</p><div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Francette+Paris" target="_blank" rel="noopener">
+    Google Maps</a>
+<a class="botao-mapa botao" href="https://fugafamily.com/restaurants/francette" target="_blank" rel="noopener">
+    Restaurante</a>
+<a class="botao-mapa" href="https://www.thefork.pt/restaurante/francette-r711098" target="_blank" rel="noopener">
+    Cardápio e reservas</a>
+</div></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Vedettes+de+Paris%2C+Port+de+Suffren%2C+Paris&amp;destination=Francette%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Desembarque → Francette</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">22h00 | estimativa</div>
+    <div class="momento-texto">
+      <strong>Retorno ao Novotel</strong><details>
+<summary>Detalhes e links</summary><p>Uber Van previsto para evitar caminhada
+  depois de um dia intenso.</p></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Francette%2C+Paris&amp;destination=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Francette → Hotel · Uber Van</a>
+      </div>
+    </div>
+  </li>
+</ol><div class="nota">
+<h3>📡 Radar gastronômico</h3>
+<p>
+    Se o Matilda Cake não estiver disponível,
+    antecipar a saída para a Torre Eiffel.
+  </p>
+<p>
+    A Grande Épicerie permanece como alternativa
+    de compras gastronômicas, somente se houver
+    tempo suficiente. Não fazer as duas paradas
+    se isso comprometer o restante da programação.
+  </p>
+</div><div class="nota">
+  O café da manhã não deve comprometer o ingresso do Louvre.
+  Confirmar os horários de abertura. Se houver fila longa,
+  escolher imediatamente a padaria.
+</div>
+<div class="nota">
+<h4>🚇 Logística do sábado</h4>
+<p>Hotel → Louvre: metrô.</p>
+<p>Louvre → Pont Neuf → Saint-Germain →
+  Notre-Dame → Citypharma: caminhadas por etapas.</p>
+<p>Saint-Germain → Trocadéro: metrô ou Uber Van.</p>
+<p>Trocadéro → Torre Eiffel → Embarque → Francette:
+  caminhada, com pausas.</p>
+<p>Francette → Hotel: Uber Van.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Musee+du+Louvre&amp;destination=Citypharma+Paris&amp;waypoints=Pont+Neuf+Paris%7CNotre+Dame+de+Paris&amp;travelmode=walking" target="_blank" rel="noopener">
+  Mapa do centro histórico</a>
+</div>
+<div class="nota">
+<strong>Prioridades do dia:</strong>
+  Louvre, Notre-Dame, Citypharma, Torre Eiffel,
+  passeio pelo Sena e Francette.
+  Em caso de atrasos, retirar as paradas opcionais,
+  evitando reduzir o tempo da Torre Eiffel.
+</div>
+</div>
+</article>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>Saída do hotel</span></label>
+<label><input type="checkbox"><span>Café da manhã francês próximo ao Louvre</span></label>
+<label><input type="checkbox"><span>Museu do Louvre — visita interna</span></label>
+<label><input type="checkbox"><span>Pont Neuf e margem do Sena</span></label>
+<label><input type="checkbox"><span>Almoço em Saint-Germain</span></label>
+<label><input type="checkbox"><span>Catedral de Notre-Dame</span></label>
+<label><input type="checkbox"><span>Saint-Germain-des-Prés e Citypharma</span></label>
+<label><input type="checkbox"><span>Matilda Cake — Brasserie Le Nesle</span></label>
+<label><input type="checkbox"><span>Deslocamento para o Trocadéro</span></label>
+<label><input type="checkbox"><span>Torre Eiffel e Trocadéro</span></label>
+<label><input type="checkbox"><span>Passeio noturno pelo Rio Sena</span></label>
+<label><input type="checkbox"><span>Jantar no Francette</span></label>
+<label><input type="checkbox"><span>Retorno ao Novotel</span></label></details><p data-contador></p><progress></progress></section>
+<!-- DIA 10 -->
+<section class="bloco checklist" id="dia-2027-01-10">
+<article>
+<header><div class="rotulo">DIA 04 • DOMINGO • 10/01</div>
+<h2>👑 Versalhes e compras</h2>
+<p>História francesa, compras e jantar no Beaugrenelle.</p>
+</header>
+<div>
+<div class="etiquetas">
+<span class="etiqueta">🚆 RER C</span>
+<span class="etiqueta">🏰 Versalhes</span>
+<span class="etiqueta">🛍️ Beaugrenelle</span>
+<span class="etiqueta">📡 Radar Montmartre</span>
+</div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="07:00" data-fim="08:00">
+    <div class="momento-hora">7h</div>
+    <div class="momento-texto">
+      <strong>Café Beaugrenelle</strong><details>
+<summary>Detalhes e links</summary><p>Café da manhã tradicional com croissant,
+  tartine, bebida quente, suco e opção de omelete.</p><p>Confirmar o horário de abertura no domingo.
+  Se necessário, escolher uma padaria próxima.</p><a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Cafe+Beaugrenelle+Paris" target="_blank" rel="noopener">
+  Google Maps</a></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Caf%C3%A9+Beaugrenelle%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Café Beaugrenelle</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="08:00" data-fim="12:00">
+    <div class="momento-hora">8h</div>
+    <div class="momento-texto">
+      <strong>Deslocamento para Versalhes</strong><details>
+<summary>Detalhes e links</summary><p>Caminhada até a estação Javel.</p><p>
+<span class="etiqueta rerc">C</span>
+    RER C sentido Versailles Château–Rive Gauche.
+  </p><p>Após o desembarque, caminhada até o palácio.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel&amp;destination=Chateau+de+Versailles&amp;travelmode=transit" target="_blank" rel="noopener">
+  Rota para Versalhes</a></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Caf%C3%A9+Beaugrenelle%2C+Paris&amp;destination=Gare+de+Javel%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Café → Javel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Gare+de+Javel%2C+Paris&amp;destination=Versailles+Ch%C3%A2teau+Rive+Gauche&amp;travelmode=transit" target="_blank" rel="noopener">🚆 Javel → Versalhes · RER C</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">09h00 – 11h45 | horário pretendido</div>
+    <div class="momento-texto">
+      <strong>Palácio de Versalhes</strong><details>
+<summary>Detalhes e links</summary><ul>
+<li>Galeria dos Espelhos.</li>
+<li>Apartamentos reais.</li>
+<li>Capela Real, conforme acesso.</li>
+<li>Fachada e jardins principais.</li>
+</ul><p>Priorizar o palácio principal.
+  O domínio de Trianon não está previsto.</p><div class="links">
+<a class="botao-mapa botao" href="https://en.chateauversailles.fr/" target="_blank" rel="noopener">
+    Site oficial e ingressos</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Chateau+de+Versailles" target="_blank" rel="noopener">
+    Google Maps</a>
+</div></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Versailles+Ch%C3%A2teau+Rive+Gauche&amp;destination=Ch%C3%A2teau+de+Versailles&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → Palácio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:00" data-fim="13:00">
+    <div class="momento-hora">12h<small>13h</small></div>
+    <div class="momento-texto">
+      <strong>Almoço em Versalhes</strong><details>
+<summary>Detalhes e links</summary><p>Escolher uma brasserie, padaria ou restaurante
+  próximo ao palácio.</p><p>Opções: baguete recheada, quiche,
+  galette francesa ou prato do dia.</p></details>
+      <p>Restaurante a escolher perto do palácio</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:00" data-fim="14:30">
+    <div class="momento-hora">13h<small>14h30</small></div>
+    <div class="momento-texto">
+      <strong>Retorno a Paris</strong><details>
+<summary>Detalhes e links</summary><p>RER C até Javel e caminhada ao hotel.</p><p>Breve descanso antes das compras.</p></details>
+      <p>Partir do restaurante escolhido até a estação</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ch%C3%A2teau+de+Versailles&amp;destination=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚆 Versalhes → Hotel · RER C</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:30" data-fim="19:30">
+    <div class="momento-hora">15h30<small>19h30</small></div>
+    <div class="momento-texto">
+      <strong>Shopping Beaugrenelle</strong><details>
+<summary>Detalhes e links</summary><p>Nosso principal centro de compras em Paris,
+  praticamente ao lado do hotel.</p><ul>
+<li>Aroma-Zone — prioridade.</li>
+<li>Galeries Lafayette.</li>
+<li>Sephora.</li>
+<li>Moda francesa e acessórios.</li>
+<li>Lojas de calçados e roupas.</li>
+<li>Chocolates e presentes.</li>
+<li>Cosméticos e perfumaria.</li>
+</ul><div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Beaugrenelle+Paris" target="_blank" rel="noopener">
+    Google Maps</a>
+<a class="botao-mapa botao" href="https://beaugrenelle-paris.com/" target="_blank" rel="noopener">
+    Diretório oficial de lojas</a>
+</div></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Beaugrenelle+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Beaugrenelle</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:00" data-fim="21:30">
+    <div class="momento-hora">20h</div>
+    <div class="momento-texto">
+      <strong>Jantar de despedida no Beaugrenelle</strong><details>
+<summary>Detalhes e links</summary><p>Escolher um dos restaurantes do shopping
+  conforme o cardápio, preferência e disponibilidade.</p><p>Possibilidades: pratos franceses,
+  hambúrgueres, massas ou crepes.</p><p>Confirmar o horário de funcionamento
+  dos restaurantes no domingo.</p></details>
+      <p>Dentro do shopping</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="21:30" data-fim="24:00">
+    <div class="momento-hora">21h30</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel</strong><details>
+<summary>Detalhes e links</summary><p>Organizar as malas para a viagem a Lisboa.</p></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Beaugrenelle+Paris&amp;destination=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Beaugrenelle → Hotel</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<!-- RADAR MONTMARTRE -->
+<div class="nota">
+<h3>📡 Radar de oportunidade — Montmartre</h3>
+<p>
+Montmartre, Sacré-Cœur e Place du Tertre não são
+compromissos obrigatórios da programação.
+</p>
+<p>
+O domingo é a melhor oportunidade para encaixá-los,
+saindo de Versalhes diretamente para Montmartre,
+sem retornar primeiro ao hotel.
+</p>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="09:00" data-fim="11:45">
+    <div class="momento-hora">9h<small>11h45</small></div>
+    <div class="momento-texto">
+      <strong>Palácio de Versalhes</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Versailles+Ch%C3%A2teau+Rive+Gauche&amp;destination=Ch%C3%A2teau+de+Versailles&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → Palácio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:00" data-fim="13:00">
+    <div class="momento-hora">12h</div>
+    <div class="momento-texto">
+      <strong>Almoço</strong>
+      <p>Almoço nas proximidades</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:00" data-fim="14:15">
+    <div class="momento-hora">13h</div>
+    <div class="momento-texto">
+      <strong>Deslocamento para Montmartre</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ch%C3%A2teau+de+Versailles&amp;destination=Basilique+du+Sacr%C3%A9-C%C5%93ur%2C+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚆 Versalhes → Montmartre</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento opcional" data-inicio="14:15" data-fim="16:00">
+    <div class="momento-hora">14h15<small>16h</small></div>
+    <div class="momento-texto">
+      <strong>Sacré-Cœur; Place du Tertre opcional, se houver tempo</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Funiculaire+de+Montmartre&amp;destination=Basilique+du+Sacr%C3%A9-C%C5%93ur%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Funicular → Sacré-Cœur</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Basilique+du+Sacr%C3%A9-C%C5%93ur%2C+Paris&amp;destination=Place+du+Tertre%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Sacré-Cœur → Tertre</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Place+du+Tertre+Paris&amp;destination=Beaugrenelle+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Tertre → Beaugrenelle</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:00" data-fim="17:00">
+    <div class="momento-hora">16h<small>17h</small></div>
+    <div class="momento-texto">
+      <strong>Deslocamento para Beaugrenelle<p class="discreto">Se visitar Place du Tertre, partir de lá; caso contrário, sair da região do Sacré-Cœur.</p></strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Place+du+Tertre%2C+Paris&amp;destination=Beaugrenelle+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Montmartre → Beaugrenelle</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Place+du+Tertre+Paris&amp;destination=Beaugrenelle+Paris&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Place du Tertre → Beaugrenelle</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:00" data-fim="19:30">
+    <div class="momento-hora">17h<small>19h30</small></div>
+    <div class="momento-texto">
+      <strong>Compras</strong>
+      <p>Dentro do shopping</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:00" data-fim="24:00">
+    <div class="momento-hora">20h</div>
+    <div class="momento-texto">
+      <strong>Jantar no shopping</strong>
+      <p>Dentro do shopping</p>
+    </div>
+  </li>
+</ol>
+<h4>Como decidir?</h4>
+<ul>
+<li>Verificar a disposição física do grupo.</li>
+<li>Considerar as condições climáticas.</li>
+<li>Verificar se Versalhes terminou no horário.</li>
+<li>Aceitar a redução do tempo de compras.</li>
+<li>Usar o funicular para evitar as escadarias.</li>
+</ul>
+<p>
+Montmartre não está no caminho direto entre Versalhes
+e o hotel. Trata-se de um desvio opcional.
+</p>
+<div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Chateau+de+Versailles&amp;destination=Sacre+Coeur+Paris&amp;travelmode=transit" target="_blank" rel="noopener">
+  Versalhes → Montmartre</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Basilique+du+Sacre+Coeur+Paris" target="_blank" rel="noopener">
+  Sacré-Cœur</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Place+du+Tertre+Paris" target="_blank" rel="noopener">
+  Place du Tertre</a>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Funiculaire+de+Montmartre" target="_blank" rel="noopener">
+  Funicular</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Sacre+Coeur+Paris&amp;destination=Beaugrenelle+Paris&amp;travelmode=transit" target="_blank" rel="noopener">
+  Montmartre → Beaugrenelle</a>
+</div>
+<p>
+<strong>Alternativa gastronômica:</strong>
+Bouillon Pigalle, apenas se a visita a Montmartre
+permitir e sem prejudicar o jantar no shopping.
+</p>
+</div>
+<div class="nota">
+<h4>🚆 Logística do domingo</h4>
+<p>Hotel → Javel: caminhada.</p>
+<p>Javel → Versalhes: RER C.</p>
+<p>Versalhes → Paris: RER C.</p>
+<p>Hotel → Beaugrenelle: caminhada.</p>
+<p>Montmartre: deslocamento adicional, se realizado.</p>
+</div>
+</div>
+</article>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>Café Beaugrenelle</span></label>
+<label><input type="checkbox"><span>Deslocamento para Versalhes</span></label>
+<label><input type="checkbox"><span>Palácio de Versalhes</span></label>
+<label><input type="checkbox"><span>Almoço em Versalhes</span></label>
+<label><input type="checkbox"><span>Retorno a Paris</span></label>
+<label><input type="checkbox"><span>Shopping Beaugrenelle</span></label>
+<label><input type="checkbox"><span>Jantar de despedida no Beaugrenelle</span></label>
+<label><input type="checkbox"><span>Retorno ao hotel</span></label></details><p data-contador></p><progress></progress></section>
+<!-- DIA 11 -->
+<section class="bloco checklist" id="dia-2027-01-11">
+<article>
+<header><div class="rotulo">DIA 05 • SEGUNDA-FEIRA • 11/01</div>
+<h2>✈️ Au revoir, Paris!</h2>
+<p>Último café francês e embarque para Lisboa.</p>
+</header>
+<div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="08:30" data-fim="09:30">
+    <div class="momento-hora">8h30</div>
+    <div class="momento-texto">
+      <strong>Café Beaugrenelle</strong><details>
+<summary>Detalhes e links</summary><p>Último café da manhã tradicional francês.</p></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Caf%C3%A9+Beaugrenelle%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Café Beaugrenelle</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:30" data-fim="10:45">
+    <div class="momento-hora">9h30</div>
+    <div class="momento-texto">
+      <strong>Tempo livre próximo ao hotel</strong><details>
+<summary>Detalhes e links</summary><p>Últimas compras, caminhada curta pela margem
+  do Sena ou organização das malas.</p><p>Evitar deslocamentos longos.</p></details>
+      <p>Arredores do hotel, a pé</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:45" data-fim="11:15">
+    <div class="momento-hora">10h45</div>
+    <div class="momento-texto">
+      <strong>Check-out</strong><details>
+<summary>Detalhes e links</summary><p>Conferir documentos, pertences e bagagens.</p></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Caf%C3%A9+Beaugrenelle%2C+Paris&amp;destination=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Café → Hotel (se ainda estiver fora)</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:15" data-fim="15:20">
+    <div class="momento-hora">11h15</div>
+    <div class="momento-texto">
+      <strong>Saída para o aeroporto de Orly</strong><details>
+<summary>Detalhes e links</summary><p>Táxi Van com capacidade suficiente
+  para cinco passageiros e bagagens.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel&amp;destination=Paris+Orly+Airport&amp;travelmode=driving" target="_blank" rel="noopener">
+  Rota para Orly</a></details>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=A%C3%A9roport+Paris+Orly&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Hotel → Orly · táxi Van</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">12h00 – 12h30 | estimativa</div>
+    <div class="momento-texto">
+      <strong>Chegada ao aeroporto</strong><details>
+<summary>Detalhes e links</summary><p>Despacho das malas, segurança e lanche.</p></details>
+      <p>Dentro do aeroporto</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:20" data-fim="24:00">
+    <div class="momento-hora">15h20</div>
+    <div class="momento-texto">
+      <strong>Voo para Lisboa</strong><details>
+<summary>Detalhes e links</summary><p>Próxima etapa da nossa Eurotrip.</p></details>
+      <p>✈ Orly → Lisboa</p>
+    </div>
+  </li>
+</ol>
+</div>
+</article>
+<details class="checklist">
+<summary>Checklist do dia</summary>
+<label><input type="checkbox"><span>Café Beaugrenelle</span></label>
+<label><input type="checkbox"><span>Tempo livre próximo ao hotel</span></label>
+<label><input type="checkbox"><span>Check-out</span></label>
+<label><input type="checkbox"><span>Saída para o aeroporto de Orly</span></label>
+<label><input type="checkbox"><span>Chegada ao aeroporto</span></label>
+<label><input type="checkbox"><span>Voo para Lisboa</span></label></details><p data-contador></p><progress></progress></section>
+<!-- GASTRONOMIA -->
+<section class="bloco" id="gastronomia">
+<h2>🥐 Guia gastronômico de Paris</h2>
+<div class="tabela-rolagem"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Café da manhã</th>
+<th>Almoço</th>
+<th>Jantar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07/01</td>
+<td>Florença</td>
+<td>Lanche de viagem</td>
+<td>Champs-Élysées ou hotel</td>
+</tr>
+<tr>
+<td>08/01</td>
+<td>Merci Jérôme ou supermercado</td>
+<td>Disney</td>
+<td>Piquenique francês</td>
+</tr>
+<tr>
+<td>09/01</td>
+<td>Café Marly ou Maison Kayser</td>
+<td>Saint-Germain</td>
+<td>Francette</td>
+</tr>
+<tr>
+<td>10/01</td>
+<td>Café Beaugrenelle</td>
+<td>Versalhes</td>
+<td>Beaugrenelle</td>
+</tr>
+<tr>
+<td>11/01</td>
+<td>Café Beaugrenelle</td>
+<td>Lanche de viagem</td>
+<td>Lisboa</td>
+</tr>
+</tbody>
+</table></div>
+<div class="grade" style="margin-top:18px">
+<div class="cartao">
+<h3>☕ Café da manhã francês</h3>
+<ul>
+<li>Croissant au beurre.</li>
+<li>Pain au chocolat.</li>
+<li>Tartine com manteiga e geleia.</li>
+<li>Café crème.</li>
+<li>Chocolate quente.</li>
+<li>Suco de laranja natural.</li>
+</ul>
+</div>
+<div class="cartao">
+<h3>🍽️ Pratos franceses</h3>
+<ul>
+<li>Magret de canard.</li>
+<li>Boeuf bourguignon.</li>
+<li>Confit de canard.</li>
+<li>Escargots.</li>
+<li>Steak-frites.</li>
+<li>Sopa de cebola gratinada.</li>
+<li>Galettes e crepes.</li>
+</ul>
+</div>
+<div class="cartao">
+<h3>🍰 Sobremesas</h3>
+<ul>
+<li>Matilda Cake, se confirmado.</li>
+<li>Galette des Rois.</li>
+<li>Macarons.</li>
+<li>Éclair.</li>
+<li>Crème brûlée.</li>
+<li>Profiteroles.</li>
+</ul>
+</div>
+<div class="cartao">
+<h3>🍷 Vinhos franceses</h3>
+<ul>
+<li>Côtes du Rhône.</li>
+<li>Bordeaux Supérieur.</li>
+<li>Beaujolais-Villages.</li>
+<li>Crémant de Bourgogne.</li>
+</ul>
+<p>Degustação reservada aos adultos.</p>
+</div>
+</div>
+<h3>Restaurantes e alternativas gastronômicas</h3>
+<div class="grade">
+<div class="cartao">
+<h3>Francette</h3>
+<p>Jantar prioritário de sábado, após o Sena.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Francette+Paris" target="_blank" rel="noopener">
+  Localização</a>
+</div>
+<div class="cartao">
+<h3>Brasserie Le Nesle</h3>
+<p>Matilda Cake. Aguardando confirmação.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Le+Nesle+Paris" target="_blank" rel="noopener">
+  Localização</a>
+</div>
+<div class="cartao">
+<h3>Bouillon Chartier</h3>
+<p>Alternativa de gastronomia francesa tradicional,
+  sem horário obrigatório.</p>
+<a class="botao-mapa botao" href="https://www.bouillon-chartier.com/" target="_blank" rel="noopener">
+  Cardápios</a>
+</div>
+<div class="cartao">
+<h3>Bouillon Pigalle</h3>
+<p>Alternativa caso Montmartre seja incluído.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Bouillon+Pigalle" target="_blank" rel="noopener">
+  Localização</a>
+</div>
+</div>
+<div class="nota"><h3>Radar gastronômico — novas oportunidades</h3><p>Quinta: Ladurée na Champs-Élysées. Sábado: Stohrer após Louvre (desvio); Au P’tit Grec como almoço alternativo, Yann Couvreur se estiver no Quartier Latin; Pierre Hermé junto a Saint-Germain. Croissant de boulangerie nos cafés da manhã (~€ 1,40, referência). Não acumular paradas: preservar Louvre, Notre-Dame, Citypharma, Torre Eiffel, Sena e Francette.</p><p>Endereços e horários: <a href="https://stohrer.fr/nos-boutiques/" target="_blank" rel="noopener">Stohrer</a> · <a href="https://www.pierreherme.com/nos-boutiques/" target="_blank" rel="noopener">Pierre Hermé</a> · <a href="https://www.yanncouvreur.com/pages/boutiques" target="_blank" rel="noopener">Yann Couvreur</a> · <a href="https://laduree.com/pages/store/laduree-paris-champs-elysees" target="_blank" rel="noopener">Ladurée</a>.</p></div></section>
+<!-- SUPERMERCADOS -->
+<section class="bloco" id="supermercados">
+<h2>🛒 Supermercados e padarias</h2>
+<div class="grade">
+<div class="cartao">
+<h3>Monoprix Beaugrenelle</h3>
+<p>Supermercado prioritário para água,
+  lanches, vinhos, queijos, frios,
+  chocolates e refeições prontas.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Monoprix+Beaugrenelle+Paris" target="_blank" rel="noopener">
+  Localização</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Monoprix+Beaugrenelle%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Monoprix</a></div>
+<div class="cartao">
+<h3>Franprix</h3>
+<p>Alternativa para pequenas compras de conveniência.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Franprix+near+Novotel+Paris+Centre+Tour+Eiffel" target="_blank" rel="noopener">
+  Buscar unidade próxima</a>
+</div>
+<div class="cartao">
+<h3>Carrefour City</h3>
+<p>Alternativa para água, bebidas,
+  sanduíches e alimentos.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Carrefour+City+near+Novotel+Paris+Centre+Tour+Eiffel" target="_blank" rel="noopener">
+  Buscar unidade próxima</a>
+</div>
+<div class="cartao">
+<h3>Merci Jérôme</h3>
+<p>Padaria para croissants, baguetes,
+  pain au chocolat e sanduíches.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Merci+Jerome+Rue+Linois+Paris" target="_blank" rel="noopener">
+  Localização</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Novotel+Paris+Centre+Tour+Eiffel%2C+Paris&amp;destination=Merci+J%C3%A9r%C3%B4me+Rue+Linois%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → padaria</a></div>
+<div class="cartao">
+<h3>La Grande Épicerie</h3>
+<p>Supermercado gourmet na Rue de Sèvres.</p>
+<p>Visita opcional para temperos diferenciados,
+  chocolates, mostardas e produtos franceses.</p>
+<div class="links">
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=La+Grande+Epicerie+Rue+de+Sevres" target="_blank" rel="noopener">
+    Localização</a>
+<a class="botao-mapa botao" href="https://www.lagrandeepicerie.com/" target="_blank" rel="noopener">
+    Site oficial</a>
+</div>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Citypharma%2C+26+Rue+du+Four%2C+Paris&amp;destination=La+Grande+%C3%89picerie%2C+Rue+de+S%C3%A8vres%2C+Paris&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Citypharma → Épicerie</a></div>
+</div>
+<div class="nota">
+  Priorizar a compra dos temperos e chocolates
+  nos supermercados próximos ao hotel.
+  A Grande Épicerie não deve comprometer os passeios
+  prioritários de sábado.
+</div>
+</section>
+<!-- COMPRAS -->
+<section class="bloco" id="compras">
+<h2>🛍️ Guia de compras de Paris</h2>
+<div class="grade">
+<div class="cartao">
+<h3>Citypharma</h3>
+<p><strong>Sábado, 09/01.</strong></p>
+<ul>
+<li>La Roche-Posay.</li>
+<li>Avène.</li>
+<li>Caudalie.</li>
+<li>Nuxe.</li>
+<li>Bioderma.</li>
+<li>Embryolisse.</li>
+<li>Filorga.</li>
+<li>Vichy, Uriage e SVR.</li>
+</ul>
+<p>Pesquisar kits e tendências cosméticas.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Citypharma+Paris" target="_blank" rel="noopener">
+  Localização</a>
+</div>
+<div class="cartao">
+<h3>Aroma-Zone</h3>
+<p><strong>Domingo, 10/01.</strong></p>
+<ul>
+<li>Séruns de ácido hialurônico.</li>
+<li>Niacinamida.</li>
+<li>Bakuchiol.</li>
+<li>Óleos essenciais.</li>
+<li>Ativos cosméticos.</li>
+<li>Embalagens e acessórios.</li>
+</ul>
+<p>Interesse pessoal e profissional
+  em tendências da cosmética francesa.</p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Aroma+Zone+Beaugrenelle" target="_blank" rel="noopener">
+  Localização</a>
+</div>
+<div class="cartao">
+<h3>Perfumes franceses</h3>
+<ul>
+<li>Fragonard.</li>
+<li>Guerlain.</li>
+<li>Dior.</li>
+<li>Chanel.</li>
+<li>Yves Saint Laurent.</li>
+</ul>
+<p>Fragonard como visita opcional.</p>
+</div>
+<div class="cartao">
+<h3>Moda e acessórios</h3>
+<ul>
+<li>Longchamp.</li>
+<li>Lacoste.</li>
+<li>Veja.</li>
+<li>Salomon.</li>
+<li>Sandro e Maje.</li>
+<li>Uniqlo.</li>
+<li>Galeries Lafayette.</li>
+</ul>
+<p>Aproveitar oportunidades das liquidações.</p>
+</div>
+<div class="cartao">
+<h3>🍫 Chocolates franceses</h3>
+<ul>
+<li>Valrhona.</li>
+<li>Michel Cluizel.</li>
+<li>Poulain.</li>
+<li>La Maison du Chocolat.</li>
+<li>Le Chocolat Alain Ducasse.</li>
+</ul>
+<p>Comprar para presentes,
+  consumo e confeitaria no Brasil.</p>
+</div>
+<div class="cartao">
+<h3>🌿 Temperos para cozinhar no Brasil</h3>
+<ul>
+<li><strong>Herbes de Provence:</strong>
+    carnes, frango e legumes.</li>
+<li><strong>Piment d'Espelette:</strong>
+    peixes, camarão e carnes.</li>
+<li><strong>Fleur de Sel de Guérande:</strong>
+    finalização de pratos.</li>
+<li><strong>Mostarda Dijon:</strong>
+    marinadas e molhos.</li>
+<li><strong>Mostarda à l'Ancienne:</strong>
+    carnes e molhos cremosos.</li>
+<li><strong>Quatre Épices:</strong>
+    ensopados e carnes.</li>
+<li><strong>Bouquet Garni:</strong>
+    caldos e boeuf bourguignon.</li>
+<li><strong>Estragão:</strong>
+    molho béarnaise e frango.</li>
+<li>Mistura de cinco pimentas.</li>
+<li>Vinagre de framboesa.</li>
+<li>Sal trufado.</li>
+<li>Baunilha para confeitaria.</li>
+</ul>
+</div>
+</div>
+<div class="nota">
+<strong>Estratégia:</strong>
+  Citypharma, Aroma-Zone, Beaugrenelle,
+  chocolates e ingredientes gastronômicos.
+  Primark e compras em maior volume ficam para Lisboa.
+</div>
+<div class="nota">
+<strong>Tax Free:</strong>
+  consultar as condições nas lojas e guardar
+  os documentos necessários para a validação
+  na saída definitiva da União Europeia.
+</div>
+<div class="nota">
+<strong>Alimentos para o Brasil:</strong>
+  priorizar produtos industrializados,
+  lacrados e rotulados. Verificar as exigências
+  sanitárias e aduaneiras antes da compra.
+</div>
+</section>
+<!-- TRANSPORTES -->
+<section class="bloco" id="transportes">
+<h2>🚇 Transportes em Paris</h2>
+<div class="tabela-rolagem"><table>
+<thead>
+<tr>
+<th>Dia</th>
+<th>Transporte principal</th>
+<th>Retorno</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07/01</td>
+<td>Táxi Van, caminhada e metrô opcional</td>
+<td>Uber Van, se necessário</td>
+</tr>
+<tr>
+<td>08/01</td>
+<td>Metrô 6 e RER A</td>
+<td>RER A e metrô 6</td>
+</tr>
+<tr>
+<td>09/01</td>
+<td>Metrô, caminhadas e barco</td>
+<td>Uber Van</td>
+</tr>
+<tr>
+<td>10/01</td>
+<td>RER C e caminhada</td>
+<td>Hotel a pé</td>
+</tr>
+<tr>
+<td>11/01</td>
+<td>Táxi Van</td>
+<td>Aeroporto de Orly</td>
+</tr>
+</tbody>
+</table></div>
+<div class="grade" style="margin-top:18px">
+<div class="cartao"><h3>📱 Aplicativo Île-de-France Mobilités (IDF Mobilités)</h3><p>Baixar antes da viagem. Comprar bilhetes Métro-Train-RER no aplicativo, escolhendo a opção de armazenamento no próprio celular compatível com NFC. Validar aproximando o aparelho do leitor na entrada e na saída quando exigido.</p><p>Preferir um celular por viajante; conferir compatibilidade, manter bateria e configurar os títulos antes de sair. Comprar conforme os trajetos efetivamente realizados, sem quantidade fixa antecipada.</p><a class="botao-mapa botao" href="https://www.iledefrance-mobilites.fr/titres-et-tarifs/supports/telephone" target="_blank" rel="noopener">Instalação e instruções oficiais</a></div>
+<div class="cartao">
+<h3>🚕 Táxi Van</h3>
+<p>Prioridade nos deslocamentos dos aeroportos.</p>
+<p>Confirmar capacidade para cinco viajantes
+  e todas as bagagens.</p>
+<a class="botao-mapa botao" href="https://www.g7.fr/" target="_blank" rel="noopener">
+  G7 Táxis Paris</a>
+</div>
+<div class="cartao">
+<h3>🚗 Uber Van</h3>
+<p>Previsto nos retornos de quinta-feira
+  e sábado, conforme a programação.</p>
+<p>Alternativa adicional em caso de chuva,
+  frio, cansaço ou muitas sacolas.</p>
+</div>
+<div class="cartao">
+<h3>📱 Aplicativos úteis</h3>
+<ul>
+<li>Bonjour RATP.</li>
+<li>Île-de-France Mobilités.</li>
+<li>Google Maps.</li>
+<li>Uber.</li>
+<li>G7 Taxi.</li>
+<li>Disneyland Paris.</li>
+<li>TheFork.</li>
+</ul>
+</div>
+</div>
+<div class="nota">
+  Verificar obras, greves, horários e alterações
+  nas linhas de metrô e RER antes dos deslocamentos.
+</div>
+</section>
+<!-- CHECKLIST INTERATIVO -->
+<section class="bloco checklist" id="checklist">
+<h2>✅ Checklist de Paris 3.1</h2>
+<p>
+Marque as reservas, experiências e compras realizadas.
+A reserva da Disney está inicialmente marcada,
+conforme nossa última atualização do checklist.
+</p>
+<div class="grade">
+<div class="cartao checklist">
+<h3>🎟️ Reservas e preparativos</h3>
+<label><input type="checkbox" checked><span>Disney — dois parques</span></label>
+<label><input type="checkbox"><span>Louvre — sábado pela manhã</span></label>
+<label><input type="checkbox"><span>Versalhes — domingo</span></label>
+<label><input type="checkbox"><span>Passeio pelo Sena — sábado</span></label>
+<label><input type="checkbox"><span>Francette — sábado à noite</span></label>
+<label><input type="checkbox"><span>Confirmar reserva do Matilda Cake</span></label>
+<label><input type="checkbox"><span>Verificar acesso à Notre-Dame</span></label>
+<label><input type="checkbox"><span>Organizar táxis Van</span></label>
+<label><input type="checkbox"><span>Conferir horários de inverno</span></label>
+<label><input type="checkbox"><span>Verificar funcionamento do RER</span></label>
+<label><input type="checkbox"><span>Conferir funcionamento dos cafés</span></label>
+<label><input type="checkbox"><span>Baixar IDF Mobilités, verificar compatibilidade e preparar bilhetes no celular</span></label>
+</div>
+<div class="cartao checklist">
+<h3>🗼 Passeios prioritários</h3>
+<label><input type="checkbox"><span>Arco do Triunfo, se possível</span></label>
+<label><input type="checkbox"><span>Champs-Élysées</span></label>
+<label><input type="checkbox"><span>Disneyland Park</span></label>
+<label><input type="checkbox"><span>Disney Adventure World</span></label>
+<label><input type="checkbox"><span>Louvre — visita interna</span></label>
+<label><input type="checkbox"><span>Mona Lisa</span></label>
+<label><input type="checkbox"><span>Notre-Dame</span></label>
+<label><input type="checkbox"><span>Pont Neuf</span></label>
+<label><input type="checkbox"><span>Saint-Germain-des-Prés</span></label>
+<label><input type="checkbox"><span>Trocadéro</span></label>
+<label><input type="checkbox"><span>Torre Eiffel iluminada</span></label>
+<label><input type="checkbox"><span>Passeio pelo Sena</span></label>
+<label><input type="checkbox"><span>Palácio de Versalhes</span></label>
+<label><input type="checkbox"><span>Galeria dos Espelhos</span></label>
+</div>
+<div class="cartao checklist">
+<h3>📡 Radar de oportunidade</h3>
+<label><input type="checkbox"><span>Avaliar Montmartre no domingo</span></label>
+<label><input type="checkbox"><span>Montmartre</span></label>
+<label><input type="checkbox"><span>Sacré-Cœur</span></label>
+<label><input type="checkbox"><span>Place du Tertre</span></label>
+<label><input type="checkbox"><span>Funicular de Montmartre</span></label>
+<label><input type="checkbox"><span>Loja oficial do PSG</span></label>
+<label><input type="checkbox"><span>Avenue de Camoëns</span></label>
+<label><input type="checkbox"><span>Grande Épicerie</span></label>
+<label><input type="checkbox"><span>Bouillon Chartier</span></label>
+<label><input type="checkbox"><span>Bouillon Pigalle</span></label>
+</div>
+<div class="cartao checklist">
+<h3>🥐 Experiências gastronômicas</h3>
+<label><input type="checkbox"><span>Jantar no Francette</span></label>
+<label><input type="checkbox"><span>Café Beaugrenelle</span></label>
+<label><input type="checkbox"><span>Café próximo ao Louvre</span></label>
+<label><input type="checkbox"><span>Chocolate quente francês</span></label>
+<label><input type="checkbox"><span>Croissant au beurre</span></label>
+<label><input type="checkbox"><span>Pain au chocolat</span></label>
+<label><input type="checkbox"><span>Baguete artesanal</span></label>
+<label><input type="checkbox"><span>Piquenique francês</span></label>
+<label><input type="checkbox"><span>Degustar vinhos franceses</span></label>
+<label><input type="checkbox"><span>Matilda Cake, se possível</span></label>
+<label><input type="checkbox"><span>Galette des Rois</span></label>
+<label><input type="checkbox"><span>Macarons</span></label>
+<label><input type="checkbox"><span>Crepes e galettes</span></label>
+<label><input type="checkbox"><span>Boeuf bourguignon</span></label>
+<label><input type="checkbox"><span>Magret ou confit de canard</span></label>
+<label><input type="checkbox"><span>Escargots</span></label>
+<label><input type="checkbox"><span>Sopa de cebola</span></label>
+<label><input type="checkbox"><span>Crème brûlée</span></label>
+<label><input type="checkbox"><span>Jantar no Beaugrenelle</span></label>
+</div>
+<div class="cartao checklist">
+<h3>🧴 Compras pessoais</h3>
+<label><input type="checkbox"><span>Citypharma</span></label>
+<label><input type="checkbox"><span>Dermocosméticos franceses</span></label>
+<label><input type="checkbox"><span>Aroma-Zone</span></label>
+<label><input type="checkbox"><span>Ativos e tendências cosméticas</span></label>
+<label><input type="checkbox"><span>Perfumes franceses</span></label>
+<label><input type="checkbox"><span>Fragonard, se possível</span></label>
+<label><input type="checkbox"><span>Beaugrenelle</span></label>
+<label><input type="checkbox"><span>Galeries Lafayette</span></label>
+<label><input type="checkbox"><span>Sephora</span></label>
+<label><input type="checkbox"><span>Pesquisar bolsas Longchamp</span></label>
+<label><input type="checkbox"><span>Lacoste e moda francesa</span></label>
+<label><input type="checkbox"><span>Pesquisar Veja e Salomon</span></label>
+<label><input type="checkbox"><span>Souvenirs da Disney</span></label>
+<label><input type="checkbox"><span>Produtos do PSG, se possível</span></label>
+<label><input type="checkbox"><span>Solicitar Tax Free quando aplicável</span></label>
+</div>
+<div class="cartao checklist">
+<h3>🍫 Chocolates e temperos</h3>
+<label><input type="checkbox"><span>Chocolate Valrhona</span></label>
+<label><input type="checkbox"><span>Chocolate Poulain</span></label>
+<label><input type="checkbox"><span>Chocolate Cluizel</span></label>
+<label><input type="checkbox"><span>Chocolates para presentes</span></label>
+<label><input type="checkbox"><span>Herbes de Provence</span></label>
+<label><input type="checkbox"><span>Piment d'Espelette</span></label>
+<label><input type="checkbox"><span>Flor de sal de Guérande</span></label>
+<label><input type="checkbox"><span>Mostarda Dijon</span></label>
+<label><input type="checkbox"><span>Mostarda à l'Ancienne</span></label>
+<label><input type="checkbox"><span>Quatre Épices</span></label>
+<label><input type="checkbox"><span>Bouquet Garni</span></label>
+<label><input type="checkbox"><span>Estragão</span></label>
+<label><input type="checkbox"><span>Mistura de cinco pimentas</span></label>
+<label><input type="checkbox"><span>Vinagre de framboesa</span></label>
+<label><input type="checkbox"><span>Sal trufado</span></label>
+<label><input type="checkbox"><span>Baunilha para confeitaria</span></label>
+</div>
+<div class="cartao checklist">
+<h3>🛒 Supermercado e piquenique</h3>
+<label><input type="checkbox"><span>Água e sucos</span></label>
+<label><input type="checkbox"><span>Lanches para Disney</span></label>
+<label><input type="checkbox"><span>Croissants para o café</span></label>
+<label><input type="checkbox"><span>Baguetes</span></label>
+<label><input type="checkbox"><span>Queijos Brie e Camembert</span></label>
+<label><input type="checkbox"><span>Comté e Roquefort</span></label>
+<label><input type="checkbox"><span>Charcutaria francesa</span></label>
+<label><input type="checkbox"><span>Patê ou terrine</span></label>
+<label><input type="checkbox"><span>Frutas e azeitonas</span></label>
+<label><input type="checkbox"><span>Vinhos para os adultos</span></label>
+<label><input type="checkbox"><span>Sanduíches para os jovens</span></label>
+<label><input type="checkbox"><span>Quiche Lorraine</span></label>
+<label><input type="checkbox"><span>Refeições prontas para os jovens</span></label>
+<label><input type="checkbox"><span>Chocolate e sobremesas</span></label>
+<label><input type="checkbox"><span>Galette des Rois</span></label>
+<label><input type="checkbox"><span>Confirmar refrigeração adequada</span></label>
+<label><input type="checkbox"><span>Confirmar consumo de alimentos no hotel</span></label>
+</div>
+</div>
+<details class="checklist">
+<summary>📡 Novas oportunidades gastronômicas e foto</summary>
+<label><input type="checkbox"><span>Foto na Rue de l’Université</span></label>
+<label><input type="checkbox"><span>Macaron de caramelo — Ladurée</span></label>
+<label><input type="checkbox"><span>Croissant de boulangerie (~€ 1,40, referência)</span></label>
+<label><input type="checkbox"><span>Crepe Au P’tit Grec — levar dinheiro</span></label>
+<label><input type="checkbox"><span>Stohrer — Rue Montorgueil</span></label>
+<label><input type="checkbox"><span>Pierre Hermé — Rue Bonaparte</span></label>
+<label><input type="checkbox"><span>Yann Couvreur — Rue Saint-Jacques</span></label></details>
+<p class="discreto">
+As marcações são armazenadas localmente quando
+o navegador permite. Não são compartilhadas
+automaticamente entre os viajantes.
+O radar de oportunidade contém atividades opcionais.
+</p>
+<p data-contador></p><progress></progress></section>
+<!-- DICAS -->
+<section class="bloco">
+<h2>💡 Dicas importantes</h2>
+<div class="grade">
+<div class="cartao">
+<h3>🧥 Inverno parisiense</h3>
+<p>Utilizar roupas em camadas,
+  luvas, cachecol e calçados confortáveis.</p>
+</div>
+<div class="cartao">
+<h3>🎒 Segurança</h3>
+<p>Proteger documentos, celulares e carteiras,
+  especialmente nos metrôs e áreas turísticas.</p>
+</div>
+<div class="cartao">
+<h3>🪑 Conforto durante os passeios</h3>
+<p>Fazer pausas, evitar caminhadas excessivas
+  e utilizar transporte quando necessário.</p>
+</div>
+<div class="cartao">
+<h3>🔋 Tecnologia</h3>
+<p>Levar carregador portátil,
+  salvar ingressos e reservas para acesso offline.</p>
+</div>
+<div class="cartao">
+<h3>🧳 Organização das malas</h3>
+<p>Proteger cosméticos, perfumes e alimentos.
+  Conferir o peso antes do voo para Lisboa.</p>
+</div>
+<div class="cartao">
+<h3>⏱️ Flexibilidade</h3>
+<p>Não transformar atrações opcionais
+  em compromissos obrigatórios.
+  Priorizar o aproveitamento da viagem.</p>
+</div>
+</div>
+</section>
+<!-- RODAPÉ -->
+
+
+  <!-- ===================== PRÓXIMO DESTINO ===================== -->
+  <section class="bloco">
+    <h2>Próximo destino: Lisboa</h2>
+    <a class="botao-mapa" href="lisboa.html">Abrir roteiro de Lisboa →</a>
+    <a class="botao" href="../index.html">Voltar ao início</a>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <strong>EuroTrip27 — Paris</strong><br>
+  Roteiro flexível, ajustado conforme reservas, clima e disposição do grupo.
+  Os links abrem o Google Maps em uma nova aba.
+</footer>
+
+<!-- Botão flutuante: só aparece nos dias em que estamos em Paris. -->
+<a class="botao-hoje" href="#" hidden>📍 Hoje</a>
+
+<script src="../js/comum.js?v=1" defer></script>
+<script src="../js/cidade.js?v=1" defer></script>
+</body>
+</html>

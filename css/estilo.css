@@ -1,0 +1,861 @@
+/* ============================================================
+   estilo.css — estilo único de TODAS as páginas do EuroTrip27.
+
+   Como ler este arquivo:
+   - Cada bloco começa com um "seletor" (ex.: .nota) que diz
+     QUAIS elementos da página recebem o estilo.
+   - Entre { } ficam as regras: propriedade: valor;
+   - Um ponto antes do nome (.nota) significa "classe": no HTML,
+     usamos <div class="nota"> para aplicar aquele estilo.
+
+   Sumário:
+    1. Cores (variáveis)
+    2. Cores de cada cidade
+    3. Base da página
+    4. Cabeçalho e menu de cidades
+    5. Capa (hero)
+    6. Blocos, títulos e textos
+    7. Notas e opções
+    8. Tabelas do roteiro
+    9. Botões e links de mapa
+   10. Grades e cartões
+   11. Checklist
+   12. Radar
+   13. Diário
+   14. Rodapé
+   15. Ajustes para telas pequenas
+   ============================================================ */
+
+
+/* ---------- 1. CORES (VARIÁVEIS) ----------
+   Variáveis são "apelidos" para valores. Escrevemos a cor uma vez
+   aqui e usamos var(--nome) no resto do arquivo. Se um dia quiser
+   mudar uma cor, muda só aqui. */
+:root {
+  --fundo: #f6f4f0;         /* bege claro do fundo da página */
+  --texto: #23313b;         /* cor principal das letras */
+  --texto-suave: #667580;   /* letras secundárias (observações) */
+  --escuro: #162e38;        /* azul-petróleo do cabeçalho */
+  --branco: #ffffff;
+  --verde-ok: #22603c;      /* selo "confirmado" */
+  --verde-ok-fundo: #e5f2e9;
+
+  /* Cor "da vez". Na página inicial é o azul-petróleo;
+     em cada cidade, a seção 2 troca esses valores. */
+  --cor: #386B77;           /* cor principal */
+  --cor-escura: #193d49;    /* versão escura (degradê e botões) */
+  --cor-clara: #f3f6f4;     /* fundo das notas */
+  --borda: #e3e3df;         /* bordas dos cartões */
+
+  --raio: 17px;             /* arredondamento padrão dos cantos */
+  --sombra: 0 7px 22px #202c3209;
+}
+
+
+/* ---------- 2. CORES DE CADA CIDADE ----------
+   No HTML de cada cidade, a tag <body> recebe uma classe,
+   por exemplo <body class="cidade-roma">. Isso troca as
+   variáveis acima e a página inteira "veste" a cor da cidade. */
+.cidade-roma     { --cor:#B85F42; --cor-escura:#783d2a; --cor-clara:#fbf4ef; --borda:#eaded5; }
+.cidade-assis    { --cor:#638B6B; --cor-escura:#355746; --cor-clara:#f2f6f0; --borda:#dce6dc; }
+.cidade-florenca { --cor:#A26C9D; --cor-escura:#674568; --cor-clara:#f7f0f6; --borda:#e8dbe6; }
+.cidade-veneza   { --cor:#2E8799; --cor-escura:#205B68; --cor-clara:#eef6f7; --borda:#d6e5e8; }
+.cidade-paris    { --cor:#526DA6; --cor-escura:#30446F; --cor-clara:#eef2fa; --borda:#dce3ee; }
+.cidade-lisboa   { --cor:#C38A43; --cor-escura:#80551F; --cor-clara:#fbf4e8; --borda:#e7ddcf; }
+
+/* As mesmas cores, usadas nas "bolinhas" do menu e nos cartões
+   da página inicial (cada link do menu leva a cor da sua cidade). */
+.tom-inicio   { --tom:#386B77; }
+.tom-roma     { --tom:#B85F42; }
+.tom-assis    { --tom:#638B6B; }
+.tom-florenca { --tom:#A26C9D; }
+.tom-veneza   { --tom:#2E8799; }
+.tom-paris    { --tom:#526DA6; }
+.tom-lisboa   { --tom:#C38A43; }
+.tom-diario   { --tom:#386B77; }
+
+
+/* ---------- 3. BASE DA PÁGINA ---------- */
+
+/* box-sizing: faz a largura de uma caixa já incluir a borda e o
+   espaçamento interno. Evita caixas "estourando" a tela. */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }  /* rolagem suave ao clicar em âncoras */
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.55;
+}
+
+h1, h2, h3 { line-height: 1.25; }
+a { color: inherit; }
+img { max-width: 100%; height: auto; }  /* imagem nunca maior que a tela */
+[hidden] { display: none !important; }  /* garante que "hidden" esconda */
+
+/* .conteudo: limita a largura do texto e centraliza na tela. */
+.conteudo {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+
+/* ---------- 4. CABEÇALHO E MENU DE CIDADES ---------- */
+.cabecalho {
+  background: var(--escuro);
+  color: var(--branco);
+}
+.cabecalho .conteudo {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  display: flex;                 /* coloca os itens lado a lado */
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;               /* quebra a linha se faltar espaço */
+}
+.marca {
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: .04em;
+}
+.marca small {
+  display: block;
+  font-weight: 400;
+  font-size: 12px;
+  color: #ced8dd;
+}
+.selo {
+  padding: 6px 12px;
+  border: 1px solid #77929c;
+  border-radius: 99px;
+  font-size: 12px;
+}
+
+.menu-cidades {
+  background: var(--branco);
+  border-bottom: 1px solid #dfe2df;
+}
+.menu-cidades .conteudo {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;   /* no celular, o menu rola para o lado */
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.menu-cidades a {
+  color: var(--texto);
+  text-decoration: none;
+  padding: 7px 15px;
+  border-radius: 30px;
+  background: #f7f7f5;
+  border-left: 5px solid var(--tom);
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 14px;
+}
+.menu-cidades a:hover { background: #e9efec; }
+/* aria-current="page" marca o link da página em que estamos. */
+.menu-cidades a[aria-current="page"] {
+  background: var(--tom);
+  color: var(--branco);
+}
+
+
+/* ---------- 5. CAPA (HERO) ---------- */
+.capa {
+  margin-top: 24px;
+  border-radius: var(--raio);
+  background: linear-gradient(125deg, var(--cor-escura), var(--cor));
+  color: var(--branco);
+  padding: 26px 30px;
+}
+.capa h1 {
+  font-size: clamp(28px, 4.5vw, 46px);  /* tamanho que se adapta à tela */
+  margin: 6px 0;
+}
+.capa p {
+  max-width: 700px;
+  font-size: 17px;
+  margin: 6px 0;
+}
+.sobretitulo {                 /* linha pequena em maiúsculas acima do título */
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .13em;
+  font-weight: 800;
+}
+.etiquetas {                   /* grupo de etiquetas lado a lado */
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.etiqueta {
+  border: 1px solid #ffffff7f;
+  padding: 5px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+/* Fora da capa, a etiqueta fica com fundo claro. */
+.bloco .etiqueta {
+  border-color: var(--borda);
+  background: var(--cor-clara);
+}
+
+/* Contagem regressiva (página inicial) */
+.numeros {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  max-width: 600px;
+}
+.numeros div {
+  background: #ffffff20;
+  border-radius: 10px;
+  text-align: center;
+  padding: 10px 3px;
+}
+.numeros b {
+  display: block;
+  font-size: clamp(22px, 5vw, 40px);
+  font-variant-numeric: tabular-nums;  /* números de largura igual */
+}
+
+
+/* ---------- 6. BLOCOS, TÍTULOS E TEXTOS ----------
+   .bloco é a "folha branca" usada para cada dia e cada seção. */
+.bloco {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 24px;
+  margin: 18px 0;
+  box-shadow: var(--sombra);
+}
+.bloco h2 {
+  color: var(--cor);
+  font-size: 26px;
+  margin: 6px 0 12px;
+}
+.bloco h3 { margin: 14px 0 8px; }
+
+.rotulo {                      /* ex.: "QUARTA-FEIRA • 30/12/2026" */
+  text-transform: uppercase;
+  letter-spacing: 1.7px;
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--cor);
+}
+.discreto { color: var(--texto-suave); font-size: 14px; }
+.grande { font-size: 26px; font-weight: 800; color: var(--cor-escura); }
+
+/* Atalhos para os dias, logo abaixo da capa. */
+.atalhos {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+.atalhos a {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  color: var(--escuro);
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Destaque automático do dia de hoje (o JavaScript põe a classe). */
+.hoje {
+  outline: 3px solid var(--cor);
+  outline-offset: 3px;
+}
+
+.confirmado {                  /* selo verde, ex.: "✅ Ingressos comprados" */
+  display: inline-block;
+  background: var(--verde-ok-fundo);
+  color: var(--verde-ok);
+  border-radius: 20px;
+  padding: 3px 9px;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+
+/* ---------- 7. NOTAS E OPÇÕES ---------- */
+.nota {                        /* caixa de aviso com barra colorida */
+  background: var(--cor-clara);
+  border-left: 4px solid var(--cor);
+  padding: 12px 16px;
+  border-radius: 7px;
+  margin: 14px 0;
+}
+
+/* <details> é a caixa que abre e fecha ao clicar no <summary>. */
+details.opcao {
+  border: 1px solid var(--borda);
+  background: #fdfcfa;
+  padding: 4px 16px;
+  margin: 12px 0;
+  border-radius: 13px;
+}
+details > summary {
+  cursor: pointer;
+  font-weight: 750;
+  color: var(--escuro);
+  padding: 10px 0;
+}
+
+
+/* ---------- 8. TABELAS DO ROTEIRO ---------- */
+.tabela-rolagem { overflow-x: auto; }  /* tabela larga rola para o lado */
+
+table {
+  width: 100%;
+  border-collapse: collapse;   /* junta as bordas das células */
+  margin: 14px 0;
+  font-size: 14px;
+}
+th {
+  background: var(--escuro);
+  color: var(--branco);
+  text-align: left;
+}
+th, td {
+  border: 1px solid var(--borda);
+  padding: 9px 11px;
+  vertical-align: top;
+}
+tr:nth-child(even) { background: #faf8f5; }  /* linhas pares listradas */
+
+/* Tabela "horário | programação | deslocamento" */
+.roteiro td { overflow-wrap: anywhere; }
+.roteiro td:first-child { width: 17%; font-weight: 650; }  /* horário */
+.roteiro td:last-child  { width: 32%; }                    /* mapas */
+.roteiro td p { margin: 4px 0; }
+.sem-rota {                    /* texto no lugar de um mapa */
+  display: block;
+  font-size: 12px;
+  color: var(--texto-suave);
+  margin: 4px 0;
+}
+
+
+/* ---------- 9. BOTÕES E LINKS DE MAPA ---------- */
+.botao {
+  display: inline-block;
+  border: 1px solid #d1dadb;
+  border-radius: 10px;
+  padding: 8px 13px;
+  margin: 4px 4px 4px 0;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--cor-escura);
+  background: var(--branco);
+  cursor: pointer;
+  font-family: inherit;
+}
+.botao:hover { background: var(--cor-clara); }
+
+/* Botão cheio, com a cor da cidade (usado nos links do Maps). */
+.botao-mapa {
+  display: inline-block;
+  background: var(--cor-escura);
+  color: var(--branco);
+  padding: 7px 11px;
+  border-radius: 9px;
+  text-decoration: none;
+  margin: 3px 4px 3px 0;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.35;
+}
+.botao-mapa:hover { filter: brightness(1.15); }
+/* Dentro da tabela, cada mapa fica em sua própria linha. */
+.roteiro .botao-mapa {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  font-size: 12px;
+  padding: 6px 9px;
+  overflow-wrap: anywhere;
+}
+
+/* Contorno visível ao navegar pelo teclado (acessibilidade). */
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--escuro);
+  outline-offset: 2px;
+}
+
+
+/* ---------- 10. GRADES E CARTÕES ----------
+   .grade arruma os cartões em colunas automaticamente:
+   cabem quantos tiverem pelo menos 150px de largura. */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.cartao {
+  background: #faf9f7;
+  border: 1px solid var(--borda);
+  border-radius: 13px;
+  padding: 14px;
+  min-width: 0;
+}
+.cartao h3 { margin: 4px 0 6px; font-size: 17px; }
+.cartao p  { margin: 4px 0; font-size: 14px; }
+.cartao .emoji { font-size: 32px; line-height: 1; }
+
+/* Cartões das cidades na página inicial: faixa com a cor da cidade. */
+.cartao-cidade {
+  border-top: 7px solid var(--tom);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.cartao-cidade .sobretitulo { color: var(--tom); font-size: 11px; letter-spacing: .05em; }
+.cartao-cidade .botao-mapa { background: var(--tom); margin-top: auto; }
+
+
+/* ---------- 11. CHECKLIST ---------- */
+.checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid #efefeb;
+}
+input[type=checkbox] {
+  accent-color: var(--cor);    /* pinta o "tique" com a cor da cidade */
+  width: 18px;
+  height: 18px;
+  flex: none;
+  margin-top: 3px;
+}
+progress { width: 100%; accent-color: var(--cor); }
+input, select, button { font: inherit; }
+input[type=number], select {
+  max-width: 100%;
+  padding: 8px;
+  border: 1px solid #ccd5d5;
+  border-radius: 8px;
+}
+
+
+/* ---------- 12. RADAR ----------
+   Faixa de cartões que rola para o lado (notícias, clima, euro). */
+.radar-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.radar-controles { display: flex; gap: 5px; }
+.radar-faixa {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;  /* a rolagem "encaixa" em cada cartão */
+  scroll-behavior: smooth;
+  padding: 2px 1px 8px;
+}
+.radar-cartao {
+  flex: 0 0 calc((100% - 20px) / 3);  /* 3 cartões por vez */
+  min-width: 0;
+  scroll-snap-align: start;
+  background: #faf8f5;
+  border: 1px solid var(--borda);
+  border-top: 3px solid var(--cor);
+  border-radius: 11px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+.radar-cartao h3 { font-size: 16px; margin: 4px 0; }
+.radar-texto { font-size: 14px; margin: 5px 0; flex: 1; overflow-wrap: anywhere; }
+.radar-estado { font-size: 11px; color: var(--texto-suave); }
+.radar-links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; font-size: 12px; }
+.radar-links a { color: var(--cor-escura); font-weight: 650; }
+
+
+/* ---------- 13. DIÁRIO ----------
+   Cada mensagem é um cartão (.msg) com a cor da cidade
+   (a classe tom-roma, tom-paris... define a variável --tom). */
+
+/* Capa do diário com foto do Grande Canal de Veneza ao fundo */
+.capa-diario {
+  background:
+    linear-gradient(160deg, #162e38ee 30%, #386B77cc),
+    url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Panorama_of_Canal_Grande_and_Ponte_di_Rialto%2C_Venice_-_September_2017.jpg/1280px-Panorama_of_Canal_Grande_and_Ponte_di_Rialto%2C_Venice_-_September_2017.jpg') center/cover;
+}
+
+/* Filtros por cidade, com a bolinha da cor de cada uma */
+.filtros a { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.filtros a::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--tom, #999); }
+.filtros a[aria-current] { background: var(--escuro); color: var(--branco); border-color: var(--escuro); }
+
+/* Divisória de cada dia ("HOJE · Quinta, 07/01") */
+.dia-diario {
+  font-size: 15px; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--texto-suave); display: flex; align-items: center; gap: 10px;
+  margin: 26px 0 8px;
+}
+.dia-diario::after { content: ""; flex: 1; height: 1px; background: var(--borda); }
+.dia-diario b { color: var(--escuro); }
+
+/* Cartão da mensagem: faixa colorida da cidade à esquerda */
+.msg {
+  background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio);
+  box-shadow: var(--sombra); margin: 12px 0; overflow: hidden;
+  border-left: 6px solid var(--tom);
+}
+.msg-topo { display: flex; align-items: center; gap: 12px; padding: 14px 16px 0; }
+.avatar {                       /* bolinha com a inicial do nome */
+  width: 42px; height: 42px; border-radius: 50%; flex: none;
+  display: grid; place-items: center;
+  background: var(--tom); color: #fff; font-weight: 800; font-size: 17px;
+  font-family: Fraunces, Georgia, serif;
+}
+.msg-quem { line-height: 1.25; min-width: 0; }
+.msg-quem strong { display: block; font-size: 16px; overflow-wrap: anywhere; }
+.msg-quem small { color: var(--texto-suave); font-size: 12.5px; }
+.selo-cidade {
+  margin-left: auto; font-size: 11.5px; font-weight: 700; letter-spacing: .04em;
+  text-transform: uppercase; color: var(--tom);
+  background: color-mix(in srgb, var(--tom) 12%, #fff);
+  padding: 4px 10px; border-radius: 20px; white-space: nowrap;
+}
+.msg-texto {                    /* pre-line respeita as quebras de linha */
+  padding: 10px 16px 14px; font-size: 16px; line-height: 1.55;
+  white-space: pre-line; overflow-wrap: anywhere; margin: 0;
+}
+
+/* Fotos: 1 foto = grande; 2 = lado a lado; 3 ou mais = mosaico */
+.msg-fotos { display: grid; gap: 3px; }
+.msg-fotos img { width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in; background: #e9e6e0; }
+.msg-fotos.f1 img { aspect-ratio: 4 / 3; max-height: 460px; }
+.msg-fotos.f2 { grid-template-columns: 1fr 1fr; }
+.msg-fotos.f2 img { aspect-ratio: 1; }
+.msg-fotos.f3 { grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; aspect-ratio: 3 / 2; }
+.msg-fotos.f3 > :first-child { grid-row: span 2; }
+.msg-fotos.f3 > * { min-height: 0; }
+.msg-fotos .mais { position: relative; display: block; }
+.msg-fotos .mais::after {       /* "+2" por cima da última miniatura */
+  content: attr(data-mais); position: absolute; inset: 0; display: grid; place-items: center;
+  background: #0008; color: #fff; font-size: 24px; font-weight: 800; pointer-events: none;
+}
+
+/* Tela cheia para ver as fotos */
+.tela-foto {
+  position: fixed; inset: 0; z-index: 100; background: #000e;
+  display: grid; place-items: center; padding: 20px;
+}
+.tela-foto[hidden] { display: none; }
+.tela-foto img { max-width: 100%; max-height: 82vh; border-radius: 6px; display: block; margin: auto; }
+.tela-foto p { color: #fffc; text-align: center; margin: 10px 0 0; font-size: 14px; }
+.tela-foto button {
+  position: absolute; background: #fff2; color: #fff; border: 0; border-radius: 50%;
+  width: 46px; height: 46px; font-size: 24px; cursor: pointer;
+}
+.tela-foto button[hidden] { display: none; }
+.tela-foto .fechar { top: 14px; right: 14px; }
+.tela-foto .ant { left: 10px; top: 50%; }
+.tela-foto .prox { right: 10px; top: 50%; }
+
+
+/* ---------- 14. RODAPÉ ---------- */
+.rodape {
+  margin: 24px 0 50px;
+  color: #7a888c;
+  text-align: center;
+  font-size: 13px;
+}
+
+
+/* ---------- 15. AJUSTES PARA TELAS PEQUENAS ----------
+   @media: as regras abaixo só valem quando a tela tiver
+   no máximo a largura indicada (tablets e celulares). */
+@media (max-width: 850px) {
+  .radar-cartao { flex-basis: calc((100% - 10px) / 2); }  /* 2 por vez */
+}
+@media (max-width: 650px) {
+  .conteudo { padding: 0 10px; }
+  .capa { padding: 20px 16px; }
+  .bloco { padding: 15px; }
+  .bloco h2 { font-size: 22px; }
+  table { font-size: 12px; }
+  th, td { padding: 6px; }
+  .roteiro td:first-child { width: 20%; }
+  .roteiro td:last-child  { width: 35%; }
+  .roteiro .botao-mapa { font-size: 11px; padding: 5px 6px; }
+  .atalhos a { padding: 6px 10px; font-size: 12px; }
+  .radar-cartao { flex-basis: 88%; }                      /* 1 por vez */
+}
+
+/* Quem pediu ao sistema "menos animação" não terá rolagem suave. */
+@media (prefers-reduced-motion: reduce) {
+  html, .radar-faixa { scroll-behavior: auto; }
+}
+
+
+/* ============================================================
+   NOVIDADES DO VISUAL (sugestões aprovadas na amostra)
+   16. Fonte dos títulos
+   17. Capa com foto
+   18. Linha do tempo do dia
+   19. Botão "Hoje"
+   20. Seções que abrem e fecham
+   ============================================================ */
+
+
+/* ---------- 16. FONTE DOS TÍTULOS ----------
+   "Fraunces" é baixada do Google Fonts (link no <head> da página).
+   Se ela não carregar, o navegador usa Georgia, que já vem
+   instalada em quase todo computador e celular. */
+:root { --fonte-titulo: "Fraunces", Georgia, "Times New Roman", serif; }
+h1, h2, .marca { font-family: var(--fonte-titulo); }
+h1, h2 { font-weight: 700; letter-spacing: -.01em; }
+
+
+/* ---------- 17. CAPA COM FOTO ----------
+   A foto é informada no HTML assim:
+   <section class="capa capa-foto" style="--foto:url('...')">
+   O degradê escuro por cima deixa o texto branco legível. */
+.capa-foto {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;     /* texto vai para baixo da capa */
+  background:
+    linear-gradient(to top, #000000d0 0%, #00000080 60%, #00000050 100%),
+    var(--foto) center / cover no-repeat,
+    var(--cor-escura);
+}
+.capa-foto .credito {            /* crédito obrigatório da foto */
+  font-size: 10px;
+  opacity: .75;
+  margin-top: 8px;
+}
+.capa-foto .credito a { color: inherit; }
+
+
+/* ---------- 18. LINHA DO TEMPO DO DIA ----------
+   Cada atividade é um <li class="momento"> numa lista
+   <ol class="linha-tempo">. A linha vertical e as bolinhas
+   são desenhadas só com CSS (::before). */
+.linha-tempo {
+  list-style: none;              /* tira os números da lista */
+  margin: 16px 0;
+  padding: 0;
+}
+.momento {
+  position: relative;
+  display: grid;
+  --col: 62px;                   /* largura da coluna da hora */
+  --vao: 32px;                   /* espaço onde ficam a linha e a bolinha */
+  grid-template-columns: var(--col) 1fr;
+  gap: 0 var(--vao);
+  padding-bottom: 18px;
+}
+/* Linha vertical que liga as atividades */
+.momento::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--col) + var(--vao) / 2 - 1px);   /* meio do vão */
+  top: 8px;
+  bottom: -8px;
+  width: 2px;
+  background: var(--borda);
+}
+.momento:last-child::before { display: none; }
+/* Bolinha de cada atividade */
+.momento-texto { position: relative; }
+.momento-texto::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--vao) / -2 - 7px);   /* centraliza a bolinha no vão */
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--branco);
+  border: 3px solid var(--cor);
+}
+.momento-hora {
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--cor-escura);
+  text-align: right;
+  padding-top: 2px;
+  font-variant-numeric: tabular-nums;
+}
+.momento-hora small {            /* horário de término, menor */
+  display: block;
+  font-weight: 500;
+  color: var(--texto-suave);
+  font-size: 12px;
+}
+.momento-texto strong { display: block; font-size: 16px; }
+.momento-texto p { margin: 2px 0; font-size: 14px; color: #4b5963; }
+.momento-mapas { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.momento-mapas .botao-mapa {
+  margin: 0;
+  min-height: 40px;              /* área de toque confortável no celular */
+  display: inline-flex;
+  align-items: center;
+}
+.momento.opcional .momento-texto::before { border-style: dashed; }
+/* Atividade que está acontecendo agora (o JavaScript põe a classe) */
+.momento.agora .momento-texto {
+  background: var(--cor-clara);
+  border-radius: 10px;
+  padding: 8px 10px;
+  margin: -8px -10px 0;
+}
+.momento.agora .momento-texto::before {
+  background: var(--cor);
+  left: calc(var(--vao) / -2 + 3px);   /* compensa o recuo do destaque */
+  top: 14px;
+}
+.momento.agora .momento-texto strong::after {
+  content: " · AGORA";
+  color: var(--cor);
+  font-size: 11px;
+  letter-spacing: .1em;
+}
+.momento.passou { opacity: .5; }  /* atividades já feitas ficam apagadas */
+
+
+/* ---------- 19. BOTÃO "HOJE" ----------
+   Botão flutuante no canto da tela, sempre visível. */
+.botao-hoje {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  background: var(--cor);
+  color: var(--branco);
+  border: 0;
+  border-radius: 99px;
+  padding: 12px 18px;
+  font-weight: 800;
+  font-size: 15px;
+  text-decoration: none;
+  box-shadow: 0 6px 18px #00000040;
+}
+
+
+/* ---------- 20. SEÇÕES QUE ABREM E FECHAM ----------
+   <details class="secao"> com um <summary> como título. */
+details.secao {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  margin: 12px 0;
+  box-shadow: var(--sombra);
+}
+details.secao > summary {
+  list-style: none;              /* tira o triângulo padrão */
+  padding: 16px 22px;
+  font-family: var(--fonte-titulo);
+  font-size: 20px;
+  color: var(--cor);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+details.secao > summary::-webkit-details-marker { display: none; }
+details.secao > summary::after {  /* sinal de + / − à direita */
+  content: "+";
+  font-family: system-ui, sans-serif;
+  font-size: 24px;
+  color: var(--texto-suave);
+}
+details.secao[open] > summary::after { content: "−"; }
+details.secao > .secao-corpo { padding: 0 22px 18px; }
+
+@media (max-width: 650px) {
+  .momento { --col: 50px; --vao: 26px; }
+  .capa-foto { min-height: 220px; }
+  details.secao > summary { padding: 14px 16px; font-size: 18px; }
+  details.secao > .secao-corpo { padding: 0 16px 14px; }
+}
+
+
+/* ---------- 21. PÁGINA INICIAL: AJUSTES DE ESPAÇO ---------- */
+/* Grade "compacta": cartões a partir de 140px, então cabem
+   2 por linha até no celular. */
+.grade-compacta { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+
+/* Relógios: sempre 4 lado a lado, pequenos. */
+.relogios {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+.relogios .cartao { padding: 10px 4px; }
+.relogios .grande { font-size: clamp(18px, 5vw, 26px); }
+
+
+/* ---------- 22. PEÇAS ESPECIAIS DE ALGUMAS CIDADES ---------- */
+/* Veneza: cartão do trem (horário → horário) */
+.train-route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 10px 0;
+  text-align: center;
+}
+.station { font-size: 13px; color: var(--texto-suave); }
+.arrow { font-size: 22px; color: var(--cor); }
+.train-label { font-weight: 750; }
+/* Paris: grupo de botões de links */
+.links { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+/* Grade que contém cartões de trem: um cartão por linha.
+   ":has()" = "a grade QUE TEM dentro um .train-route". */
+.grade:has(.train-route) { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+/* Barra de progresso desenhada "à mão": sem isso, cada navegador
+   escolhe a cor da trilha (o Chrome a deixa escura com cores claras). */
+progress {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 8px;
+  border: 0;
+  border-radius: 99px;
+  background: #e9e6e0;           /* trilha (Firefox) */
+  overflow: hidden;
+}
+progress::-webkit-progress-bar { background: #e9e6e0; border-radius: 99px; }   /* trilha */
+progress::-webkit-progress-value { background: var(--cor); border-radius: 99px; } /* parte feita */
+progress::-moz-progress-bar { background: var(--cor); border-radius: 99px; }
+
+/* ---------- 23. NOTÍCIAS NOS CARTÕES DO RADAR ---------- */
+.radar-noticias { list-style: none; padding: 0; margin: 6px 0; flex: 1; font-size: 14px; }
+.radar-noticias li { padding: 6px 0; border-bottom: 1px dashed var(--borda); }
+.radar-noticias li:last-child { border-bottom: 0; }
+.radar-noticias a {
+  color: var(--escuro);
+  text-decoration: none;
+  font-weight: 600;
+  /* corta títulos longos em 3 linhas com "…" */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.radar-noticias a:hover { color: var(--cor-escura); text-decoration: underline; }
+.radar-noticias small { display: block; color: var(--texto-suave); font-size: 11px; margin-top: 2px; }

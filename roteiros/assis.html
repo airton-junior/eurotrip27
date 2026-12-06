@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOINDEX: pede aos buscadores que não mostrem esta página. -->
+  <meta name="robots" content="noindex">
+  <title>Assis | EuroTrip27</title>
+
+  <!-- Esta página está DENTRO da pasta "roteiros": os caminhos
+       começam com "../" (= "volte uma pasta"). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="../css/estilo.css?v=1">
+</head>
+<!-- class="cidade-assis": cores da cidade. data-cidade: avisa o cidade.js. -->
+<body class="cidade-assis" data-cidade="Assis">
+
+<header class="cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="../index.html">✈ EuroTrip27 <small>Nosso guia de viagem · Dez 2026 / Jan 2027</small></a>
+    <span class="selo">5 viajantes</span>
+  </div>
+</header>
+
+<nav class="menu-cidades" aria-label="Cidades">
+  <div class="conteudo">
+    <a class="tom-inicio" href="../index.html">Início</a>
+    <a class="tom-roma" href="roma.html">Roma</a>
+    <a class="tom-assis" href="assis.html" aria-current="page">Assis</a>
+    <a class="tom-florenca" href="florenca.html">Florença</a>
+    <a class="tom-veneza" href="veneza.html">Veneza</a>
+    <a class="tom-paris" href="paris.html">Paris</a>
+    <a class="tom-lisboa" href="lisboa.html">Lisboa</a>
+    <a class="tom-diario" href="../diario.html">📔 Diário</a>
+  </div>
+</nav>
+
+<main class="conteudo">
+
+  <!-- ===================== CAPA ===================== -->
+  <section class="capa capa-foto" style="--foto:url('https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rear_NW_Basilica_Francesco_Assisi_Sep23_A7C_07913.jpg/1280px-Rear_NW_Basilica_Francesco_Assisi_Sep23_A7C_07913.jpg')">
+    <span class="sobretitulo">Itália · 02 a 03/01/2027</span>
+    <h1>Assis</h1>
+    <p>Fé, história, gastronomia e tradição franciscana.</p>
+    <div class="etiquetas">
+      <span class="etiqueta">1 noite</span>
+      <span class="etiqueta">🏨 Hotel Posta Panoramic</span>
+      <span class="etiqueta">⛪ Missa dominical</span>
+    </div>
+    <div class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Rear_NW_Basilica_Francesco_Assisi_Sep23_A7C_07913.jpg" target="_blank" rel="noopener">Basílica de São Francisco</a>, Timothy A. Gonsalves, Wikimedia Commons, CC BY-SA 4.0</div>
+  </section>
+
+  <!-- ===================== ATALHOS ===================== -->
+  <nav class="atalhos" aria-label="Dias em Assis">
+    <a href="#dia-2027-01-02">Sáb 02/01</a>
+    <a href="#dia-2027-01-03">Dom 03/01</a>
+    <a href="#radar">📡 Radar</a>
+    <a href="#pendencias">✅ Checklist</a>
+  </nav>
+
+  <!-- ===================== RADAR =====================
+     data-busca: assunto que o Apps Script vai procurar nas notícias. -->
+  <section class="bloco" id="radar">
+    <div class="radar-topo">
+      <div>
+        <div class="rotulo">Informação útil · 02/01 a 03/01</div>
+        <h2>Radar Assis</h2>
+      </div>
+      <div class="radar-controles">
+        <button class="botao" data-radar="-1" aria-label="Anterior">‹</button>
+        <button class="botao" data-radar="1" aria-label="Próximo">›</button>
+      </div>
+    </div>
+    <div class="radar-faixa" tabindex="0" aria-label="Alertas de Assis">
+      <article class="radar-cartao" data-busca="intitle:Assisi Natale OR presepe OR messa">
+        <div class="rotulo">🙏 Celebrações</div>
+        <h3>Missas e horários religiosos</h3>
+        <p class="radar-texto">Confirmar missa dominical e celebrações.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.assisisantuari.it/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3AAssisi+Natale+OR+presepe+OR+messa&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" id="radar-tempo">
+        <div class="rotulo">☁ Clima</div>
+        <h3>Previsão da estadia</h3>
+        <p class="radar-texto" style="white-space:pre-line">Consultando…</p>
+        <small class="radar-estado"></small>
+        <div class="radar-links"><a class="" href="https://www.meteo.it/" target="_blank" rel="noopener">Fonte</a> </div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Umbria sciopero">
+        <div class="rotulo">🚆 Mobilidade</div>
+        <h3>Trens e ônibus</h3>
+        <p class="radar-texto">Consultar horários, greves e alterações.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.trenitalia.com/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3AUmbria+sciopero&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Assisi basilica">
+        <div class="rotulo">⛪ Visitas</div>
+        <h3>Basílicas e santuários</h3>
+        <p class="radar-texto">Verificar horários de abertura e celebrações.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.sanfrancescoassisi.org/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3AAssisi+basilica&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Assisi ristoranti OR gastronomia OR negozi">
+        <div class="rotulo">🛍 Compras</div>
+        <h3>Lojas e gastronomia</h3>
+        <p class="radar-texto">Conferir funcionamento no fim de semana.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.visit-assisi.it/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3AAssisi+ristoranti+OR+gastronomia+OR+negozi&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Assisi eventi">
+        <div class="rotulo">📰 Notícias</div>
+        <h3>Acontece em Assis</h3>
+        <p class="radar-texto">Eventos e alertas locais.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a class="" href="https://www.visit-assisi.it/" target="_blank" rel="noopener">Fonte</a> <a class="" href="https://news.google.com/search?q=intitle%3AAssisi+eventi&amp;hl=it&amp;gl=IT&amp;ceid=IT%3Ait" target="_blank" rel="noopener">Consultar notícias</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== A PARTIR DAQUI: conteúdo convertido da versão antiga ===== -->
+
+<section class="bloco" id="panorama">
+<h2>Visão geral da estadia</h2><div class="tabela-rolagem"><table><tr><th>Data</th><th>Manhã</th><th>Tarde</th><th>Noite</th></tr><tr><td>02/01 · sáb.</td><td>Trem Roma → Assis</td><td>São Francisco, centro, Carlo Acutis e Santa Clara</td><td>Il Posta ou Pallotta</td></tr><tr><td>03/01 · dom.</td><td>Missa e estação</td><td>Trem → Florença</td><td>Roteiro de Florença</td></tr></table></div></section>
+<section class="bloco" id="hotel">
+<h2>Hospedagem e passagens</h2><div class="grade"><div class="cartao"><strong>Hotel Posta Panoramic</strong><p>02 a 03/01 · guarda de malas a confirmar.</p><a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia" target="_blank" rel="noopener">Localizar hotel</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Stazione+Assisi%2C+Santa+Maria+degli+Angeli%2C+Italia&amp;destination=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Estação → hotel</a></div><div class="cartao"><strong>02/01 · Roma → Assis</strong><span class="confirmado">Trem confirmado</span><p>Horários exatos do bilhete ainda precisam ser inseridos. Não usar estimativa como horário de embarque.</p><a class="botao-mapa" href="https://www.trenitalia.com/" target="_blank" rel="noopener">Trenitalia</a></div><div class="cartao"><strong>03/01 · Assis → Florença</strong><p>Chegada prevista a Firenze SMN: 15h48, conforme planejamento atualizado. Conferir saída e bilhete.</p><a class="botao-mapa" href="https://www.trenitalia.com/" target="_blank" rel="noopener">Trenitalia</a></div></div></section>
+<section class="bloco" id="dia-2027-01-02"><div class="rotulo">Janeiro 2027</div>
+<h2>Sábado · 02/01 — Peregrinação e gastronomia</h2><ol class="linha-tempo">
+  <li class="momento">
+    <div class="momento-hora">Manhã · conferir bilhete</div>
+    <div class="momento-texto">
+      <strong>Saída de Roma</strong><p>Café, check-out e deslocamento a Roma Termini. Trem confirmado; horário exato a conferir. Ajustar toda a manhã ao bilhete.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel+Roma&amp;destination=Roma+Termini&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Hotel → Termini</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Após chegada</div>
+    <div class="momento-texto">
+      <strong>Chegada a Assis e hotel</strong><p>Desembarque na estação de Assisi,
+    em Santa Maria degli Angeli.
+    Transporte ao centro histórico e guarda
+    das malas no Hotel Posta Panoramic,
+    conforme disponibilidade.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Stazione+Assisi%2C+Santa+Maria+degli+Angeli%2C+Italia&amp;destination=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Estação → hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Stazione+Assisi%2C+Santa+Maria+degli+Angeli%2C+Italia&amp;destination=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Alternativa ônibus</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:45" data-fim="13:30">
+    <div class="momento-hora">12h45<small>13h30</small></div>
+    <div class="momento-texto">
+      <strong>Almoço de rua</strong><p>Opção 1: Assisi Sapori. Opção 2: La Bottega di Assisi. Experimentar torta al testo ou panino com porchetta ,
+    conforme preferência.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;destination=Assisi+Sapori%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Assisi Sapori</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;destination=La+Bottega+di+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Alternativa La Bottega</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:45" data-fim="15:15">
+    <div class="momento-hora">13h45<small>15h15</small></div>
+    <div class="momento-texto">
+      <strong>Basílica de São Francisco</strong><p>Visita às basílicas Superior e Inferior,
+    incluindo o túmulo de São Francisco.
+    Tempo para apreciar os afrescos e rezar.</p><small class=muted>Prioridade</small>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Assisi+Sapori%2C+Assisi%2C+Italia&amp;destination=Basilica+di+San+Francesco%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Sapori → Basílica</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=La+Bottega+di+Assisi%2C+Italia&amp;destination=Basilica+di+San+Francesco%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 La Bottega → Basílica</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:15" data-fim="15:45">
+    <div class="momento-hora">15h15<small>15h45</small></div>
+    <div class="momento-texto">
+      <strong>Centro histórico e compras</strong><p>Via San Francesco, Piazza del Comune
+    e lojas do entorno. Procurar Cruz de São Damião, Tau franciscano,
+    lembranças religiosas e produtos da Úmbria.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Basilica+di+San+Francesco%2C+Assisi%2C+Italia&amp;destination=Piazza+del+Comune%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Basílica → Piazza</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:45" data-fim="16:15">
+    <div class="momento-hora">15h45<small>16h15</small></div>
+    <div class="momento-texto">
+      <strong>Rocciata na Pasticceria Sensi</strong><p>Experimentar rocciata ,
+    doce típico com maçã, nozes, passas
+    e especiarias, acompanhada de café.</p><small class=muted>Opcional — pode ser cortada</small>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+del+Comune%2C+Assisi%2C+Italia&amp;destination=Pasticceria+Sensi%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Piazza → Sensi</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:20" data-fim="17:00">
+    <div class="momento-hora">16h20<small>17h</small></div>
+    <div class="momento-texto">
+      <strong>São Carlo Acutis</strong><p>Visita ao túmulo de São Carlo Acutis
+    no Santuário da Spogliazione,
+    Igreja de Santa Maria Maggiore,
+    para oração.</p><small class=muted>Prioridade</small>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pasticceria+Sensi%2C+Assisi%2C+Italia&amp;destination=Santuario+della+Spogliazione%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Sensi → Santuário</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+del+Comune%2C+Assisi%2C+Italia&amp;destination=Santuario+della+Spogliazione%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Sem Sensi: Piazza → Santuário</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:10" data-fim="17:45">
+    <div class="momento-hora">17h10<small>17h45</small></div>
+    <div class="momento-texto">
+      <strong>Basílica de Santa Clara</strong><p>Visita e oração, incluindo o túmulo
+    de Santa Clara, conforme o funcionamento
+    no dia.</p><small class=muted>Sujeito aos horários</small>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Santuario+della+Spogliazione%2C+Assisi%2C+Italia&amp;destination=Basilica+di+Santa+Chiara%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Santuário → Santa Clara</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:00" data-fim="19:15">
+    <div class="momento-hora">18h<small>19h15</small></div>
+    <div class="momento-texto">
+      <strong>Hotel e descanso</strong><p>Retorno ao hotel, check-in (se pendente),
+    banho e descanso antes do jantar.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Basilica+di+Santa+Chiara%2C+Assisi%2C+Italia&amp;destination=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Santa Clara → hotel</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:30" data-fim="21:00">
+    <div class="momento-hora">19h30<small>21h</small></div>
+    <div class="momento-texto">
+      <strong>Jantar típico da Úmbria</strong><p>1ª opção: Il Posta Ristorante Experimentar gnocchi al ragù di cinghiale ,
+    nhoque com molho de javali,
+    sujeito ao cardápio do dia. 2ª opção: Trattoria Pallotta Verificar massa com ragù de javali.
+    Javali braseado é uma alternativa. No Il Posta, pedir rocciata como sobremesa, se disponível, especialmente se a Sensi for cortada.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;destination=Il+Posta+Ristorante%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Il Posta</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;destination=Trattoria+Pallotta%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Pallotta</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="21:00" data-fim="24:00">
+    <div class="momento-hora">Após 21h</div>
+    <div class="momento-texto">
+      <strong>Assis iluminada</strong><p>Pequena caminhada noturna pelo centro
+    histórico para fotos, conforme disposição
+    do grupo.</p><small class=muted>Opcional</small>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Il+Posta+Ristorante%2C+Assisi%2C+Italia&amp;destination=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Il Posta → hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Trattoria+Pallotta%2C+Assisi%2C+Italia&amp;destination=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pallotta → hotel</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<div class="nota"><strong>Flexibilidade:</strong> em caso de atraso, reduzir as compras e cortar a parada na Pasticceria Sensi se faltar tempo. Preservar São Francisco, Carlo Acutis e Santa Clara (conforme horários). Se a Sensi for cortada, tentar a rocciata como sobremesa no Il Posta, se disponível. Horários religiosos e ferroviários devem ser conferidos.</div>
+</section>
+<section class="bloco" id="dia-2027-01-03"><div class="rotulo">Janeiro 2027</div>
+<h2>Domingo · 03/01 — Missa e viagem a Florença</h2><ol class="linha-tempo">
+  <li class="momento" data-inicio="08:00" data-fim="08:45">
+    <div class="momento-hora">8h<small>8h45</small></div>
+    <div class="momento-texto">
+      <strong>Café da manhã e check-out</strong><p>Café no Hotel Posta Panoramic.
+    Deixar as malas na recepção,
+    mediante confirmação.</p>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:00" data-fim="09:30">
+    <div class="momento-hora">9h</div>
+    <div class="momento-texto">
+      <strong>Saída para a missa</strong><p>Caminhada ao Santuário da Spogliazione,
+    na Igreja de Santa Maria Maggiore.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;destination=Santuario+della+Spogliazione%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Santuário</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:30" data-fim="10:30">
+    <div class="momento-hora">9h30<small>10h30</small></div>
+    <div class="momento-texto">
+      <strong>Missa dominical</strong><p>Participação na Santa Missa no
+    Santuário da Spogliazione.
+    Confirmar a programação litúrgica
+    da data.</p><small class=muted>Prioridade do domingo</small>
+      <p>No Santuário</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:40" data-fim="11:40">
+    <div class="momento-hora">10h40<small>11h40</small></div>
+    <div class="momento-texto">
+      <strong>Retirada das malas e estação</strong><p>Voltar ao hotel e seguir para a estação
+    de Assisi. Comparar ônibus local com táxi
+    para cinco pessoas e bagagens.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Santuario+della+Spogliazione%2C+Assisi%2C+Italia&amp;destination=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Santuário → hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;destination=Stazione+Assisi%2C+Santa+Maria+degli+Angeli%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Hotel → estação</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;destination=Stazione+Assisi%2C+Santa+Maria+degli+Angeli%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Alternativa ônibus</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Antes do trem</div>
+    <div class="momento-texto">
+      <strong>Lanche e embarque</strong><p>Margem de segurança antes do trem
+    e opção de lanche.</p>
+      <p>Na estação</p>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Saída a conferir</div>
+    <div class="momento-texto">
+      <strong>Trem para Florença</strong><p>Trem Assisi → Firenze Santa Maria Novella. Chegada prevista 15h48. Conferir bilhete antes de definir saída do hotel.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.trenitalia.com/" target="_blank" rel="noopener">🚆 Consultar bilhete / trem</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Por volta das 16h00</div>
+    <div class="momento-texto">
+      <strong>Hotel Adler Cavalieri</strong><p>Chegada a Florença, deslocamento ao hotel
+    e início da próxima etapa.</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Firenze+Santa+Maria+Novella%2C+Firenze%2C+Italia&amp;destination=Hotel+Adler+Cavalieri%2C+Firenze%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Estação → hotel</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<div class="nota">Missa às 09h30 é uma referência, não confirmação. Ajustar a programação ao bilhete, guardar margem de 30–45 minutos na estação e optar por táxi se necessário, considerando cinco pessoas e malas.</div>
+</section>
+<section class="bloco" id="gastronomia">
+<h2>Experiências gastronômicas</h2>
+<div class="grade">
+<div class="cartao">
+<h3>🥪 Almoço de rua</h3>
+<p>
+<strong>Assisi Sapori</strong> ou
+      <strong>La Bottega di Assisi</strong>.
+    </p>
+<p>
+      Torta al testo ou sanduíche com porchetta,
+      rápido e típico da região.
+    </p>
+</div>
+<div class="cartao">
+<h3>🍰 Doce da tarde</h3>
+<p><strong>Pasticceria Sensi</strong></p>
+<p>
+      Rocciata de Assis acompanhada de café — opcional, pode ser cortada.
+    </p>
+</div>
+<div class="cartao">
+<h3>🍝 Jantar — 1ª opção</h3>
+<p><strong>Il Posta Ristorante</strong></p>
+<p>
+      Prioridade para nhoque com ragù
+      de javali; confirmar disponibilidade. Pedir rocciata como sobremesa, se disponível.
+    </p>
+</div>
+<div class="cartao">
+<h3>🍷 Jantar — 2ª opção</h3>
+<p><strong>Trattoria Pallotta</strong></p>
+<p>
+      Cozinha tradicional da Úmbria.
+      Confirmar as opções com javali.
+    </p>
+</div>
+</div>
+</section>
+<section class="bloco" id="compras">
+<h2>Compras e lembranças de Assis</h2>
+<p>
+  As compras serão realizadas durante a caminhada
+  pelo centro histórico, sem um período exclusivo.
+</p>
+<div class="grade">
+<div class="cartao">
+<h3>✝️ Cruz de São Damião</h3>
+<p>
+      Lembrança especialmente ligada
+      à história de São Francisco.
+    </p>
+</div>
+<div class="cartao">
+<h3>📿 Tau franciscano</h3>
+<p>
+      Pingentes, colares e pequenos
+      símbolos religiosos.
+    </p>
+</div>
+<div class="cartao">
+<h3>🙏 Carlo Acutis</h3>
+<p>
+      Medalhas, terços, cartões
+      e pequenas imagens.
+    </p>
+</div>
+<div class="cartao">
+<h3>🫒 Azeite da Úmbria</h3>
+<p>
+      Preferir embalagens pequenas,
+      bem vedadas.
+    </p>
+</div>
+<div class="cartao">
+<h3>🍄 Salsa tartufata</h3>
+<p>
+      Molho de trufas em pequeno pote.
+    </p>
+</div>
+<div class="cartao">
+<h3>🍪 Doces e souvenirs</h3>
+<p>
+      Mostaccioli, Baci di Assisi,
+      ímãs e cerâmicas.
+    </p>
+</div>
+</div>
+<div class="nota">
+<strong>Prioridades:</strong>
+  lembranças de São Francisco e Carlo Acutis
+  e um produto gastronômico da Úmbria.
+</div>
+</section>
+<section class="bloco checklist" id="radar-gastro">
+<h2>Radar gastronômico · opcionais</h2>
+<details open>
+<summary>Experiências flexíveis</summary>
+<label><input type="checkbox"><span>Rocciata na Pasticceria Sensi, se houver tempo.</span></label><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+del+Comune%2C+Assisi%2C+Italia&amp;destination=Pasticceria+Sensi%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Piazza → Sensi</a>
+<label><input type="checkbox"><span>Rocciata como sobremesa no Il Posta, se disponível.</span></label><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel+Posta+Panoramic%2C+Assisi%2C+Italia&amp;destination=Il+Posta+Ristorante%2C+Assisi%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Il Posta</a></details><p data-contador></p><progress></progress></section>
+<section class="bloco checklist" id="supermercado">
+<h2>Supermercados e compras rápidas</h2><p>Não há estabelecimento específico definido no roteiro original. Consultar opções próximas ao hotel, sem desviar das visitas religiosas.</p><a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=supermercato+vicino+Hotel+Posta+Panoramic+Assisi" target="_blank" rel="noopener">Consultar opções próximas</a><details>
+<summary>Checklist de conveniência (sugestão)</summary>
+<label><input type="checkbox"><span>Água</span></label>
+<label><input type="checkbox"><span>Lanche para o trem</span></label>
+<label><input type="checkbox"><span>Azeite da Úmbria</span></label>
+<label><input type="checkbox"><span>Salsa tartufata</span></label>
+<label><input type="checkbox"><span>Doces regionais</span></label></details><p data-contador></p><progress></progress></section>
+<section class="bloco checklist" id="pendencias">
+<h2>Checklist geral</h2>
+<details open>
+<summary>Preparativos e reservas</summary>
+<label><input type="checkbox"><span>Salvar bilhete Roma → Assis e conferir horário</span></label>
+<label><input type="checkbox"><span>Conferir bilhete Assis → Florença e horário de saída</span></label>
+<label><input type="checkbox"><span>Confirmar guarda de malas no hotel</span></label>
+<label><input type="checkbox"><span>Reservar jantar para cinco às 19h30</span></label>
+<label><input type="checkbox"><span>Confirmar ragù de javali e rocciata no Il Posta</span></label>
+<label><input type="checkbox"><span>Confirmar horários das igrejas e missa</span></label>
+<label><input type="checkbox"><span>Verificar funcionamento da Pasticceria Sensi</span></label></details>
+<details>
+<summary>Sabores</summary>
+<label><input type="checkbox"><span>Torta al testo</span></label>
+<label><input type="checkbox"><span>Panino com porchetta</span></label>
+<label><input type="checkbox"><span>Rocciata</span></label>
+<label><input type="checkbox"><span>Gnocchi al ragù di cinghiale</span></label></details>
+<details>
+<summary>Compras</summary>
+<label><input type="checkbox"><span>Cruz de São Damião</span></label>
+<label><input type="checkbox"><span>Tau franciscano</span></label>
+<label><input type="checkbox"><span>Lembranças de Carlo Acutis</span></label>
+<label><input type="checkbox"><span>Azeite</span></label>
+<label><input type="checkbox"><span>Salsa tartufata</span></label>
+<label><input type="checkbox"><span>Mostaccioli ou Baci di Assisi</span></label>
+<label><input type="checkbox"><span>Cerâmicas e ímãs</span></label></details>
+<details>
+<summary>Visitas do sábado</summary>
+<label><input type="checkbox"><span>São Francisco</span></label>
+<label><input type="checkbox"><span>Carlo Acutis</span></label>
+<label><input type="checkbox"><span>Santa Clara</span></label></details>
+<details>
+<summary>Visitas do domingo</summary>
+<label><input type="checkbox"><span>Missa dominical</span></label>
+<label><input type="checkbox"><span>Retirar malas e embarcar</span></label></details>
+<p class="discreto" id="storage">Marcações locais neste navegador, sem sincronização.</p><p data-contador></p><progress></progress></section>
+
+
+  <!-- ===================== PRÓXIMO DESTINO ===================== -->
+  <section class="bloco">
+    <h2>Próximo destino: Florença</h2>
+    <a class="botao-mapa" href="florenca.html">Abrir roteiro de Florença →</a>
+    <a class="botao" href="../index.html">Voltar ao início</a>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <strong>EuroTrip27 — Assis</strong><br>
+  Roteiro flexível, ajustado conforme reservas, clima e disposição do grupo.
+  Os links abrem o Google Maps em uma nova aba.
+</footer>
+
+<!-- Botão flutuante: só aparece nos dias em que estamos em Assis. -->
+<a class="botao-hoje" href="#" hidden>📍 Hoje</a>
+
+<script src="../js/comum.js?v=1" defer></script>
+<script src="../js/cidade.js?v=1" defer></script>
+</body>
+</html>

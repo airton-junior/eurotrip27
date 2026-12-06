@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOINDEX: pede aos buscadores que não mostrem esta página. -->
+  <meta name="robots" content="noindex">
+  <title>Roma | EuroTrip27</title>
+
+  <!-- Esta página está DENTRO da pasta "roteiros". Por isso os
+       caminhos começam com "../" (= "volte uma pasta"). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="../css/estilo.css?v=1">
+</head>
+<!-- class="cidade-roma": veste a página com as cores de Roma.
+     data-cidade="Roma": diz ao cidade.js qual cidade é esta. -->
+<body class="cidade-roma" data-cidade="Roma">
+
+<header class="cabecalho">
+  <div class="conteudo">
+    <a class="marca" href="../index.html">✈ EuroTrip27 <small>Nosso guia de viagem · Dez 2026 / Jan 2027</small></a>
+    <span class="selo">5 viajantes</span>
+  </div>
+</header>
+
+<nav class="menu-cidades" aria-label="Cidades">
+  <div class="conteudo">
+    <a class="tom-inicio" href="../index.html">Início</a>
+    <a class="tom-roma" href="roma.html" aria-current="page">Roma</a>
+    <a class="tom-assis" href="assis.html">Assis</a>
+    <a class="tom-florenca" href="florenca.html">Florença</a>
+    <a class="tom-veneza" href="veneza.html">Veneza</a>
+    <a class="tom-paris" href="paris.html">Paris</a>
+    <a class="tom-lisboa" href="lisboa.html">Lisboa</a>
+    <a class="tom-diario" href="../diario.html">📔 Diário</a>
+  </div>
+</nav>
+
+<main class="conteudo">
+
+  <!-- ===================== CAPA ===================== -->
+  <section class="capa capa-foto"
+           style="--foto:url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1280px-Colosseo_2020.jpg')">
+    <span class="sobretitulo">Itália · 29/12/2026 a 02/01/2027</span>
+    <h1>Roma</h1>
+    <p>A Cidade Eterna nos espera!</p>
+    <div class="etiquetas">
+      <span class="etiqueta">4 noites</span>
+      <span class="etiqueta">🏨 Best Western Plus Globus</span>
+      <span class="etiqueta">🎆 Réveillon</span>
+    </div>
+    <div class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg" target="_blank" rel="noopener">Colosseo 2020</a>, Wikimedia Commons, CC BY-SA 4.0</div>
+  </section>
+
+  <!-- ===================== ATALHOS ===================== -->
+  <nav class="atalhos" aria-label="Dias em Roma">
+    <a href="#dia-2026-12-29">Ter 29/12</a>
+    <a href="#dia-2026-12-30">Qua 30/12</a>
+    <a href="#dia-2026-12-31">Qui 31/12</a>
+    <a href="#dia-2027-01-01">Sex 01/01</a>
+    <a href="#dia-2027-01-02">Sáb 02/01</a>
+    <a href="#radar">📡 Radar</a>
+    <a href="#lista-checkroma">✅ Checklist</a>
+  </nav>
+
+  <!-- ===================== RADAR =====================
+     data-busca: o assunto que o Apps Script vai procurar nas
+     notícias (Etapa 9). Até lá, os links levam à consulta. -->
+  <section class="bloco" id="radar">
+    <div class="radar-topo">
+      <div>
+        <div class="rotulo">Informação útil · 29/12 a 02/01</div>
+        <h2>Radar Roma</h2>
+      </div>
+      <div class="radar-controles">
+        <button class="botao" data-radar="-1" aria-label="Anterior">‹</button>
+        <button class="botao" data-radar="1" aria-label="Próximo">›</button>
+      </div>
+    </div>
+    <div class="radar-faixa" tabindex="0" aria-label="Alertas de Roma">
+      <article class="radar-cartao" id="radar-tempo">
+        <div class="rotulo">☁ Clima</div>
+        <h3>Tempo durante a estadia</h3>
+        <p class="radar-texto" style="white-space:pre-line">Consultando…</p>
+        <small class="radar-estado"></small>
+        <div class="radar-links"><a href="https://www.meteo.it/" target="_blank" rel="noopener">meteo.it ↗</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Roma capodanno 2027">
+        <div class="rotulo">🎆 Réveillon</div>
+        <h3>Programação oficial da virada</h3>
+        <p class="radar-texto">Eventos e horários de 31/12; confira a divulgação oficial.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.turismoroma.it/" target="_blank" rel="noopener">Fonte ↗</a><a href="https://news.google.com/search?q=intitle%3ARoma+capodanno+2027&amp;hl=it&amp;gl=IT&amp;ceid=IT:it" target="_blank" rel="noopener">Ver notícias ↗</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Roma sciopero trasporti">
+        <div class="rotulo">🚇 Mobilidade</div>
+        <h3>Greves e transporte</h3>
+        <p class="radar-texto">Alterações no metrô e ônibus durante as festas.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.atac.roma.it/" target="_blank" rel="noopener">ATAC ↗</a><a href="https://news.google.com/search?q=intitle%3ARoma+sciopero+trasporti&amp;hl=it&amp;gl=IT&amp;ceid=IT:it" target="_blank" rel="noopener">Ver notícias ↗</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Roma turisti">
+        <div class="rotulo">📰 Notícias</div>
+        <h3>Acontece em Roma</h3>
+        <p class="radar-texto">Notícias locais relevantes para visitantes.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.comune.roma.it/" target="_blank" rel="noopener">Comune di Roma ↗</a><a href="https://news.google.com/search?q=intitle%3ARoma+turisti&amp;hl=it&amp;gl=IT&amp;ceid=IT:it" target="_blank" rel="noopener">Ver notícias ↗</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Roma saldi invernali">
+        <div class="rotulo">🛍 Oportunidades</div>
+        <h3>Compras e liquidações</h3>
+        <p class="radar-texto">Anúncios de saldi (liquidações de inverno).</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.google.com/search?q=Roma+saldi+invernali+2027" target="_blank" rel="noopener">Pesquisar ↗</a><a href="https://news.google.com/search?q=intitle%3ARoma+saldi+invernali&amp;hl=it&amp;gl=IT&amp;ceid=IT:it" target="_blank" rel="noopener">Ver notícias ↗</a></div>
+      </article>
+      <article class="radar-cartao" data-busca="intitle:Roma mostre OR eventi">
+        <div class="rotulo">🎭 Agenda</div>
+        <h3>Eventos e experiências</h3>
+        <p class="radar-texto">Feiras, exposições e atividades culturais.</p>
+        <small class="radar-estado">Notícias automáticas em breve</small>
+        <div class="radar-links"><a href="https://www.turismoroma.it/" target="_blank" rel="noopener">Turismo Roma ↗</a><a href="https://news.google.com/search?q=intitle%3ARoma+mostre+OR+eventi&amp;hl=it&amp;gl=IT&amp;ceid=IT:it" target="_blank" rel="noopener">Ver notícias ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== A PARTIR DAQUI: conteúdo convertido da versão antiga ===== -->
+<section class="bloco" id="panorama">
+<div class="rotulo">Resumo da estadia</div>
+<h2>Visão geral de Roma</h2>
+<div class="tabela-rolagem"><table><thead><tr><th>Data</th><th>Manhã</th><th>Tarde</th><th>Noite</th></tr></thead><tbody><tr><td><a href="#dia-2026-12-29">29/12</a></td><td>Em viagem</td><td>Chegada FCO 18h45</td><td>Pizza ou Coliseu iluminado</td></tr><tr><td><a href="#dia-2026-12-30">30/12</a></td><td>Vaticano · ingresso 9h</td><td>São Pedro, compras</td><td>Jantar flexível</td></tr><tr><td><a href="#dia-2026-12-31">31/12</a></td><td>Coliseu, Fórum e Palatino</td><td>Luzzi, Monti e Trastevere</td><td>Réveillon</td></tr><tr><td><a href="#dia-2027-01-01">01/01</a></td><td>Saída às 11h</td><td>Centro histórico e Pincio</td><td>Osteria da Fortunata</td></tr><tr><td><a href="#dia-2027-01-02">02/01</a></td><td>Mercato Centrale, se houver tempo</td><td colspan="2">Trem para Assis · conferir horário no bilhete</td></tr></tbody></table></div><p class="discreto">Horários previstos. Consulte as reservas e bilhetes para horários confirmados. Os links de transporte público são consultas de trajeto, não garantia de linha ou horário; evitar ônibus 40 e 64.</p></section>
+<section class="bloco">
+<div class="rotulo">Nossa hospedagem</div>
+<h2>🏨 Best Western Plus Globus Hotel</h2>
+<p>
+    Viale Ippocrate, 119 — Roma.
+    Nossa base para explorar a cidade.
+  </p>
+<p>
+    A estação Policlinico, da linha B do metrô,
+    fica a aproximadamente 10–12 minutos a pé.
+    Podemos seguir diretamente para Colosseo
+    ou fazer conexão em Termini com a linha A.
+  </p>
+<a class="botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Best+Western+Plus+Globus+Hotel+Roma" target="_blank" rel="noopener">📍 Localizar o hotel</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel+Roma&amp;destination=Metro+Policlinico+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Metrô Policlinico</a>
+<div class="nota">Mobilidade: usar bilhetes avulsos ou Tap &amp; Go; evitar ônibus 40 e 64 por preferência do grupo. Rotas automáticas podem sugerir essas linhas: conferir antes de embarcar. Atenção aos pertences em qualquer transporte.</div></section>
+<section class="bloco" id="dia-2026-12-29">
+<div class="rotulo">Terça-feira • 29/12/2026</div>
+<h2>Chegada a Roma e primeira noite</h2>
+<div class="nota">
+    Nosso voo chega a Roma às 18h45.
+    Depois do desembarque, seguiremos de trem
+    Leonardo Express até Roma Termini.
+    De Termini, a preferência é utilizar Uber Van
+    até o Plus Globus, com todas as bagagens.
+  </div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="18:45" data-fim="19:00">
+    <div class="momento-hora">18h45</div>
+    <div class="momento-texto">
+      <strong>Chegada ao aeroporto de Fiumicino (FCO), conforme planejamento</strong>
+      <p>No aeroporto</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:00" data-fim="20:00">
+    <div class="momento-hora">19h<small>20h</small></div>
+    <div class="momento-texto">
+      <strong>Desembarque, bagagens e estação ferroviária</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Aeroporto+Fiumicino%2C+Roma%2C+Italia&amp;destination=Stazione+ferroviaria+Fiumicino+Aeroporto%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Terminal → estação</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:00" data-fim="20:45">
+    <div class="momento-hora">20h<small>20h45</small></div>
+    <div class="momento-texto">
+      <strong>Leonardo Express até Termini, conforme disponibilidade</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Aeroporto+Fiumicino%2C+Roma%2C+Italia&amp;destination=Roma+Termini%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚆 Leonardo Express → Termini</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:45" data-fim="21:30">
+    <div class="momento-hora">20h45<small>21h30</small></div>
+    <div class="momento-texto">
+      <strong>Uber Van até o hotel e check-in</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Roma+Termini%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Termini → hotel</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="21:30" data-fim="24:00">
+    <div class="momento-hora">Após 21h30</div>
+    <div class="momento-texto">
+      <strong>Escolher entre duas alternativas para o jantar</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Pizza+dai+Cinque%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pizza dai Cinque</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Pizzeria+Formula+1%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Formula 1</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Colosseo%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Coliseu</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Colosseo%2C+Roma%2C+Italia&amp;destination=Pizza+Forum%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Coliseu → Pizza Forum</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pizza+Forum%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Pizza Forum → hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pizza+dai+Cinque%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Dai Cinque → hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pizzeria+Formula+1%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Formula 1 → hotel</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<details class="opcao" open="">
+<summary>Opção 1 — Pizza perto do hotel</summary>
+<p>
+      Ideal se estivermos cansados.
+      Podemos jantar na Pizza dai Cinque,
+      nas proximidades do Plus Globus,
+      sem fazer um passeio longo.
+    </p>
+<p>
+      A Pizzeria Formula 1 continua como alternativa
+      para quem quiser conhecer a pizza romana
+      tradicional, mas exige maior deslocamento.
+    </p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel+Roma&amp;destination=Pizza+dai+Cinque+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Pizza dai Cinque</a>
+</details>
+<details class="opcao" open="">
+<summary>Opção 2 — Coliseu iluminado e pizza</summary>
+<p>
+      Se conseguirmos sair do hotel por volta
+      das 21h45, poderemos pegar o metrô B
+      em Policlinico e descer em Colosseo.
+    </p>
+<p>
+      Fotografias do Coliseu iluminado,
+      breve passeio pelos arredores e jantar
+      na Pizza Forum, se a cozinha estiver aberta.
+    </p>
+<p>
+      Planejar retorno à estação Colosseo
+      por volta das 23h15, sujeito ao horário
+      real do último metrô.
+    </p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel+Roma&amp;destination=Colosseo+Roma&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Coliseu</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Colosseo+Roma&amp;destination=Pizza+Forum+Via+di+San+Giovanni+in+Laterano+34+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🍕 Coliseu → Pizza Forum</a>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pizza+Forum+Roma&amp;destination=Best+Western+Plus+Globus+Hotel+Roma&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Pizza Forum → Hotel</a>
+</details>
+<details class="opcao">
+<summary>Mapas complementares do dia</summary><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fiumicino+Airport+Rome&amp;destination=Roma+Termini&amp;travelmode=transit" target="_blank" rel="noopener">🚆 Aeroporto → Termini</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Roma+Termini&amp;destination=Best+Western+Plus+Globus+Hotel+Roma&amp;travelmode=driving" target="_blank" rel="noopener">🚗 Termini → Hotel</a></details></section>
+<section class="bloco" id="dia-2026-12-30">
+<div class="rotulo">Quarta-feira • 30/12/2026</div>
+<h2>Vaticano, gastronomia e compras</h2>
+<div class="nota">
+    ✅ Ingressos dos Museus Vaticanos comprados para as 9h.
+    Não participaremos da audiência papal.
+    A subida à cúpula é opcional.
+  </div>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="07:30" data-fim="08:30">
+    <div class="momento-hora">7h30<small>8h30</small></div>
+    <div class="momento-texto">
+      <strong>Hotel → Museus Vaticanos: metrô B + A ou ônibus 490 direto</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Musei+Vaticani%2C+Roma%2C+Italia&amp;travelmode=transit&amp;waypoints=Metro+Policlinico%2C+Roma%2C+Italia%7CRoma+Termini%2C+Roma%2C+Italia%7CMetro+Ottaviano%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚇 Metrô B + A</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Morgagni%2FRegina+Margherita%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Ponto do 490</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Morgagni%2FRegina+Margherita%2C+Roma%2C+Italia&amp;destination=Giuliana%2FGrazioli+Lante%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Ônibus 490: conferir linha</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Giuliana%2FGrazioli+Lante%2C+Roma%2C+Italia&amp;destination=Musei+Vaticani%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Desembarque → Museus</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:00" data-fim="12:15">
+    <div class="momento-hora">9h<small>12h15</small></div>
+    <div class="momento-texto">
+      <strong>Museus Vaticanos e Capela Sistina</strong>
+      <p>Dentro dos Museus</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:15" data-fim="12:35">
+    <div class="momento-hora">12h15<small>12h35</small></div>
+    <div class="momento-texto">
+      <strong>Pizzeria Casali: experimentar supplì</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Musei+Vaticani%2C+Roma%2C+Italia&amp;destination=Pizzeria+Casali+Via+del+Mascherino%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Museus → Casali</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:35" data-fim="13:15">
+    <div class="momento-hora">12h35<small>13h15</small></div>
+    <div class="momento-texto">
+      <strong>Compras religiosas na Via del Mascherino e Borgo Pio</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pizzeria+Casali+Via+del+Mascherino%2C+Roma%2C+Italia&amp;destination=Borgo+Pio%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Casali → Borgo Pio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:15" data-fim="13:45">
+    <div class="momento-hora">13h15<small>13h45</small></div>
+    <div class="momento-texto">
+      <strong>Panino com porchetta, pinsa romana ou Pastasciutta (massa trufada, se disponível)</strong>
+      <p>Na região de Borgo Pio</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Borgo+Pio%2C+Roma%2C+Italia&amp;destination=Pastasciutta+Via+delle+Grazie%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Alternativa Pastasciutta</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:45" data-fim="15:30">
+    <div class="momento-hora">13h45<small>15h30</small></div>
+    <div class="momento-texto">
+      <strong>Praça e Basílica de São Pedro, Pietà e túmulo de João Paulo II</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Borgo+Pio%2C+Roma%2C+Italia&amp;destination=Piazza+San+Pietro%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Borgo Pio → Basílica</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pastasciutta+Via+delle+Grazie%2C+Roma%2C+Italia&amp;destination=Piazza+San+Pietro%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pastasciutta → Basílica</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:30" data-fim="16:00">
+    <div class="momento-hora">15h30<small>16h</small></div>
+    <div class="momento-texto">
+      <strong>Grutas Vaticanas</strong>
+      <p>No complexo da Basílica</p>
+    </div>
+  </li>
+  <li class="momento opcional" data-inicio="16:00" data-fim="17:00">
+    <div class="momento-hora">16h<small>17h</small></div>
+    <div class="momento-texto">
+      <strong>Cúpula da Basílica — opcional</strong>
+      <p>Na Basílica — opcional</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:00" data-fim="17:40">
+    <div class="momento-hora">17h<small>17h40</small></div>
+    <div class="momento-texto">
+      <strong>Castelo de Santo Ângelo e caminhada pelo centro</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+San+Pietro%2C+Roma%2C+Italia&amp;destination=Castel+Sant+Angelo%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Basílica → Castelo</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento opcional" data-inicio="17:40" data-fim="18:10">
+    <div class="momento-hora">17h40<small>18h10</small></div>
+    <div class="momento-texto">
+      <strong>Humana Vintage — brechó, se houver tempo</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Castel+Sant+Angelo%2C+Roma%2C+Italia&amp;destination=Humana+Vintage+Corso+Vittorio+Emanuele+II+199%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Castelo → Humana</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:15" data-fim="19:15">
+    <div class="momento-hora">18h15<small>19h15</small></div>
+    <div class="momento-texto">
+      <strong>H&amp;M Via del Corso — roupas de frio</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Humana+Vintage+Corso+Vittorio+Emanuele+II+199%2C+Roma%2C+Italia&amp;destination=H%26M+Via+del+Corso+422%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Humana → H&amp;M</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Castel+Sant+Angelo%2C+Roma%2C+Italia&amp;destination=H%26M+Via+del+Corso+422%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Sem brechó: Castelo → H&amp;M</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:30" data-fim="21:00">
+    <div class="momento-hora">19h30<small>21h</small></div>
+    <div class="momento-texto">
+      <strong>Jantar flexível, sem reserva nem horário fixo: centro histórico ou perto do hotel; pizza no hotel se cansados.</strong>
+      <p>Destino do jantar a decidir</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=H%26M+Via+del+Corso+422%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 H&amp;M → hotel (se jantar perto)</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=H%26M+Via+del+Corso+422%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Alternativa carro</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="21:00" data-fim="24:00">
+    <div class="momento-hora">Após 21h</div>
+    <div class="momento-texto">
+      <strong>Retorno ao Hotel Plus Globus</strong>
+      <p>Partida conforme restaurante escolhido</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=H%26M+Via+del+Corso+422%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Referência: H&amp;M → hotel</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<div class="cartao"><h3>Transporte ao Vaticano — duas opções</h3><p>Saída 7h30; chegada desejada 8h30; ingresso às 9h.</p><p><strong>1 — Metrô:</strong> caminhar até Policlinico (10–12 min), linha B sentido Laurentina até Termini, linha A sentido Battistini até Ottaviano; caminhar até os Museus (8–10 min). Total estimado 40–50 min.</p><p><strong>2 — Ônibus 490:</strong> embarque Morgagni/Regina Margherita, sentido Cornelia; desembarque Giuliana/Grazioli Lante; caminhada até os Museus. Total estimado 45–60 min. Conferir itinerário e horários na data.</p><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Musei+Vaticani%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Rota via metrô</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Morgagni%2FRegina+Margherita%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Ponto do 490</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Giuliana%2FGrazioli+Lante%2C+Roma%2C+Italia&amp;destination=Musei+Vaticani%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Desembarque → Museus</a><p>Preferir metrô se houver trânsito ou atraso. Evitar ônibus 40 e 64 por decisão do grupo.</p></div>
+<h3>Sabores que queremos experimentar</h3>
+<div class="grade">
+<div class="cartao">
+<div class="emoji">🧆</div>
+<h3>Supplì romano</h3>
+<p>Bolinho de arroz com tomate e mozzarella derretida.</p>
+</div>
+<div class="cartao">
+<div class="emoji">🥪</div>
+<h3>Panino com porchetta</h3>
+<p>Sanduíche de carne suína assada com ervas.</p>
+</div>
+<div class="cartao">
+<div class="emoji">🍕</div>
+<h3>Pinsa romana</h3>
+<p>Massa oval, leve e com coberturas variadas.</p>
+</div>
+</div>
+<div class="nota">
+    A primeira parada é a Pizzeria Casali.
+    Depois, caminharemos pelas lojas de artigos
+    religiosos em Borgo Pio. Conforme a fome,
+    escolheremos entre o panino com porchetta
+    e a pinsa romana.
+  </div>
+<div class="nota">
+    Se a visita à Basílica se prolongar ou
+    decidirmos subir à cúpula, o brechó
+    poderá ser retirado da programação.
+    O Vaticano e a compra de roupas de frio
+    têm prioridade.
+  </div>
+<details class="opcao">
+<summary>Mapas complementares do dia</summary><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel+Roma&amp;destination=Musei+Vaticani+Roma&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Vaticano</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Musei+Vaticani+Roma&amp;destination=Pizzeria+Casali+Via+del+Mascherino+44+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🧆 Museus → Casali</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pizzeria+Casali+Roma&amp;destination=Borgo+Pio+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🛍️ Casali → Borgo Pio</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Borgo+Pio+Roma&amp;destination=Piazza+San+Pietro+Vaticano&amp;travelmode=walking" target="_blank" rel="noopener">⛪ Borgo Pio → Basílica</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Castel+Sant+Angelo+Roma&amp;destination=Humana+Vintage+Corso+Vittorio+Emanuele+II+199+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🏰 Castelo → Brechó</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Corso+Vittorio+Emanuele+II+199+Roma&amp;destination=H%26M+Via+del+Corso+422+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🧥 Brechó → H&amp;M</a></details></section>
+<section class="bloco" id="dia-2026-12-31">
+<div class="rotulo">Quinta-feira • 31/12/2026</div>
+<h2>Roma Antiga, Monti, Trastevere e Réveillon</h2>
+<div class="nota">✅ Coliseu comprado (conferir horário no bilhete). ✅ Trattoria Luzzi reservada pelo TheFork (conferir horário da reserva). Taverna Trilussa e jantar em Trastevere retirados.</div><ol class="linha-tempo">
+  <li class="momento" data-inicio="08:45" data-fim="09:30">
+    <div class="momento-hora">8h45</div>
+    <div class="momento-texto">
+      <strong>Hotel → Coliseu, metrô B</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Colosseo%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Coliseu</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:30" data-fim="12:30">
+    <div class="momento-hora">9h30<small>12h30</small></div>
+    <div class="momento-texto">
+      <strong>Coliseu, Fórum Romano e Palatino</strong>
+      <p>Circuito interno do complexo</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:45" data-fim="14:00">
+    <div class="momento-hora">12h45<small>14h</small></div>
+    <div class="momento-texto">
+      <strong>Almoço na Trattoria Luzzi — reservado</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Palatino%2C+Roma%2C+Italia&amp;destination=Trattoria+Luzzi%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Palatino → Luzzi</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:00" data-fim="14:20">
+    <div class="momento-hora">14h<small>14h20</small></div>
+    <div class="momento-texto">
+      <strong>Belvedere Antonio Cederna</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Trattoria+Luzzi%2C+Roma%2C+Italia&amp;destination=Belvedere+Antonio+Cederna%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Luzzi → Belvedere</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:20" data-fim="15:20">
+    <div class="momento-hora">14h20<small>15h20</small></div>
+    <div class="momento-texto">
+      <strong>Monti: Via dei Serpenti, Piazza della Madonna dei Monti, Via del Boschetto e Via Baccina; San Pietro in Vincoli opcional</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Belvedere+Antonio+Cederna%2C+Roma%2C+Italia&amp;destination=Piazza+della+Madonna+dei+Monti%2C+Roma%2C+Italia&amp;travelmode=walking&amp;waypoints=Via+dei+Serpenti%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚶 Belvedere → Monti</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+della+Madonna+dei+Monti%2C+Roma%2C+Italia&amp;destination=Via+Baccina%2C+Roma%2C+Italia&amp;travelmode=walking&amp;waypoints=Via+del+Boschetto%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚶 Circuito Monti</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+della+Madonna+dei+Monti%2C+Roma%2C+Italia&amp;destination=San+Pietro+in+Vincoli%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 San Pietro opcional</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:20" data-fim="15:50">
+    <div class="momento-hora">15h20<small>15h50</small></div>
+    <div class="momento-texto">
+      <strong>L’Antico Forno — cornetto de pistache</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+Baccina%2C+Roma%2C+Italia&amp;destination=L%E2%80%99Antico+Forno+di+Fontana+di+Trevi%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Monti → Forno</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:50" data-fim="16:10">
+    <div class="momento-hora">15h50<small>16h10</small></div>
+    <div class="momento-texto">
+      <strong>Piazza Venezia e Fóruns Imperiais</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=L%E2%80%99Antico+Forno+di+Fontana+di+Trevi%2C+Roma%2C+Italia&amp;destination=Piazza+Venezia%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Forno → Piazza Venezia</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:10" data-fim="16:35">
+    <div class="momento-hora">16h10<small>16h35</small></div>
+    <div class="momento-texto">
+      <strong>Campidoglio e réplica externa da Loba Capitolina (proposta de inclusão)</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Venezia%2C+Roma%2C+Italia&amp;destination=Piazza+del+Campidoglio%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Venezia → Campidoglio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:35" data-fim="17:00">
+    <div class="momento-hora">16h35<small>17h</small></div>
+    <div class="momento-texto">
+      <strong>Bairro Judeu e Ilha Tiberina; Boccione opcional — crostata de ricota e ginja</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+del+Campidoglio%2C+Roma%2C+Italia&amp;destination=Isola+Tiberina%2C+Roma%2C+Italia&amp;travelmode=walking&amp;waypoints=Via+del+Portico+d%E2%80%99Ottavia%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚶 Campidoglio → Ilha Tiberina</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+del+Portico+d%E2%80%99Ottavia%2C+Roma%2C+Italia&amp;destination=Pasticceria+Boccione%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Boccione opcional</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pasticceria+Boccione%2C+Roma%2C+Italia&amp;destination=Isola+Tiberina%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Boccione → Ilha</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:00" data-fim="18:00">
+    <div class="momento-hora">17h<small>18h</small></div>
+    <div class="momento-texto">
+      <strong>Trastevere: ruas históricas, Piazza Santa Maria e basílica se aberta</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Isola+Tiberina%2C+Roma%2C+Italia&amp;destination=Piazza+Santa+Maria+in+Trastevere%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Ilha → Trastevere</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:00" data-fim="18:45">
+    <div class="momento-hora">18h<small>18h45</small></div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel; transporte público ou táxi conforme cansaço</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Santa+Maria+in+Trastevere%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Trastevere → hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Santa+Maria+in+Trastevere%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Alternativa táxi</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:45" data-fim="20:00">
+    <div class="momento-hora">18h45<small>20h</small></div>
+    <div class="momento-texto">
+      <strong>Descanso, banho e preparação dos alimentos</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:00" data-fim="20:30">
+    <div class="momento-hora">20h</div>
+    <div class="momento-texto">
+      <strong>Saída para o Réveillon</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Colosseo%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Coliseu</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Colosseo%2C+Roma%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Alternativa carro, sujeito a bloqueios</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:30" data-fim="24:00">
+    <div class="momento-hora">20h30<small>00h</small></div>
+    <div class="momento-texto">
+      <strong>Confraternização na região do Coliseu com vinho e embutidos, somente se permitido</strong>
+      <p>Na região do Coliseu, conforme regras e eventos</p>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Após 00h</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel conforme transporte disponível</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Colosseo%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Coliseu → hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Colosseo%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Alternativa carro, sujeito a bloqueios</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<div class="nota">Horários estimados; encurtar paradas se necessário para preservar o descanso. Confirmar eventos, bloqueios, transporte e regras de álcool e recipientes. Se não permitido, fazer a confraternização no hotel antes de sair. Não levar vidro; conservar perecíveis refrigerados. Evitar ônibus 40 e 64.</div>
+<details class="opcao">
+<summary>Mapas complementares do dia</summary><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Trattoria+Luzzi%2C+Roma%2C+Italia&amp;destination=L%E2%80%99Antico+Forno+di+Fontana+di+Trevi%2C+Roma%2C+Italia&amp;travelmode=walking&amp;waypoints=Piazza+della+Madonna+dei+Monti%2C+Roma%2C+Italia%7CVia+del+Boschetto%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚶 Luzzi → Monti → Forno</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=L%E2%80%99Antico+Forno+di+Fontana+di+Trevi%2C+Roma%2C+Italia&amp;destination=Piazza+Santa+Maria+in+Trastevere%2C+Roma%2C+Italia&amp;travelmode=walking&amp;waypoints=Piazza+Venezia%2C+Roma%2C+Italia%7CPiazza+del+Campidoglio%2C+Roma%2C+Italia%7CVia+del+Portico+d%E2%80%99Ottavia%2C+Roma%2C+Italia%7CIsola+Tiberina%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚶 Forno → Campidoglio → Trastevere</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Santa+Maria+in+Trastevere%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Trastevere → Hotel (conferir linhas)</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Colosseo%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Coliseu</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Colosseo%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Coliseu → Hotel</a></details></section>
+<section class="bloco" id="dia-2027-01-01">
+<div class="rotulo">Sexta-feira • 01/01/2027</div>
+<h2>Primeiro dia do ano no centro histórico</h2>
+<p>
+    Começaremos mais tarde após o Réveillon.
+    O passeio será dedicado às praças,
+    monumentos externos, comida de rua,
+    tiramisù e um jantar especial.
+  </p>
+<ol class="linha-tempo">
+  <li class="momento" data-inicio="11:00" data-fim="11:10">
+    <div class="momento-hora">11h</div>
+    <div class="momento-texto">
+      <strong>Saída do hotel</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Metro+Policlinico%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Hotel → Policlinico</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:10" data-fim="11:40">
+    <div class="momento-hora">11h10<small>11h40</small></div>
+    <div class="momento-texto">
+      <strong>Policlinico → Colosseo, metrô B</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Metro+Policlinico%2C+Roma%2C+Italia&amp;destination=Colosseo%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Metrô B → Coliseu</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="11:40" data-fim="12:20">
+    <div class="momento-hora">11h40<small>12h20</small></div>
+    <div class="momento-texto">
+      <strong>Via dei Fori Imperiali e Piazza Venezia</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Colosseo%2C+Roma%2C+Italia&amp;destination=Piazza+Venezia%2C+Roma%2C+Italia&amp;travelmode=walking&amp;waypoints=Via+dei+Fori+Imperiali%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚶 Coliseu → Venezia</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:20" data-fim="12:40">
+    <div class="momento-hora">12h20<small>12h40</small></div>
+    <div class="momento-texto">
+      <strong>Panteão — visita externa</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Venezia%2C+Roma%2C+Italia&amp;destination=Pantheon%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Venezia → Panteão</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="12:40" data-fim="13:40">
+    <div class="momento-hora">12h40<small>13h40</small></div>
+    <div class="momento-texto">
+      <strong>All’Antico Vinaio — schiacciata</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pantheon%2C+Roma%2C+Italia&amp;destination=All%E2%80%99Antico+Vinaio+Via+della+Rosetta+6%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Panteão → almoço</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="13:45" data-fim="14:30">
+    <div class="momento-hora">13h45<small>14h30</small></div>
+    <div class="momento-texto">
+      <strong>Igreja de Santo Inácio de Loyola — teto, falsa cúpula e espelho opcional</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=All%E2%80%99Antico+Vinaio+Via+della+Rosetta+6%2C+Roma%2C+Italia&amp;destination=Chiesa+di+Sant%E2%80%99Ignazio+di+Loyola%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Almoço → Santo Inácio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="14:40" data-fim="15:20">
+    <div class="momento-hora">14h40<small>15h20</small></div>
+    <div class="momento-texto">
+      <strong>Fontana di Trevi</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Chiesa+di+Sant%E2%80%99Ignazio+di+Loyola%2C+Roma%2C+Italia&amp;destination=Fontana+di+Trevi%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Santo Inácio → Trevi</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="15:30" data-fim="16:00">
+    <div class="momento-hora">15h30<small>16h</small></div>
+    <div class="momento-texto">
+      <strong>Piazza di Spagna; Pastificio Guerra opcional</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fontana+di+Trevi%2C+Roma%2C+Italia&amp;destination=Piazza+di+Spagna%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Trevi → Spagna</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+di+Spagna%2C+Roma%2C+Italia&amp;destination=Pastificio+Guerra%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pastificio opcional</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:00" data-fim="16:20">
+    <div class="momento-hora">16h<small>16h20</small></div>
+    <div class="momento-texto">
+      <strong>Caminhada ao Pincio</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+di+Spagna%2C+Roma%2C+Italia&amp;destination=Terrazza+del+Pincio%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Spagna → Pincio</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pastificio+Guerra%2C+Roma%2C+Italia&amp;destination=Terrazza+del+Pincio%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Se parar: Pastificio → Pincio</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="16:20" data-fim="17:10">
+    <div class="momento-hora">16h20<small>17h10</small></div>
+    <div class="momento-texto">
+      <strong>Pôr do sol no Pincio — prioridade, conforme clima (referência 16h49)</strong>
+      <p>No Pincio</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:10" data-fim="17:25">
+    <div class="momento-hora">17h10<small>17h25</small></div>
+    <div class="momento-texto">
+      <strong>Piazza del Popolo</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Terrazza+del+Pincio%2C+Roma%2C+Italia&amp;destination=Piazza+del+Popolo%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Pincio → Popolo</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="17:25" data-fim="18:15">
+    <div class="momento-hora">17h25<small>18h15</small></div>
+    <div class="momento-texto">
+      <strong>Deslocamento e Two Sizes — tiramisù</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+del+Popolo%2C+Roma%2C+Italia&amp;destination=Two+Sizes+Via+del+Governo+Vecchio+88%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Popolo → Two Sizes</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="18:15" data-fim="19:00">
+    <div class="momento-hora">18h15<small>19h</small></div>
+    <div class="momento-texto">
+      <strong>Piazza Navona</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Two+Sizes+Via+del+Governo+Vecchio+88%2C+Roma%2C+Italia&amp;destination=Piazza+Navona%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Two Sizes → Navona</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="19:00" data-fim="20:30">
+    <div class="momento-hora">19h<small>20h30</small></div>
+    <div class="momento-texto">
+      <strong>Osteria da Fortunata — reservada por e-mail; conferir horário</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Navona%2C+Roma%2C+Italia&amp;destination=Osteria+da+Fortunata+Via+del+Pellegrino+11%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Navona → Osteria</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="20:30" data-fim="24:00">
+    <div class="momento-hora">Após 20h30</div>
+    <div class="momento-texto">
+      <strong>Retorno ao hotel</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Osteria+da+Fortunata+Via+del+Pellegrino+11%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Osteria → hotel</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Osteria+da+Fortunata+Via+del+Pellegrino+11%2C+Roma%2C+Italia&amp;destination=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Alternativa carro</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<h3>Experiências gastronômicas</h3>
+<div class="grade">
+<div class="cartao">
+<div class="emoji">🥪</div>
+<h3>Schiacciata</h3>
+<p>Sanduíche toscano do All'Antico Vinaio.</p>
+</div>
+<div class="cartao">
+<div class="emoji">🍰</div>
+<h3>Tiramisù</h3>
+<p>Versões tradicional e pistache no Two Sizes.</p>
+</div>
+<div class="cartao">
+<div class="emoji">🍝</div>
+<h3>Cacio e pepe</h3>
+<p>Massa romana com pecorino e pimenta, para experimentar no jantar.</p>
+</div>
+</div>
+<div class="nota">1º de janeiro é feriado: confirmar horários de Santo Inácio, All’Antico Vinaio, Two Sizes e demais estabelecimentos. Osteria da Fortunata reservada. Pincio prioritário conforme clima; ajustar paradas para não perder o pôr do sol.</div>
+<details class="opcao">
+<summary>Mapas complementares do dia</summary><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel+Roma&amp;destination=Colosseo+Metro+Roma&amp;travelmode=transit" target="_blank" rel="noopener">🚇 Hotel → Colosseo</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Colosseo+Roma&amp;destination=Pantheon+Roma&amp;travelmode=walking&amp;waypoints=Via+dei+Fori+Imperiali+Roma%7CPiazza+Venezia+Roma" target="_blank" rel="noopener">🚶 Colosseo → Panteão</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pantheon+Roma&amp;destination=All+Antico+Vinaio+Via+della+Rosetta+6+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🥪 Panteão → Almoço</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=All%E2%80%99Antico+Vinaio+Via+della+Rosetta+6%2C+Roma%2C+Italia&amp;destination=Fontana+di+Trevi%2C+Roma%2C+Italia&amp;travelmode=walking&amp;waypoints=Chiesa+di+Sant%E2%80%99Ignazio+di+Loyola%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚶 Almoço → Santo Inácio → Trevi</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fontana+di+Trevi+Roma&amp;destination=Piazza+di+Spagna+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Trevi → Piazza di Spagna</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+di+Spagna%2C+Roma%2C+Italia&amp;destination=Two+Sizes+Via+del+Governo+Vecchio+88%2C+Roma%2C+Italia&amp;travelmode=walking&amp;waypoints=Terrazza+del+Pincio%2C+Roma%2C+Italia%7CPiazza+del+Popolo%2C+Roma%2C+Italia" target="_blank" rel="noopener">🚶 Spagna → Pincio → Popolo → Two Sizes</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Two+Sizes+Via+del+Governo+Vecchio+88+Roma&amp;destination=Osteria+da+Fortunata+Via+del+Pellegrino+11+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🍝 Two Sizes → Osteria</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Osteria+da+Fortunata+Roma&amp;destination=Best+Western+Plus+Globus+Hotel+Roma&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Osteria → Hotel</a></details></section>
+<section class="bloco" id="dia-2027-01-02">
+<div class="rotulo">Sábado • 02/01/2027</div>
+<h2>Última manhã em Roma e viagem para Assis</h2>
+<p>
+    Vamos encerrar nossa passagem por Roma
+    com uma visita gastronômica ao Mercato Centrale,
+    próximo às plataformas da estação Termini.
+  </p>
+<div class="nota">Trem confirmado. A programação abaixo é provisória até inserir o horário do bilhete. Priorizar chegada à estação com margem de 30–45 minutos; reduzir ou cancelar a visita ao mercado se necessário.</div><ol class="linha-tempo">
+  <li class="momento" data-inicio="08:00" data-fim="09:00">
+    <div class="momento-hora">8h<small>9h</small></div>
+    <div class="momento-texto">
+      <strong>Café da manhã, organização das malas e check-out</strong>
+      <p>No hotel</p>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:00" data-fim="09:30">
+    <div class="momento-hora">9h<small>9h30</small></div>
+    <div class="momento-texto">
+      <strong>Hotel → Termini, preferencialmente ônibus 310, conforme bagagens</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Roma+Termini%2C+Roma%2C+Italia&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Ônibus 310 (conferir linha)</a>
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel%2C+Roma%2C+Italia&amp;destination=Roma+Termini%2C+Roma%2C+Italia&amp;travelmode=driving" target="_blank" rel="noopener">🚕 Alternativa com malas</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="09:30" data-fim="10:30">
+    <div class="momento-hora">9h30<small>10h30</small></div>
+    <div class="momento-texto">
+      <strong>Mercato Centrale Roma — bancas e gastronomia</strong>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Roma+Termini%2C+Roma%2C+Italia&amp;destination=Mercato+Centrale+Roma+Via+Giovanni+Giolitti+36%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Termini → mercado</a>
+      </div>
+    </div>
+  </li>
+  <li class="momento" data-inicio="10:30" data-fim="11:00">
+    <div class="momento-hora">10h30<small>11h</small></div>
+    <div class="momento-texto">
+      <strong>Café, lanche ou compras de produtos italianos</strong>
+      <p>No Mercato Centrale</p>
+    </div>
+  </li>
+  <li class="momento">
+    <div class="momento-hora">Depois</div>
+    <div class="momento-texto">
+      <strong>Embarque para Assis — trem confirmado; consultar horário do bilhete</strong>
+      <p>🚆 Trem confirmado; conferir bilhete e horário</p>
+      <div class="momento-mapas">
+        <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mercato+Centrale+Roma+Via+Giovanni+Giolitti+36%2C+Roma%2C+Italia&amp;destination=Roma+Termini%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Mercado → estação</a>
+      </div>
+    </div>
+  </li>
+</ol>
+<div class="grade">
+<div class="cartao">
+<div class="emoji">🥐</div>
+<h3>Maritozzo</h3>
+<p>Pão doce romano recheado com creme.</p>
+</div>
+<div class="cartao">
+<div class="emoji">🥖</div>
+<h3>Focaccia</h3>
+<p>Pão italiano com azeite e ervas.</p>
+</div>
+<div class="cartao">
+<div class="emoji">🧀</div>
+<h3>Produtos artesanais</h3>
+<p>Queijos, massas, conservas e lembranças gastronômicas.</p>
+</div>
+</div>
+<div class="nota">
+    A duração da visita ao mercado depende
+    do horário confirmado no bilhete do trem para Assis.
+    Devemos chegar à estação com antecedência
+    suficiente para embarcar com as malas.
+  </div>
+<details class="opcao">
+<summary>Mapas complementares do dia</summary><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel+Roma&amp;destination=Mercato+Centrale+Roma+Via+Giovanni+Giolitti+36&amp;travelmode=transit" target="_blank" rel="noopener">🚌 Hotel → Mercato Centrale</a><a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mercato+Centrale+Roma+Via+Giovanni+Giolitti+36&amp;destination=Roma+Termini&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Mercado → Termini</a></details></section>
+<section class="bloco" id="romaextra">
+<div class="rotulo">Atividades flutuantes</div>
+<h2>🛍️ Compras e oportunidades</h2>
+<div class="cartao">
+<h3>Supermercado Todis</h3>
+<p>
+      Próximo ao Hotel Plus Globus.
+      Ideal para comprar água, frutas,
+      chocolates, biscoitos e lanches.
+    </p>
+<p>
+      Sem dia e horário definidos.
+      Visitaremos quando houver oportunidade,
+      respeitando o funcionamento da loja.
+    </p>
+<a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Best+Western+Plus+Globus+Hotel+Roma&amp;destination=Todis+Viale+Ippocrate+56+Roma&amp;travelmode=walking" target="_blank" rel="noopener">🛒 Hotel → Todis</a>
+</div>
+<div class="cartao">
+<h3>Compras religiosas</h3>
+<p>
+      Borgo Pio e Via del Mascherino:
+      terços, medalhas, imagens religiosas
+      e presentes para familiares e amigos.
+    </p>
+</div>
+<div class="cartao">
+<h3>Roupas de inverno</h3>
+<p>
+      H&amp;M Via del Corso é nossa prioridade.
+      Humana Vintage fica como brechó opcional,
+      dependendo do tempo disponível.
+    </p>
+</div>
+<div class="nota">Jantar de 30/12 flexível, sem reserva. Alfredo alla Scrofa apenas referência sem data. Confirmar transporte e regras da virada. Bilhetes avulsos ou Tap &amp; Go; não comprar passe antecipadamente. Evitar linhas 40 e 64; conferir alternativas no aplicativo antes de embarcar.</div>
+</section>
+<details class="secao" id="supermercado">
+<summary>Supermercado Todis · checklist</summary><div class="secao-corpo checklist" id="lista-supermercado"><p class="discreto">Marcações locais neste navegador.</p>
+<label><input type="checkbox"><span>Batata chips trufada</span></label>
+<label><input type="checkbox"><span>Chá gelado Estathé</span></label>
+<label><input type="checkbox"><span>Biscoitos Macine — Mulino Bianco</span></label>
+<label><input type="checkbox"><span>Taralli</span></label>
+<label><input type="checkbox"><span>Chocolates Baci Perugina</span></label>
+<label><input type="checkbox"><span>Prosciutto crudo</span></label>
+<label><input type="checkbox"><span>Salame italiano</span></label>
+<label><input type="checkbox"><span>Mortadela com pistache</span></label>
+<label><input type="checkbox"><span>Pecorino Romano</span></label>
+<label><input type="checkbox"><span>Parmigiano Reggiano</span></label>
+<label><input type="checkbox"><span>Gorgonzola</span></label>
+<label><input type="checkbox"><span>Vinho italiano</span></label>
+<label><input type="checkbox"><span>Prosecco</span></label>
+<label><input type="checkbox"><span>Focaccia e grissini</span></label>
+<label><input type="checkbox"><span>Azeitonas e tomates secos</span></label>
+<label><input type="checkbox"><span>Panettone</span></label>
+<label><input type="checkbox"><span>Água, frutas e lanches</span></label>
+<label><input type="checkbox"><span>Taças sem vidro, guardanapos e bolsa térmica</span></label><p data-contador></p><progress></progress></div></details>
+<details class="secao" id="radar-gastro">
+<summary>Radar gastronômico · opcionais</summary><div class="secao-corpo checklist" id="lista-radar-gastro"><p class="discreto">Marcações locais neste navegador.</p>
+<label><input type="checkbox"><span>30/12 — Pastasciutta: massa trufada (alternativa ao almoço) <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Musei+Vaticani%2C+Roma%2C+Italia&amp;destination=Pastasciutta+Via+delle+Grazie%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">📍 Mapa</a></span></label>
+<label><input type="checkbox"><span>31/12 — Boccione: crostata de ricota e ginja <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Venezia%2C+Roma%2C+Italia&amp;destination=Pasticceria+Boccione%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">📍 Mapa</a></span></label>
+<label><input type="checkbox"><span>01/01 — Pastificio Guerra: massas frescas <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+di+Spagna%2C+Roma%2C+Italia&amp;destination=Pastificio+Guerra%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">📍 Mapa</a></span></label>
+<label><input type="checkbox"><span>01/01 — Giolitti ou Venchi: gelato <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pantheon%2C+Roma%2C+Italia&amp;destination=Giolitti%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">📍 Giolitti</a> <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pantheon%2C+Roma%2C+Italia&amp;destination=Venchi+Via+del+Corso%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">📍 Venchi</a></span></label>
+<label><input type="checkbox"><span>02/01 — Pasticceria Regoli: maritozzo, se horário do trem permitir <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Roma+Termini%2C+Roma%2C+Italia&amp;destination=Pasticceria+Regoli%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">📍 Mapa</a></span></label>
+<label><input type="checkbox"><span>Sem data — Alfredo alla Scrofa, baixa prioridade <a class="botao-mapa" href="https://www.google.com/maps/dir/?api=1&amp;origin=Piazza+Navona%2C+Roma%2C+Italia&amp;destination=Alfredo+alla+Scrofa%2C+Roma%2C+Italia&amp;travelmode=walking" target="_blank" rel="noopener">📍 Mapa</a></span></label><p data-contador></p><progress></progress></div></details>
+<details class="secao" id="sabores">
+<summary>Sabores de Roma · checklist</summary><div class="secao-corpo checklist" id="lista-sabores"><p class="discreto">Marque o que já experimentou ou comprou neste navegador.</p>
+<label><input type="checkbox"><span>Pizza romana</span></label>
+<label><input type="checkbox"><span>Supplì</span></label>
+<label><input type="checkbox"><span>Panino com porchetta</span></label>
+<label><input type="checkbox"><span>Pinsa romana</span></label>
+<label><input type="checkbox"><span>Carbonara</span></label>
+<label><input type="checkbox"><span>Cacio e pepe</span></label>
+<label><input type="checkbox"><span>Schiacciata</span></label>
+<label><input type="checkbox"><span>Tiramisù</span></label>
+<label><input type="checkbox"><span>Maritozzo</span></label>
+<label><input type="checkbox"><span>Cornetto de pistache — L’Antico Forno (31/12)</span></label><p data-contador></p><progress></progress></div></details>
+<details class="secao" id="compras-roma">
+<summary>Compras e oportunidades · checklist</summary><div class="secao-corpo checklist" id="lista-compras-roma"><p class="discreto">Marque o que já experimentou ou comprou neste navegador.</p>
+<label><input type="checkbox"><span>Roupas de inverno</span></label>
+<label><input type="checkbox"><span>Artigos religiosos</span></label>
+<label><input type="checkbox"><span>Produtos gastronômicos</span></label>
+<label><input type="checkbox"><span>Chocolates e lanches</span></label>
+<label><input type="checkbox"><span>Avaliar iPhone 17</span></label><p data-contador></p><progress></progress></div></details>
+<section class="bloco checklist" id="lista-checkroma">
+<div class="rotulo">Preparação</div>
+<h2>Checklist de Roma</h2>
+<label><input type="checkbox"><span>Salvar ingressos do Vaticano offline</span></label>
+<label><input type="checkbox"><span>Salvar ingresso do Coliseu e conferir horário</span></label>
+<label><input type="checkbox"><span>Salvar bilhete do trem e conferir estação e horário</span></label>
+<label><input type="checkbox"><span>Confirmar regras de bebidas, recipientes e eventos do Réveillon</span></label>
+<label><input type="checkbox"><span>Conferir horários de feriado e reservas Luzzi/Fortunata</span></label>
+<label><input type="checkbox"><span>Verificar transporte especial da virada</span></label>
+<label><input type="checkbox"><span>Separar roupas de frio e bateria portátil</span></label>
+<label><input type="checkbox"><span>Conferir hotel e organizar malas antes da saída</span></label><p class="discreto">Marcações locais neste navegador, se o armazenamento estiver disponível.</p><p data-contador></p><progress></progress></section>
+
+  <!-- ===================== PRÓXIMO DESTINO ===================== -->
+  <section class="bloco">
+    <h2>Próximo destino: Assis</h2>
+    <a class="botao-mapa" href="assis.html">Abrir roteiro de Assis →</a>
+    <a class="botao" href="../index.html">Voltar ao início</a>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <strong>🇮🇹 EuroTrip27 — Roma</strong><br>
+  Roteiro flexível, ajustado conforme reservas, clima e disposição do grupo.
+  Os links abrem o Google Maps em uma nova aba.
+</footer>
+
+<!-- Botão flutuante: só aparece nos dias em que estamos em Roma. -->
+<a class="botao-hoje" href="#" hidden>📍 Hoje</a>
+
+<script src="../js/comum.js?v=1" defer></script>
+<script src="../js/cidade.js?v=1" defer></script>
+</body>
+</html>
